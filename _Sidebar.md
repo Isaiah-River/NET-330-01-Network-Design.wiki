@@ -4,7 +4,7 @@
 [Labs:]()
 * [Lab 01-1 - Simple Network Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab)
 * [Lab 01-2 - Register for Cisco Net Academy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy)
-* [Lab 01-3 - Packet Tracer Review-Class Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy)
+* [Lab 01-3 - Packet Tracer Review-Class Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review%E2%80%90Class-Lab)
 
 [Assignments:]()
 * [Assignment 1-1 - IP Addressing Assignment]()
