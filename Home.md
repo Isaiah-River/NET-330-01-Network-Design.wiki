@@ -1,5 +1,5 @@
 # Navigation
-* [Course Overview]()
+* [Course Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#course-overview)
     * [Course Description]()
     * [Topic Coverage]()
 * [Course Progression]()
