@@ -42,7 +42,7 @@
 
 ### [Week 5:]()
 
-[Lecture - ()]
+[Lecture - ]()
 
 [Labs:]()
 * [Lab 00-0]()
