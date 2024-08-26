@@ -2,5 +2,5 @@
 ###  [Course Progression](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#course-progression)
 ### [Labs](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#labs)
 * [Lab 00 - ]()
-
-### [Lectures]()
+### [Lectures](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lectures)
+* [Week 01 - ]()
