@@ -13,8 +13,7 @@
 
 ### [Week 2:]()
 
-[Lecture - ()]
-
+[Lecture - ]()
 [Labs:]()
 * [Lab 00-0]()
 
@@ -23,7 +22,7 @@
 
 ### [Week 3:]()
 
-[Lecture - ()]
+[Lecture - ]()
 
 [Labs:]()
 * [Lab 00-0]()
@@ -33,7 +32,7 @@
 
 ### [Week 4:]()
 
-[Lecture - ()]
+[Lecture - ]()
 
 [Labs:]()
 * [Lab 00-0]()
@@ -53,7 +52,7 @@
 
 ### [Week 6:]()
 
-[Lecture - ()]
+[Lecture - ]()
 
 [Labs:]()
 * [Lab 00-0]()
@@ -63,7 +62,7 @@
 
 ### [Week 7:]()
 
-[Lecture - ()]
+[Lecture - ]()
 
 [Labs:]()
 * [Lab 00-0]()
@@ -73,7 +72,7 @@
 
 ### [Week 8:]()
 
-[Lecture - ()]
+[Lecture - ]()
 
 [Labs:]()
 * [Lab 00-0]()
