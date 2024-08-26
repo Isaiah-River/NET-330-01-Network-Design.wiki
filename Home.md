@@ -28,3 +28,4 @@ This course examines the basic principles and methodologies used in the design o
 
 # Course Progression
 ## Labs
+## Lectures
