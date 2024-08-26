@@ -27,5 +27,7 @@ This course examines the basic principles and methodologies used in the design o
 * How to integrate various technologies into an existing network.
 
 # Course Progression
-## Labs
-## Lectures
+## Week 1 
+### [Lecture - IP Addressing Review](https://github.com/user-attachments/files/16752448/Week-1-NET-330-Notes.pptx.1.pdf)
+### Labs
+### Lectures
