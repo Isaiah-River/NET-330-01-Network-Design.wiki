@@ -6,8 +6,10 @@
 * [Lab 01-2 - Register for Cisco Net Academy]()
 * [Lab 01-3 - Packet Tracer Review-Class Lab]()
 
-[Assignments:]()
 * [Assignment 1-1 - IP Addressing Assignment]()
+
+
+***
 
 ### [Week 2:]()
 
