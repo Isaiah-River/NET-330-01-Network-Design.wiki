@@ -20,6 +20,8 @@
 [Assignments:]()
 * [Assignment 00-0]()
 
+***
+
 ### [Week 3:]()
 
 [Labs:]()
@@ -27,6 +29,8 @@
 
 [Assignments:]()
 * [Assignment 00-0]()
+
+***
 
 ### [Week 4:]()
 
@@ -36,6 +40,8 @@
 [Assignments:]()
 * [Assignment 00-0]()
 
+***
+
 ### [Week 5:]()
 
 [Labs:]()
@@ -43,6 +49,8 @@
 
 [Assignments:]()
 * [Assignment 00-0]()
+
+***
 
 ### [Week 6:]()
 
@@ -52,6 +60,8 @@
 [Assignments:]()
 * [Assignment 00-0]()
 
+***
+
 ### [Week 7:]()
 
 [Labs:]()
@@ -59,6 +69,8 @@
 
 [Assignments:]()
 * [Assignment 00-0]()
+
+***
 
 ### [Week 8:]()
 
