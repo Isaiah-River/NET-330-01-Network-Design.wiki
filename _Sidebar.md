@@ -7,7 +7,7 @@
 * [Lab 01-3 - Packet Tracer Review-Class Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review%E2%80%90Class-Lab)
 
 [Assignments:]()
-* [Assignment 1-1 - IP Addressing Assignment]()
+* [Assignment 1-1 - IP Addressing Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment)
 
 
 ***
