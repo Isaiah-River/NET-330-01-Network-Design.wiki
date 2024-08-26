@@ -4,7 +4,7 @@
     * [Topic Coverage]()
 * [Course Progression]()
     * [Labs]()
-    * [Lab 00 - ]()
+        * [Lab 00 - ]()
 
 # Course Overview
 ### Course Description
