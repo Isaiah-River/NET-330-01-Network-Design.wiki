@@ -1,7 +1,7 @@
 #  [Home](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki)
 ###  [Course Progression](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki#course-progression)
 [Week 1:]()
-* [Lecture]()
+* [Lecture](https://github.com/user-attachments/files/16752448/Week-1-NET-330-Notes.pptx.1.pdf)
 * [Labs:]()
     * [Lab 01-1 - Simple Network Hardware lab]()
     * [Lab 01-2 - Register for Cisco Net Academy]()
