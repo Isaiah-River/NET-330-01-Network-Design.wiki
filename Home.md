@@ -10,3 +10,6 @@
 ### Course Description
 
 ### Topic Coverage
+
+# Course Progression
+## Labs
