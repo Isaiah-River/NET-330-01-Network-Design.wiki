@@ -10,3 +10,73 @@
 
 [Assignments:]()
 * [Assignment 1-1 - IP Addressing Assignment]()
+
+### [Week 2:]()
+
+[Lecture - ()
+
+[Labs:]()
+* [Lab 00-0]()
+
+[Assignments:]()
+* [Assignment 00-0]()
+
+### [Week 3:]()
+
+[Lecture - ()
+
+[Labs:]()
+* [Lab 00-0]()
+
+[Assignments:]()
+* [Assignment 00-0]()
+
+### [Week 4:]()
+
+[Lecture - ()
+
+[Labs:]()
+* [Lab 00-0]()
+
+[Assignments:]()
+* [Assignment 00-0]()
+
+### [Week 5:]()
+
+[Lecture - ()
+
+[Labs:]()
+* [Lab 00-0]()
+
+[Assignments:]()
+* [Assignment 00-0]()
+
+### [Week 6:]()
+
+[Lecture - ()
+
+[Labs:]()
+* [Lab 00-0]()
+
+[Assignments:]()
+* [Assignment 00-0]()
+
+### [Week 7:]()
+
+[Lecture - ()
+
+[Labs:]()
+* [Lab 00-0]()
+
+[Assignments:]()
+* [Assignment 00-0]()
+
+### [Week 8:]()
+
+[Lecture - ()
+
+[Labs:]()
+* [Lab 00-0]()
+
+[Assignments:]()
+* [Assignment 00-0]()
