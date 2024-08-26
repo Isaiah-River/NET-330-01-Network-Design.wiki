@@ -9,6 +9,8 @@
 # Course Overview
 ### Course Description
 
+This course examines the basic principles and methodologies used in the design of both local and wide area networks. Topics include network options analysis, component and protocol selection, performance considerations and RFP development.
+
 ### Topic Coverage
 
 # Course Progression
