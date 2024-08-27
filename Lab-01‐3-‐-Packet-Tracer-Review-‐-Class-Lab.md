@@ -105,6 +105,15 @@ I then repeated this process on the Skiff Server, giving it a IPv4 of 192.168.1.
 
 ![image](https://github.com/user-attachments/assets/04017646-fa78-4876-9e11-43d2c3c13e26)
 
+With my configuration finished, I opened up the Foster Laptop window, navigated to Desktop, and select Command Prompt. Here I ran the command `ping 192.168.1.2 -n 1`. I screenshot the successful ping for my first deliverable. 
+
+![image](https://github.com/user-attachments/assets/21e96433-f149-4c30-af40-e9e0326539b4)
+
 ## Deliverables
+
+#### Deliverable 01 - Screenshot of a successful ping from Foster Laptop to Skiff Server.
+
+![image](https://github.com/user-attachments/assets/8e224ae1-d825-4c6f-ace7-d84dbcaaa4af)
+
 
 ## Further Research
