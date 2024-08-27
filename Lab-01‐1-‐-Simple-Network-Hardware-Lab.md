@@ -112,7 +112,24 @@ This concluded the configuration for our router. Now we would go onto configurin
 
 ### Part 04 - Configuring Kali & testing our setup
 
-With our router configured, we needed to boot into Kali on our two wired up workstations. To do this, we plugged our two USB drives into these workstations, and restarted them. On bootup we pressed F10 key during the NUC splash screen. We then went underneath the boot menu, and selected UEFI Vendor Product Code 2. When prompted with a menu, we then selected the first option from the menu, “Live System (amd64)”. Once into our Kali VMs, we opened up terminal.
+With our router configured, we needed to boot into Kali on our two wired up workstations. To do this, we plugged our two USB drives into these workstations, and restarted them. On bootup we pressed F10 key during the NUC splash screen. We then went underneath the boot menu, and selected UEFI Vendor Product Code 2. When prompted with a menu, we then selected the first option from the menu, “Live System (amd64)”. Once into our Kali VMs, we opened up terminal. Here we used the following command to open network manager to update our ethernet settings and hostname:
+
+```
+# Open Network Manager.
+nmtui
+```
+
+We set the hostname appropriate to each VM and the ethernet they were connected to, as well as the IPv4 address. The VM cabled to FastEthernet0/0 was named Foster-Laptop, and was given an IP address of 192.168.3.1, and the VM cabled to FastEthernet0/1 was named Skiff-Server and was given an IP address of 192.168.1.1. After this we updated our network settings by running the following commands:
+
+```
+# Elevate to root.
+sudo -i
+
+# Restart networking.
+systemctl restart networking
+```
+
+With this finished we finally tried pinging Skiff-Server from Foster-Laptop, and vis-versa. We took a photo of these for our deliverable.
 
 ## Deliverables
 
