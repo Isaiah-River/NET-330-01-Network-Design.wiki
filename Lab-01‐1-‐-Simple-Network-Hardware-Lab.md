@@ -108,7 +108,11 @@ show running-config
 
 ![image](https://github.com/user-attachments/assets/1b0db118-d152-4953-bb48-358bc464700e)
 
+This concluded the configuration for our router. Now we would go onto configuring our Kali VMs, and testing our setup to ensure that both Kali VMs would be able to ping each other.
 
+### Part 04 - Configuring Kali & testing our setup
+
+With our router configured, we needed to boot into Kali on our two wired up workstations. To do this, we plugged our two USB drives into these workstations, and restarted them. On bootup we pressed F10 key during the NUC splash screen. We then went underneath the boot menu, and selected UEFI Vendor Product Code 2. When prompted with a menu, we then selected the first option from the menu, “Live System (amd64)”. Once into our Kali VMs, we opened up terminal.
 
 ## Deliverables
 
