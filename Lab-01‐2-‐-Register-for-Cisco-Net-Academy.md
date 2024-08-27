@@ -8,12 +8,13 @@
 
 ## Overview
 
-This "lab" just ensures that we have registered for Cisco's Packet Tracer 101 course, and that we've installed Packet Tracer 8.1.1
+In this [lab](https://github.com/user-attachments/assets/94ac2fa2-752b-4bfa-b890-bd9ecb2042b0), we just ensured that we have registered for Cisco's Packet Tracer 101 course, and that we've installed Packet Tracer 8.1.1
 
 ## Objectives
 
 * Sign up for Cisco's Packet Tracer 101 Course
 * Install Packet Tracer 8.1.1
+
 ## Completing the lab
 
 ### Part 01 - Signing up for Cisco's Packet Tracer 101 Course
