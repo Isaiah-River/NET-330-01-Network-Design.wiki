@@ -1,4 +1,4 @@
-#  [Home](https://github.com/Isaiah-River/SYS-265-02-SYS-Admin-II/wiki)
+#  [Home](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki)
 ### [Week 1:]()
 
 [Labs:]()
