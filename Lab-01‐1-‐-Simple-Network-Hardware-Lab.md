@@ -28,7 +28,11 @@ In this [lab](https://github.com/user-attachments/assets/f03473b4-2040-4217-95e1
 
 ### Part 01 - Hooking up our hardware
 
-To start this lab, we hooked up our 
+To start this lab, we cabled our 1841 router, and our two Netgear switches with power and ethernet cables. Despite two small issues where we had forgotten to flip the power switch on an extension cable, and one where an ethernet cable was slightly loose, we were ready to move onto configuring our router. 
+
+### Part 02 - Connecting to our router's console
+
+
 
 ## Deliverables
 
