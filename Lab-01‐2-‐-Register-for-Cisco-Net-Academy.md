@@ -17,6 +17,10 @@ This "lab" just ensures that we have registered for Cisco's Packet Tracer 101 co
 
 ### Part 01 - Signing up for Cisco's Packet Tracer 101 Course
 
+To start this lab I had to sign up for Cisco's Packet Tracer 101 Course. I did this by navigating to https://www.netacad.com/profile and signing in with my Champlain email. Here I found their "Getting Started with Cisco Packet Tracer" course, which I was already enrolled in from when I took Net 150. I took a screenshot and moved onto ensuring I had the right version of Packet Tracer installed:
+
+![image](https://github.com/user-attachments/assets/04df48e2-e5e0-4e80-99dc-fb9407d87041)
+
 ### Part 02 - Installing Packet Tracer 8.1.1
 
 I started installing packet tracer 8.1.1 through the installer provided in the Canvas module. I launched the installer for a brief successful installation:
