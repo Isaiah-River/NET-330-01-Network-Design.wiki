@@ -112,7 +112,7 @@ With my configuration finished, I opened up the Foster Laptop window, navigated 
 ## Deliverables
 
 #### Deliverable 01 - Screenshot of a successful ping from Foster Laptop to Skiff Server.
-> This deliverable showcases a successful ping from the Foster Laptop (192.168.3.2) to the Skiff Server (192.168.1.2)
+> This deliverable showcases a successful ping from the Foster Laptop (192.168.3.2) to the Skiff Server (192.168.1.2).
 >
 > ![image](https://github.com/user-attachments/assets/8e224ae1-d825-4c6f-ace7-d84dbcaaa4af)
 
