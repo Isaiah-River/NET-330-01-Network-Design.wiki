@@ -93,6 +93,12 @@ show running-config
 
 ![image](https://github.com/user-attachments/assets/1b0db118-d152-4953-bb48-358bc464700e)
 
+With my router configured I went on to configuring the Foster Laptop and Skiff Server.
+
+### Part 03 - Configuring the Foster Laptop and Skiff Server
+
+
+
 ## Deliverables
 
 ## Further Research
