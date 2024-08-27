@@ -32,7 +32,23 @@ To start this lab, we cabled our 1841 router, and our two Netgear switches with 
 
 ### Part 02 - Connecting to our router's console
 
+With our hardware wired up, we moved onto connecting to our router's console. In order to do this, we wired up a serial console cable into the our router's console port, and into our Workstation. From here we opened up device manager, and took not of what COM port our serial console cable was using (COM3 in our case). We then opened up PuTTY, and changed our connection type to serial, and set our serial line to COM3. 
 
+![image](https://github.com/user-attachments/assets/95376447-520e-4d65-b3ce-d20cde5b4020)
+
+After this we went to the serial tab underneath connection. Here we ensured our settings were as follows:
+```
+Serial Line to Connect: COM3
+Bits per sec    :  9600 
+Data bits       :     8 
+Parity          :  none 
+Stop bits       :     1 
+Flow control    :  none
+```
+
+![image](https://github.com/user-attachments/assets/6e93b532-9988-4c99-b60c-4bcff2ea0a0d)
+
+After this we hit open, successfully connected into our router, and selected no for the auto-setup options. With this done we were ready to configure our router.
 
 ## Deliverables
 
