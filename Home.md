@@ -31,7 +31,7 @@ This course examines the basic principles and methodologies used in the design o
 ### [Lecture - IP Addressing Review](https://github.com/user-attachments/files/16752448/Week-1-NET-330-Notes.pptx.1.pdf)
 ### Labs
 #### Lab 01-1 - Simple Network Hardware Lab
-#### Lab 01-2 - Register for Cisco Net Academy
+#### [Lab 01-2 - Register for Cisco Net Academy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy)
 > **Overview:**
 >
 > In this [lab](https://github.com/user-attachments/assets/94ac2fa2-752b-4bfa-b890-bd9ecb2042b0), we just ensured that we have registered for Cisco's Packet Tracer 101 course, and that we've installed Packet Tracer 8.1.1
