@@ -19,8 +19,79 @@ In this [lab](https://github.com/user-attachments/assets/93c52dc2-dcf1-4872-9702
 * Analyze details of an HTTP packet.
 
 ## Completing the lab
+### Hardware:
+* One 1841 Router
+* Two 2960-24TT Switches
+* One Laptop-PT
+* One Server-PT
+* Four Straight Through Cables.
 
-### Part 01 - 
+### Part 01 - Setting up and cabling hardware
+
+I started this lab by booting up Packet Tracer. From here I dragged the router, the two switches, and finally the server and laptop onto the working area. I then named each of them appropriately.
+
+![image](https://github.com/user-attachments/assets/1b573353-f98b-4ded-84ed-9df6ec524a34)
+
+I then selected a straight through cable, and cabled FastEthernet0/0 on the CNCS switch to GigabyteEthernet0/1 on the Foster Switch. I then cabled FastEthernet0/1 on the CNCS switch to GigabyteEthernet0/1 on the Skiff switch. I then cabled the GigabyteEthernet0/2 on the Foster switch to the Foster Laptop. Finally I cabled the GigabyteEthernet0/2 on the Skiff switch to the Skiff Server.
+
+![image](https://github.com/user-attachments/assets/04464a7b-f4db-48cb-bdf8-6b61df666146)
+
+With everything cabled I was ready to move onto configuring my router.
+
+### Part 02 - Configuring the CNCS Router
+
+I started configuring the CNCS router by double clicking it in the working zone. I then went to the CLI tab, and hit enter to skip the initial configuration dialogue. I then used the following commands to start configuring the router:
+
+```
+# Elevate terminal
+enable
+
+# Enter configuration terminal
+conf t
+
+# Set hostname
+hostname CNCS-Router
+```
+
+From here it was time to adjust our ethernet ports:
+
+```
+# Select the port 0/0, this will be the port for the Foster end of things.
+int FastEthernet0/0
+
+# Set the IP address to 192.168.3.1 with a /24 subnet.
+ip address 192.168.3.1 255.255.255.0
+
+# Enable the interface.
+no shutdown
+
+# Exit out of adjusting interface 0/0.
+exit
+
+# Select the port 0/1, this will be the port for the Skiff end of things.
+int FastEthernet0/1
+
+# Set the IP address to 192.168.3.1 with a /24 subnet.
+ip address 192.168.1.1 255.255.255.0
+
+# Enable the interface.
+no shutdown
+
+# Exit out of the configuration terminal.
+exit
+exit
+
+# Check the running configuration to ensure that everything has been configured properly.
+show running-config
+```
+
+![image](https://github.com/user-attachments/assets/5ace9d93-4c3e-4659-a3a7-10527f6bcd97)
+
+![image](https://github.com/user-attachments/assets/8fc8f7a8-5c72-43bf-91af-52d6604586f9)
+
+![image](https://github.com/user-attachments/assets/6f60923b-4825-4ba3-b1b3-f4cf93943da4)
+
+![image](https://github.com/user-attachments/assets/1b0db118-d152-4953-bb48-358bc464700e)
 
 ## Deliverables
 
