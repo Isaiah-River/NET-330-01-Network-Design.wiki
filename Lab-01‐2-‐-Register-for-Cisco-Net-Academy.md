@@ -1,9 +1,10 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Part 01 -
-* Deliverables
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy#completing-the-lab)
+    * [Part 01 - Signing up for Cisco's Packet Tracer 101 Course](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy#part-01---signing-up-for-ciscos-packet-tracer-101-course)
+    * [Part 02 - Installing Packet Tracer 8.1.1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy#part-02---installing-packet-tracer-811)
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy#deliverables)
 
 ## Overview
 
