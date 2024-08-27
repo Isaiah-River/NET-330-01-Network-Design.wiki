@@ -97,7 +97,13 @@ With my router configured I went on to configuring the Foster Laptop and Skiff S
 
 ### Part 03 - Configuring the Foster Laptop and Skiff Server
 
+In order to configure the Foster Laptop, I double clicked it within the working area, and selected the desktop tab. From here I selected IP Configuration. I then gave it an IPV4 address to 192.168.3.2, a /24 subnet mask, and a default gateway of 192.168.3.1. 
 
+![image](https://github.com/user-attachments/assets/799da36a-8e47-44e0-9650-d50f935c18df)
+
+I then repeated this process on the Skiff Server, giving it a IPV4 of 192.168.1.2, and a default gateway of 192.168.1.1.
+
+![image](https://github.com/user-attachments/assets/04017646-fa78-4876-9e11-43d2c3c13e26)
 
 ## Deliverables
 
