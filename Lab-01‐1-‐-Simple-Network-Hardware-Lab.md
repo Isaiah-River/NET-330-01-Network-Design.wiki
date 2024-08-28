@@ -138,7 +138,7 @@ With this finished we finally tried pinging Skiff-Server from Foster-Laptop, and
 ![image](https://github.com/user-attachments/assets/3bd5bf84-3f86-4b63-b9b6-25bc68644028)
 
 ## Deliverables
-My submission can be viewed [at this link here](https://github.com/user-attachments/files/16783741/Lab.1-1_.Simple.Network.Hardware.-.Isaiah.River.docx).
+My submission can found [at this link here](https://github.com/user-attachments/files/16783741/Lab.1-1_.Simple.Network.Hardware.-.Isaiah.River.docx).
 
 
 #### Deliverable 01 - Submit a screenshot of a successful ping from Foster-Laptop to Skiff-Server
