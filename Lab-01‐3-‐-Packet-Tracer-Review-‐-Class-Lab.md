@@ -115,6 +115,10 @@ For this next part I had to analyze packet information. I started by going into 
 
 ![image](https://github.com/user-attachments/assets/e5cccfed-2388-4881-b492-e3785b2f350d)
 
+From here I moved forward hop by hop to complete the TCP handshake, and went forward to find an HTTP packet. I then took a snapshot of the HTTP packet's details for my second deliverable.
+
+![image](https://github.com/user-attachments/assets/0cce88ee-52dd-4032-b211-46fa473eb666)
+
 
 ## Deliverables
 
@@ -123,5 +127,9 @@ For this next part I had to analyze packet information. I started by going into 
 >
 > ![image](https://github.com/user-attachments/assets/8e224ae1-d825-4c6f-ace7-d84dbcaaa4af)
 
+#### Deliverable 02 - Screenshot of Details of a HTTP packet.
+> This deliverable shows the details of an HTTP packet after sending a web request from Foster's laptop to Skiff's server.
+>
+> ![image](https://github.com/user-attachments/assets/e6e77a93-1272-4bf7-abab-700f179dcc11)
 
 ## Further Research
