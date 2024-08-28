@@ -37,4 +37,6 @@ After logging into my Cisco account, I went to Help > About to show that Packet 
 
 ## Deliverables
 
-For my deliverable for this lab, I simply had to submit a text box indicating that the lab had been completed.
+#### Deliverable 01 - Submit a note saying that you registered and installed/run Packet Tracer successfully.
+> For my deliverable for this lab, I simply just submitted a text box indicating that the lab had been completed.
+
