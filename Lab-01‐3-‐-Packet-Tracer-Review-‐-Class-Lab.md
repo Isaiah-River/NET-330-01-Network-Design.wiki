@@ -107,7 +107,7 @@ I then repeated this process on the Skiff Server, giving it a IPv4 of 192.168.1.
 
 With my configuration finished, I opened up the Foster Laptop window, navigated to Desktop, and select Command Prompt. Here I ran the command `ping 192.168.1.2 -n 1`. I screenshot the successful ping for my first deliverable. 
 
-![image](https://github.com/user-attachments/assets/21e96433-f149-4c30-af40-e9e0326539b4)
+![image](https://github.com/user-attachments/assets/fb70e6f6-7a30-4c9a-9527-d62a4fdf2638)
 
 ### Part 04 - Traffic analysis
 
@@ -125,7 +125,7 @@ From here I moved forward hop by hop to complete the TCP handshake, and went for
 #### Deliverable 01 - Screenshot of a successful ping from Foster Laptop to Skiff Server.
 > This deliverable showcases a successful ping from the Foster Laptop (192.168.3.2) to the Skiff Server (192.168.1.2).
 >
-> ![image](https://github.com/user-attachments/assets/8e224ae1-d825-4c6f-ace7-d84dbcaaa4af)
+> ![image](https://github.com/user-attachments/assets/fb70e6f6-7a30-4c9a-9527-d62a4fdf2638)
 
 #### Deliverable 02 - Screenshot of Details of a HTTP packet.
 > This deliverable shows the details of an HTTP packet after sending a web request from Foster's laptop to Skiff's server.
