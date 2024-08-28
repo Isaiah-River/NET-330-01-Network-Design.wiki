@@ -144,5 +144,3 @@ With this finished we finally tried pinging Skiff-Server from Foster-Laptop, and
 > ![image](https://github.com/user-attachments/assets/e67145d6-7a5e-47e5-96e6-4b2f1fcb424b)
 >
 > ![image](https://github.com/user-attachments/assets/3bd5bf84-3f86-4b63-b9b6-25bc68644028)
-
-## Further Research
