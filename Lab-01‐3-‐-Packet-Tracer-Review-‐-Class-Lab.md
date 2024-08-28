@@ -10,7 +10,6 @@
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#deliverables)
     * [Deliverable 01 - Screenshot of a successful ping from Foster Laptop to Skiff Server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#deliverable-01---screenshot-of-a-successful-ping-from-foster-laptop-to-skiff-server)
     * [Deliverable 02 - Screenshot of Details of a HTTP packet](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#deliverable-02---screenshot-of-details-of-a-http-packet)
-* Further Research
 
 ## Overview
 
