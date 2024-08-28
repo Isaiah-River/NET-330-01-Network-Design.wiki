@@ -119,6 +119,31 @@ From here I moved forward hop by hop to complete the TCP handshake, and went for
 
 ![image](https://github.com/user-attachments/assets/0cce88ee-52dd-4032-b211-46fa473eb666)
 
+With my deliverables captured, I moved onto getting some practice saving my router's configuration.
+
+### Part 05 - Practice saving router configuration
+
+I started by returning to real-time mode by selecting the clock in the bottom right. After this I double clicked the CNCS router, went to the config tab, and saved the NVRAM. 
+
+![image](https://github.com/user-attachments/assets/02f1a482-af57-41f8-9173-a9d38e88c80e)
+
+Alternatively, I could have gone to the CLI tab and run the following command to copy my current running-config to my startup-config:
+
+```
+copy running-config startup-config
+```
+
+After this I powered off, and powered on my router, and pressed the fast forward button to get the links back. Once everything was up, I went back to the CLI tab and ensured that each interface was still assigned with an IP address:
+
+```
+# Elevate CLI
+enable
+
+# Check the running configuration
+show running-config
+```
+
+![image](https://github.com/user-attachments/assets/2bbe4e50-47ac-4409-9d54-ccd80f6ef530)
 
 ## Deliverables
 
