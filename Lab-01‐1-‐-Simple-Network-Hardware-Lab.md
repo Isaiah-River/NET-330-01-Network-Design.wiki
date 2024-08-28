@@ -143,7 +143,9 @@ With this finished we finally tried pinging Skiff-Server from Foster-Laptop, and
 > These screenshots shows a successful ping from our Foster-Laptop to the Skiff-Server after a successful configuration.
 >
 > ![image](https://github.com/user-attachments/assets/e67145d6-7a5e-47e5-96e6-4b2f1fcb424b)
+>
 > This screenshot indicates a successful ping from the Foster laptop to the Skiff server.
 > 
 > ![image](https://github.com/user-attachments/assets/3bd5bf84-3f86-4b63-b9b6-25bc68644028)
+>
 > This screenshot indicates a successful ping from the Skiff server to the Foster Laptop.
