@@ -3,7 +3,7 @@
     * [Course Description](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#course-description)
     * [Topic Coverage](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#topic-coverage)
 * [Course Progression](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#course-progression)
-    * [Week 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-1)
+    * [Week 1:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-1)
         * [Labs:]()
             * [Lab 01-1 - Simple Network Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-01-1---simple-network-hardware-lab)
             * [Lab 01-2 - Register for Cisco Net Academy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-01-2---register-for-cisco-net-academy)
@@ -34,7 +34,7 @@ This course examines the basic principles and methodologies used in the design o
 # Course Progression
 ## Week 1 
 #### [Lecture - IP Addressing Review](https://github.com/user-attachments/files/16752448/Week-1-NET-330-Notes.pptx.1.pdf)
-### Labs
+### Labs:
 * #### [Lab 01-1 - Simple Network Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab)
 > **Overview:**
 > In this [lab](https://github.com/user-attachments/assets/f03473b4-2040-4217-95e1-7c12fce3937b), we did some basic hands-on review by hooking up a CNCS router to two switches. We then connecting a Kali VM to each of these switches, and configured each VM as well as the router so that each of VMs would be able to ping one another.
@@ -68,7 +68,7 @@ This course examines the basic principles and methodologies used in the design o
 > * Successfully ping the server from the laptop.
 > * Analyze details of an HTTP packet.
 
-### Assignments
+### Assignments:
 * #### Assignment 01-1 - IP Addressing Assignment
 
 <!--Back to Top button-->
