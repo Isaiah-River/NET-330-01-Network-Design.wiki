@@ -4,11 +4,11 @@
     * [Topic Coverage](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#topic-coverage)
 * [Course Progression](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#course-progression)
     * [Week 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-1)
-        * [Labs ]()
+        * [Labs:]()
             * [Lab 01-1 - Simple Network Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-01-1---simple-network-hardware-lab)
             * [Lab 01-2 - Register for Cisco Net Academy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-01-2---register-for-cisco-net-academy)
             * [Lab 01-3 - Packet Tracer Review-Class Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-01-3---packet-tracer-review-class-lab)
-        * [Assignments](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments)
+        * [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments)
             * [Assignment 01-1 - IP Addressing Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignment-01-1---ip-addressing-assignment)
 
 # Course Overview
