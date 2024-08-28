@@ -3,13 +3,13 @@
 * [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#objectives)
 * [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#completing-the-lab)
     * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#hardware)
-    * Part 01 - Setting up and cabling hardware
-    * Part 02 - Configuring the CNCS Router
-    * Part 03 - Configuring the Foster Laptop and Skiff Server
-    * Part 04 - Traffic analysis
+    * [Part 01 - Setting up and cabling hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#part-01---setting-up-and-cabling-hardware)
+    * [Part 02 - Configuring the CNCS Router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#part-02---configuring-the-cncs-router)
+    * [Part 03 - Configuring the Foster Laptop and Skiff Server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#part-03---configuring-the-foster-laptop-and-skiff-server)
+    * [Part 04 - Traffic analysis](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#part-04---traffic-analysis)
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#deliverables)
-    * Deliverable 01 - Screenshot of a successful ping from Foster Laptop to Skiff Server
-    * Deliverable 02 - Screenshot of Details of a HTTP packet
+    * [Deliverable 01 - Screenshot of a successful ping from Foster Laptop to Skiff Server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#deliverable-01---screenshot-of-a-successful-ping-from-foster-laptop-to-skiff-server)
+    * [Deliverable 02 - Screenshot of Details of a HTTP packet](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab#deliverable-02---screenshot-of-details-of-a-http-packet)
 * Further Research
 
 ## Overview
