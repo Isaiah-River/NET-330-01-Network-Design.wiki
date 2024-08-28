@@ -40,3 +40,7 @@ After logging into my Cisco account, I went to Help > About to show that Packet 
 #### Deliverable 01 - Submit a note saying that you registered and installed/run Packet Tracer successfully.
 > For my deliverable for this lab, I simply just submitted a text box indicating that the lab had been completed.
 
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
