@@ -109,6 +109,13 @@ With my configuration finished, I opened up the Foster Laptop window, navigated 
 
 ![image](https://github.com/user-attachments/assets/21e96433-f149-4c30-af40-e9e0326539b4)
 
+### Part 04 - Traffic analysis
+
+For this next part I had to analyze packet information. I started by going into simulation mode by selecting the stop watch in the bottom right corner. After this I went to the Foster Laptop, and underneath the desktop tab I opened up web browser. I then entered the address of the Skiff Server (192.168.1.2) and hit go. This causes a packet to start traveling from the Foster Laptop.
+
+![image](https://github.com/user-attachments/assets/e5cccfed-2388-4881-b492-e3785b2f350d)
+
+
 ## Deliverables
 
 #### Deliverable 01 - Screenshot of a successful ping from Foster Laptop to Skiff Server.
