@@ -33,7 +33,7 @@ This course examines the basic principles and methodologies used in the design o
 
 # Course Progression
 ## Week 1 
-### [Lecture - IP Addressing Review](https://github.com/user-attachments/files/16752448/Week-1-NET-330-Notes.pptx.1.pdf)
+#### [Lecture - IP Addressing Review](https://github.com/user-attachments/files/16752448/Week-1-NET-330-Notes.pptx.1.pdf)
 ### Labs
 #### Lab 01-1 - Simple Network Hardware Lab
 #### [Lab 01-2 - Register for Cisco Net Academy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy)
