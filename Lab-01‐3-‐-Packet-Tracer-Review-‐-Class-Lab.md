@@ -151,6 +151,8 @@ show running-config
 ![image](https://github.com/user-attachments/assets/2bbe4e50-47ac-4409-9d54-ccd80f6ef530)
 
 ## Deliverables
+My submission can found [at this link here](https://github.com/user-attachments/files/16787209/Lab.1-3.Packet.Tracer.Review-Class.Lab.-.Isaiah.River.docx).
+
 
 #### Deliverable 01 - Screenshot of a successful ping from Foster Laptop to Skiff Server.
 > This deliverable showcases a successful ping from the Foster Laptop (192.168.3.2) to the Skiff Server (192.168.1.2).
