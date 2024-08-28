@@ -8,7 +8,7 @@
     * [Part 03 - Configuring our router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab#part-03---configuring-our-router)
     * [Part 04 - Configuring Kali & testing our setup](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab#part-04---configuring-kali--testing-our-setup)
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab#deliverables)
-
+    * [Deliverable 01 - Submit a screenshot of a successful ping from Foster-Laptop to Skiff-Server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab#deliverable-01---submit-a-screenshot-of-a-successful-ping-from-foster-laptop-to-skiff-server)
 ## Overview
 
 In this [lab](https://github.com/user-attachments/assets/f03473b4-2040-4217-95e1-7c12fce3937b), we did some basic hands-on review by hooking up a CNCS router to two switches. We then connecting a Kali VM to each of these switches, and configured each VM as well as the router so that each of VMs would be able to ping one another.
