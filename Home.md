@@ -23,13 +23,13 @@
 # Course Overview
 ### Course Description
 
-This course examines the basic principles and methodologies used in the design of both local and wide area networks. Topics include network options analysis, component and protocol selection, performance considerations and RFP development.
+This course examines the basic principles and methodologies for designing local and wide area networks. Topics include network options analysis, component and protocol selection, performance considerations, and RFP development.
 
 ### Topic Coverage
 
 * The role of network devices, operating systems, and protocols in a working network
 * Factors affecting network performance evolution of networks
-* Cost benefit analysis of network changes
+* Cost-benefit analysis of network changes
 * Network Security
 * LAN and WAN design
 * Wireless networking and emergent technologies
@@ -47,7 +47,7 @@ This course examines the basic principles and methodologies used in the design o
 * #### [Lab 01-1 - Simple Network Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab)
 > **Overview:**
 >
-> In this [lab](https://github.com/user-attachments/assets/f03473b4-2040-4217-95e1-7c12fce3937b), we did some basic hands-on review by hooking up a CNCS router to two switches. We then connecting a Kali VM to each of these switches, and configured each VM as well as the router so that each of VMs would be able to ping one another.
+> In this [lab](https://github.com/user-attachments/assets/f03473b4-2040-4217-95e1-7c12fce3937b), we did some basic hands-on review by hooking up a CNCS router to two switches. We then connected a Kali VM to each of these switches and configured each VM as well as the router so that each of the VMs would be able to ping one another.
 >
 > **Objectives:**
 >
@@ -60,7 +60,7 @@ This course examines the basic principles and methodologies used in the design o
 * #### [Lab 01-2 - Register for Cisco Net Academy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy)
 > **Overview:**
 >
-> In this [lab](https://github.com/user-attachments/assets/94ac2fa2-752b-4bfa-b890-bd9ecb2042b0), we just ensured that we have registered for Cisco's Packet Tracer 101 course, and that we've installed Packet Tracer 8.1.1
+> In this [lab](https://github.com/user-attachments/assets/94ac2fa2-752b-4bfa-b890-bd9ecb2042b0), we just ensured that we have registered for Cisco's Packet Tracer 101 course and that we've installed Packet Tracer 8.1.1
 >
 > **Objectives:**
 >
