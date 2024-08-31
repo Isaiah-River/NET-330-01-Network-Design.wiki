@@ -2,12 +2,12 @@
 * [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#overview)
 * [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#objectives)
 * [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#completing-the-assignment)
-    * Question 01
-    * Question 02
-    * Question 03
-    * Question 04
-    * Question 05
-    * Question 06
+    * Question 01 - Converting decimal IPs into binary
+    * Question 02 - Converting binary netmasks into CIDR notation
+    * Question 03 - Converting binary IPs and CIDR notation netmasks into binary
+    * Question 04 - Determining Net and Host IDs
+    * Question 05 - Retrieving IP information from a home network
+    * Question 06 - Recent news on IPv6 adoption
 * [Submission](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#submission)
 
 ## Overview
@@ -49,7 +49,7 @@ The prompt:
 
 My answer:
 
-### Question 03 -
+### Question 03 - Converting binary IPs and CIDR notation netmasks into binary
 
 The prompt:
 > **Given the following, write the IP address and Network Mask in binary:**
@@ -60,11 +60,39 @@ The prompt:
 >
 > **c) 178.27.16.207 netmak /23**
 
-### Question 04
+My answer:
 
-### Question 05
+### Question 04 - Determining Net and Host IDs
+The prompt:
+> **For the question above - what is the Net ID and Host ID for a, b, and c**
 
-### Question 06
+My answer:
+
+### Question 05 - Retrieving IP information from a home network
+
+The prompt:
+> **While connected to your home network, gather your IP information and document the following:**
+>
+> **IPv4 Address:**
+>
+> **Netmask:**
+>
+> **Default Gateway:**
+>
+> **Host ID:**
+>
+> **Net ID:**
+>
+> **IPv6 Address**
+
+My answer:
+
+### Question 06 - Recent news on IPv6 adoption
+
+The prompt:
+> **Find a recent (last 6 months) news article/posting on IPv6 adoption. Cite the article and using bullet points - highlight some key statements and relevant statistics.**
+
+My answer:
 
 ## Submission
 My submission can be viewed [here](https://github.com/user-attachments/assets/156d1623-06c7-4cf4-95fe-c2a60c688b95).
