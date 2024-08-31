@@ -7,7 +7,7 @@
 * Further Research
 
 ## Overview
-This assignment served as a review and practice with IP addressing, covering several basic topics touched on by previous NET classes.
+In this [assignment](https://github.com/user-attachments/assets/24181cf9-816c-4ebd-8855-7ff80d998502), I reviewed and got more practice with IP addressing, covering several basic topics touched on by previous NET classes.
 
 ## Objectives
 * Converting decimal addresses into binary.
