@@ -81,6 +81,18 @@ This course examines the basic principles and methodologies for designing local 
 
 ### Assignments:
 * #### Assignment 01-1 - IP Addressing Assignment
+> **Overview:**
+>
+> This assignment served as a review and practice with IP addressing, covering several basic topics touched on by previous NET classes.
+>
+> **Objectives:**
+>
+> * Converting decimal addresses into binary.
+> * Annotating binary place values within an IP octet.
+> * Converting binary netmasks into CIDR notation.
+> * Determining Net and Host IDs from an IP with a netmask.
+> * Collecting various network information from our local network.
+> * Looking into recent news regarding IPv6 adoption.
 
 <!--Back to Top button-->
 <p align="center";>
