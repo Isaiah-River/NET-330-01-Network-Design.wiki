@@ -1,10 +1,9 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the assignment
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#objectives)
+* [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#completing-the-assignment)
     * Part 01 -
-* Deliverables
-* Further Research
+* [Submission](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#submission)
 
 ## Overview
 In this [assignment](https://github.com/user-attachments/assets/24181cf9-816c-4ebd-8855-7ff80d998502), I reviewed and got more practice with IP addressing, covering several basic topics touched on by previous NET classes.
