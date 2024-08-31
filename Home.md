@@ -80,7 +80,7 @@ This course examines the basic principles and methodologies for designing local 
 > * Analyze details of an HTTP packet.
 
 ### Assignments:
-* #### Assignment 01-1 - IP Addressing Assignment
+* #### [Assignment 01-1 - IP Addressing Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment)
 > **Overview:**
 >
 > This assignment served as a review and practice with IP addressing, covering several basic topics touched on by previous NET classes.
