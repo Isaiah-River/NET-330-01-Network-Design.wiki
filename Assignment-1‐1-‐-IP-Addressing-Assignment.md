@@ -2,12 +2,12 @@
 * [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#overview)
 * [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#objectives)
 * [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#completing-the-assignment)
-    * Question 01 - Converting decimal IPs into binary
-    * Question 02 - Converting binary netmasks into CIDR notation
-    * Question 03 - Converting binary IPs and CIDR notation netmasks into binary
-    * Question 04 - Determining Net and Host IDs
-    * Question 05 - Retrieving IP information from a home network
-    * Question 06 - Recent news on IPv6 adoption
+    * [Question 01 - Converting decimal IPs into binary](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#question-01---converting-decimal-ips-into-binary)
+    * [Question 02 - Converting binary netmasks into CIDR notation](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#question-02---converting-binary-netmasks-into-cidr-notation)
+    * [Question 03 - Converting binary IPs and CIDR notation netmasks into binary](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#question-03---converting-binary-ips-and-cidr-notation-netmasks-into-binary)
+    * [Question 04 - Determining Net and Host IDs](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#question-04---determining-net-and-host-ids)
+    * [Question 05 - Retrieving IP information from a home network](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#question-05---retrieving-ip-information-from-a-home-network)
+    * [Question 06 - Recent news on IPv6 adoption](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#question-06---recent-news-on-ipv6-adoption)
 * [Submission](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment#submission)
 
 ## Overview
