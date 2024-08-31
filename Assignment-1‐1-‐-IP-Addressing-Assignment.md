@@ -21,6 +21,5 @@ This assignment served as a review and practice with IP addressing, covering sev
 
 ### Part 01 - 
 
-## Deliverables
-
-## Further Research
+## Submission
+My submission can be viewed [here](https://github.com/user-attachments/assets/156d1623-06c7-4cf4-95fe-c2a60c688b95).
