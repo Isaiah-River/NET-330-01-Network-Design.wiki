@@ -9,7 +9,6 @@
 [Assignments:]()
 * [Assignment 1-1 - IP Addressing Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment)
 
-<!--
 ***
 
 ### [Week 2:]()
@@ -20,6 +19,7 @@
 [Assignments:]()
 * [Assignment 00-0]()
 
+<!--
 ***
 
 ### [Week 3:]()
