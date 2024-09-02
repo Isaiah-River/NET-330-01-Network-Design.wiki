@@ -100,6 +100,10 @@ This course examines the basic principles and methodologies for designing local 
 
 #### [Lecture - Subnetting In Detail](https://github.com/user-attachments/files/16840078/NET-330-Week2-SubnettingDetailed.pptx.pdf)
 
+### Labs:
+
+### Assignments:
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
