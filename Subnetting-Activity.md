@@ -2,9 +2,9 @@
 * [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#overview)
 * [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#objectives)
 * [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#completing-the-assignment)
-    * Question 1 - 
-    * Question 2 - 
-    * Question 3 - 
+    * Question 1 - IP table review
+    * Question 2 - More IP table review
+    * Question 3 - Subnetting review
 
 ## Overview
 
@@ -17,7 +17,7 @@ In this [assignment](https://github.com/user-attachments/assets/5d6a8fd0-7b5c-41
 
 ## Completing the assignment
 
-### Question 01 - 
+### Question 01 - IP table review
 
 **The prompt:**
 > Review the following diagram:
@@ -44,7 +44,7 @@ In this [assignment](https://github.com/user-attachments/assets/5d6a8fd0-7b5c-41
 > | Sales Office     | `192.168.8.0`     | `255.255.255.0` | `/24`           | `192.168.8.1`     | `192.168.8.254`  |
 > | Telecommuter VPN | `192.168.9.0`     | `255.255.255.0` | `/24`           | `192.168.9.1`     | `192.168.9.254`  |
 
-### Question 02 - 
+### Question 02 - More IP table review
 
 The prompt:
 > Review the following diagram:
@@ -70,7 +70,7 @@ My answer:
 > | Skiff 100   | 216.93.145.0    | `/27`           | 216.93.145.1    | `216.93.145.30`  |
 > | Joyce 310   | `216.93.145.32`   | `/27`           | `216.93.145.33`   | `216.93.145.62`  |
 
-### Question 03 - 
+### Question 03 - Subnetting review
 
 The prompt:
 > Consider the network 162.241.216.0/21.
