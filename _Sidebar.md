@@ -14,10 +14,10 @@
 ### [Week 2:]()
 
 [Labs:]()
-* [Lab 00-0]()
+* [Lab X]()
 
 [Assignments:]()
-* [Assignment 00-0]()
+* [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity)
 
 <!--
 ***
