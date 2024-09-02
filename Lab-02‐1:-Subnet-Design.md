@@ -28,6 +28,8 @@ To start this lab we first began by creating a IP table that we will use to comp
 | 210  | FSWireless  | 650          | 10.1.4.0   | /22     | 10.1.4.1        |
 
 ### Part 02 - Packet Tracer Edge Switches Configuration
+
+With my IP table finished, I moved onto working with Packet Tracer. I started by downloading a [template file](https://github.com/user-attachments/files/16840899/NET-330-Module2-Subnet_starter-file-19.zip).
 ### Part 03 - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
 ### Part 05 - Enable Routing
