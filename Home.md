@@ -94,6 +94,12 @@ This course examines the basic principles and methodologies for designing local 
 > * Collecting various network information from our local network.
 > * Looking into recent news regarding IPv6 adoption.
 
+## Week 2
+
+#### [Lecture - Subnetting, VLANs, & Cisco Commands](https://github.com/user-attachments/files/16840065/NET-330-Week2-SubnettingVLANsCisco.pptx.pdf)
+
+#### [Lecture - Subnetting In Detail](https://github.com/user-attachments/files/16840078/NET-330-Week2-SubnettingDetailed.pptx.pdf)
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
