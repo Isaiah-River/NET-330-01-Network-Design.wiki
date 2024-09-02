@@ -5,8 +5,12 @@
 
 ## Overview
 
+In this [assignment](https://github.com/user-attachments/assets/5d6a8fd0-7b5c-417a-8184-9c604177130a), I reviewed subnetting by completing some IP tables.
 
 ## Objectives
+
+* Determine the most efficient subnet mask to use.
+* Calculate and complete IP tables.
 
 ## Completing the assignment
 
@@ -31,11 +35,11 @@
 
 > | Location         | Network Address | Subnet Mask   | CIDR Notation | First Usable IP | Last Usable IP |
 > |------------------|-----------------|---------------|---------------|-----------------|----------------|
-> | Main Office      | 192.168.0.0     | 255.255.252.0 | /22           | 192.168.0.1     | 192.168.3.254  |
-> | Research Lab     | 192.168.4.0     | 255.255.254.0 | /23           | 192.168.4.1     | 192.168.5.254  |
-> | Manufacturing    | 192.168.6.0     | 255.255.254.0 | /23           | 192.168.6.1     | 192.168.7.254  |
-> | Sales Office     | 192.168.8.0     | 255.255.255.0 | /24           | 192.168.8.1     | 192.168.8.254  |
-> | Telecommuter VPN | 192.168.9.0     | 255.255.255.0 | /24           | 192.168.9.1     | 192.168.9.254  |
+> | Main Office      | 192.168.0.0     | `255.255.252.0` | `/22`           | `192.168.0.1`     | `192.168.3.254`  |
+> | Research Lab     | `192.168.4.0`     | `255.255.254.0` | `/23`           | `192.168.4.1`     | `192.168.5.254`  |
+> | Manufacturing    | `192.168.6.0`     | `255.255.254.0` | `/23`           | `192.168.6.1`     | `192.168.7.254`  |
+> | Sales Office     | `192.168.8.0`     | `255.255.255.0` | `/24`           | `192.168.8.1`     | `192.168.8.254`  |
+> | Telecommuter VPN | `192.168.9.0`     | `255.255.255.0` | `/24`           | `192.168.9.1`     | `192.168.9.254`  |
 
 ### Question 02 - 
 
@@ -57,6 +61,12 @@ The prompt:
 
 My answer:
 
+> | Location    | Network Address | CIDR Notation | First Usable IP | Last Usable IP |
+> |-------------|-----------------|---------------|-----------------|----------------|
+> | Foster Hall | 216.93.144.0    | `/24`           | 216.93.144.1    | `216.93.144.254` |
+> | Skiff 100   | 216.93.145.0    | `/27`           | 216.93.145.1    | `216.93.145.30`  |
+> | Joyce 310   | `216.93.145.32`   | `/27`           | `216.93.145.33`   | `216.93.145.62`  |
+
 ### Question 03 - 
 
 The prompt:
@@ -73,19 +83,19 @@ The prompt:
 My answer:
 > How many usable (host) IP's does the customer have on this network? 
 >
-> 2046
+> `2046`
 >
 > What is the first usable IP? 
 >
-> 162.241.216.1
+> `162.241.216.1`
 >
 > What is the last usable IP? 
 >
-> 162.241.223.254
+> `162.241.223.254`
 >
 > What is this network's broadcast address? 
 >
-> 162.241.223.255
+> `162.241.223.255`
 
 ## Submission
 My submission can be viewed [here](https://github.com/user-attachments/assets/0e2bd2e2-79ec-4c50-ad2a-46c4d5c8b695).
