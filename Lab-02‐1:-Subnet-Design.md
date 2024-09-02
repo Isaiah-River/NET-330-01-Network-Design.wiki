@@ -15,7 +15,7 @@ In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18
 
 ### Part 01 - Completing an IP table.
 
-To start this lab we first began by creating a IP table that we will use to complete the rest of this lab. I was given several networks, with a required amount of host needed.
+To start this lab we first began by creating a IP table that we will use to complete the rest of this lab. I was given a list of several networks, with a required amount of host needed, and an assigned VLAN number.
 
 | VLAN | VLAN_NAME   | Hosts Needed | Network    | Netmask | Router Address  |
 |------|-------------|--------------|------------|---------|-----------------|
