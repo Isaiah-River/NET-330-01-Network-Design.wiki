@@ -102,6 +102,12 @@ This course examines the basic principles and methodologies for designing local 
 
 ### Labs:
 
+* #### Lab 2-1: Subnet Design
+> **Overview:**
+>
+> **Objectives:**
+>
+
 ### Assignments:
 * #### Subnetting Activity
 > **Overview:**
