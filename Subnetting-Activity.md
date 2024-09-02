@@ -2,9 +2,9 @@
 * [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#overview)
 * [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#objectives)
 * [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#completing-the-assignment)
-    * Question 1 - IP table review
-    * Question 2 - More IP table review
-    * Question 3 - Subnetting review
+    * [Question 1 - IP table review](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#question-01---ip-table-review)
+    * [Question 2 - More IP table review](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#question-02---more-ip-table-review)
+    * [Question 3 - Subnetting review](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#question-03---subnetting-review)
 
 ## Overview
 
