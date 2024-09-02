@@ -103,6 +103,17 @@ This course examines the basic principles and methodologies for designing local 
 ### Labs:
 
 ### Assignments:
+* #### Subnetting Activity
+> **Overview:**
+>
+> **Objectives:**
+>
+
+* #### Subnetting Homework
+> **Overview:**
+>
+> **Objectives:**
+>
 
 <!--Back to Top button-->
 <p align="center";>
