@@ -1,7 +1,7 @@
 # Navigation
-* [Overview]()
-* [Objectives]()
-* [Completing the assignment]()
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#objectives)
+* [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity#completing-the-assignment)
     * Question 1 - 
     * Question 2 - 
     * Question 3 - 
