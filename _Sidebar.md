@@ -1,22 +1,22 @@
 #  [Home](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki)
-### [Week 1:]()
+### [Week 1:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-1)
 
-[Labs:]()
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs)
 * [Lab 01-1 - Simple Network Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab)
 * [Lab 01-2 - Register for Cisco Net Academy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%902-%E2%80%90-Register-for-Cisco-Net-Academy)
 * [Lab 01-3 - Packet Tracer Review - Class Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%903-%E2%80%90-Packet-Tracer-Review-%E2%80%90-Class-Lab)
 
-[Assignments:]()
+[Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments)
 * [Assignment 1-1 - IP Addressing Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-1%E2%80%901-%E2%80%90-IP-Addressing-Assignment)
 
 ***
 
-### [Week 2:]()
+### [Week 2:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-2)
 
-[Labs:]()
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-1)
 * [Lab X]()
 
-[Assignments:]()
+[Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-1)
 * [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity)
 
 <!--
