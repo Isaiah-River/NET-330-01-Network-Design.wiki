@@ -14,7 +14,7 @@ In this [assignment](https://github.com/user-attachments/assets/5d6a8fd0-7b5c-41
 
 ## Completing the assignment
 
-### Question 01 - Subnetting table
+### Question 01 - 
 
 **The prompt:**
 > Review the following diagram:
