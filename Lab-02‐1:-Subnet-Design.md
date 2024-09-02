@@ -27,6 +27,11 @@ To start this lab we first began by creating a IP table that we will use to comp
 | 200  | StuWireless | 900          | 10.1.0.0   | /22     | 10.1.0.1        |
 | 210  | FSWireless  | 650          | 10.1.4.0   | /22     | 10.1.4.1        |
 
+### Part 02 - Packet Tracer Edge Switches Configuration
+### Part 03 - Configure Trunking
+### Part 04 - Connect Edge Switches to Core
+### Part 05 - Enable Routing
+### Part 06 - Configure East-West Trunk
 
 ## Deliverables
 
