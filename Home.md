@@ -113,11 +113,14 @@ This course examines the basic principles and methodologies for designing local 
 >
 
 ### Assignments:
-* #### Subnetting Activity
+* #### [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity)
 > **Overview:**
 >
-> **Objectives:**
+> In this [assignment](https://github.com/user-attachments/assets/5d6a8fd0-7b5c-417a-8184-9c604177130a), I reviewed subnetting by completing some IP tables.
 >
+> **Objectives:**
+> * Determine the most efficient subnet mask to use.
+> * Calculate and complete IP tables.
 
 * #### Subnetting Homework
 > **Overview:**
