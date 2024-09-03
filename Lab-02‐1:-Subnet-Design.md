@@ -234,7 +234,7 @@ This concludes my switch configuration for now, and I went on to cabling the cor
 
 ### Part 04 - Cabling the core switches
 
-To start, I selected the Connections tab on the bottom and selected the cross-over cable. I then cabled FastEthernet 0/1 on each edge switch to FastEthernet0/1-2 on the core switches.
+To start, I selected the Connections tab on the bottom and selected the cross-over cable. I then cabled FastEthernet 0/1 on each edge switch to FastEthernet 0/1-2 on the core switches.
 
 ![image](https://github.com/user-attachments/assets/aa34fea5-5850-45a3-aab2-2cc4b0b0f0d3)
 
