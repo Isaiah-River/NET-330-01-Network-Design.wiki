@@ -329,3 +329,8 @@ copy running-config startup-config
 
 ## Deliverables
 My submission can be found [at this link here](https://github.com/user-attachments/files/16853196/Lab.02-1.zip). The packet tracer file was the only deliverable required for this lab.
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
