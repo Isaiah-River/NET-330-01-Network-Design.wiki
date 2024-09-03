@@ -140,9 +140,13 @@ After configuring my end devices I moved to cabling them to the edge switches.
 
 ### Part 04 - Cabling the edge switches
 
-I started by cabling the FacStaff PCs. I selected copper straight-through cables from the connections tab. I then cabled FastEthernet0 on each PC to its respective switch on FastEthernet0/4-5:
+I started by cabling the FacStaff PCs. I selected copper straight-through cables from the connections tab. I then cabled FastEthernet0 on each PC to its respective switch on the correct interface for the VLAN that is configured for that group (FastEthernet0/4-5):
 
 ![image](https://github.com/user-attachments/assets/02afd732-4513-44a9-83ea-c6432b15c004)
+
+I continued this to complete cabling the rest of the Student PCs on interfaces FastEthernet0/13-14, and Lab1/Lab2 PCs on interfaces FastEthernet0/21-24:
+
+![image](https://github.com/user-attachments/assets/c4122ca6-6d30-4437-827a-0864ff659ea6)
 
 
 
