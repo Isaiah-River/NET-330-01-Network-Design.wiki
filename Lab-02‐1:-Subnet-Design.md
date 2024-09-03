@@ -112,10 +112,22 @@ switchport access vlan 140
 # Exit out of the configuration terminal
 exit
 
-# Save the running config to the startup config
+# Save the running-config to the startup-config
 copy running-config startup-config
 ```
-### Part 03 - Configuring end user devices
+
+With my edge switches configured, I moved on to configuring each of the end devices.
+
+### Part 03 - Configuring end-user devices
+
+I started by configuring each of my FacStaff PCs. I gave each of these a default gateway of 10.1.11.1, a /24 subnet mask of 255.255.255.0, and a valid IP underneath that network (10.1.11.2-7):
+
+![image](https://github.com/user-attachments/assets/2fc30489-d809-4443-af61-b7df6ad7ded9)
+
+Next, I configured each of the Student PCs. I gave each of these a default gateway of 10.1.8.1, a /23 subnet mask of 255.255.254.0, and a valid IP address underneath that network (10.1.8.2-7):
+
+![image](https://github.com/user-attachments/assets/76f742a1-99b5-46a2-8c49-b204be165178)
+
 ### Part 0x - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
 ### Part 05 - Enable Routing
