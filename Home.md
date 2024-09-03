@@ -108,7 +108,7 @@ This course examines the basic principles and methodologies for designing local 
 
 ### Labs:
 
-* #### Lab 02-1: Subnet Design
+* #### [Lab 02-1: Subnet Design](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901:-Subnet-Design)
 > **Overview:**
 >
 > **Objectives:**
