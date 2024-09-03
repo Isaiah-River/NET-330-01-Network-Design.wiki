@@ -111,8 +111,16 @@ This course examines the basic principles and methodologies for designing local 
 * #### [Lab 02-1: Subnet Design](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901:-Subnet-Design)
 > **Overview:**
 >
+> In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18-8f28e91b4c3b), I built a small network design for a school in Packet Tracer to practice using VLANs.
+>
 > **Objectives:**
 >
+> * Building and completing an IP table to fit requirements.
+> * Setting up VLANs across various switches
+> * Configuring PCs with IPv4 information
+> * Using CLI to:
+>     * Configure interfaces VLANs
+>     * Enabling routing on a multi-layer switch
 
 ### Assignments:
 * #### [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity)
@@ -127,16 +135,8 @@ This course examines the basic principles and methodologies for designing local 
 * #### Subnetting Homework
 > **Overview:**
 >
-> In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18-8f28e91b4c3b), I built a small network design for a school in Packet Tracer to practice using VLANs.
->
 > **Objectives:**
 >
-> * Building and completing an IP table to fit requirements.
-> * Setting up VLANs across various switches
-> * Configuring PCs with IPv4 information
-> * Using CLI to:
->     * Configure interfaces VLANs
->     * Enabling routing on a multi-layer switch
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
