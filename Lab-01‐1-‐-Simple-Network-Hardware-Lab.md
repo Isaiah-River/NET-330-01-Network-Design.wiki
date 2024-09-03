@@ -25,8 +25,8 @@ In this [lab](https://github.com/user-attachments/assets/f03473b4-2040-4217-95e1
 
 ### Hardware:
 
-* One [1841 router](https://www.newfanglednetworks.com/cdn/shop/products/N_13_800x.jpg?v=1473084705).
-* Two 2960 switches. For simplicity, we are using [small Netgear switches](https://www.netgear.com/cid/fit/1024x633/to/jpg/https/www.netgear.com/media/Image_1_tcm148-112174.png).
+* 1x [1841 router](https://www.newfanglednetworks.com/cdn/shop/products/N_13_800x.jpg?v=1473084705).
+* 2x 2960 switches. For simplicity, we are using [small Netgear switches](https://www.netgear.com/cid/fit/1024x633/to/jpg/https/www.netgear.com/media/Image_1_tcm148-112174.png).
 * Laptop & server are Ireland Workstations booted to [Kali Linux Thumbdrives](https://www.kali.org/docs/usb/live-usb-install-with-windows/).
 
 ### Part 01 - Hooking up our hardware
