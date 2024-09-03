@@ -304,6 +304,12 @@ switchport trunk allowed vlan add 130
 switchport trunk allowed vlan add 140
 ```
 
+Finally, I cabled these core switches together with copper straight-through cables on the GigabitEthernet 0/1 interface. I then pinged across the network to ensure that PCs could ping other PCs on the other end of the network. 
+
+![image](https://github.com/user-attachments/assets/1345aa50-3033-408d-a991-677372b73ecf)
+
+![image](https://github.com/user-attachments/assets/78613a6b-69a8-470f-85ab-a620708571e5)
+
 ## Deliverables
 
 ## Further Research
