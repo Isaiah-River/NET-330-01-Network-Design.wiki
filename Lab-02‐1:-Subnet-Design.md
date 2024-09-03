@@ -136,6 +136,15 @@ Finally, I configured the Lab2 PC. I gave it a default gateway of 10.1.12.65, a 
 
 ![image](https://github.com/user-attachments/assets/7eb6f05d-a08e-410e-b236-9f22f93b3db8)
 
+After configuring my end devices I moved to cabling them to the edge switches.
+
+### Part 04 - Cabling the edge switches
+
+I started by cabling the FacStaff PCs. I selected copper straight-through cables from the connections tab. I then cabled FastEthernet0 on each PC to its respective switch on FastEthernet0/4-5:
+
+![image](https://github.com/user-attachments/assets/02afd732-4513-44a9-83ea-c6432b15c004)
+
+
 
 ### Part 0x - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
