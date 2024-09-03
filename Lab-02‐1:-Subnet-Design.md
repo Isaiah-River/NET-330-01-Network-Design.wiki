@@ -76,6 +76,9 @@ name Lab2
 From here, I configured my interfaces to use the appropriate VLANs. I did this by running the following commands:
 
 ```
+# Exit vlan configuration
+exit
+
 # Configure the ports 4-12
 interface range FastEthernet 0/4-12
 
