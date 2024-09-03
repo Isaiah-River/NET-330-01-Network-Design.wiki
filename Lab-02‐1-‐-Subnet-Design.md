@@ -14,7 +14,7 @@
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design#deliverables)
 
 ## Overview
-In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18-8f28e91b4c3b), I built a small network design for a school in Packet Tracer to practice using VLANs.
+In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18-8f28e91b4c3b), I built a small network design for a school in Packet Tracer to get some practice subnetting and using VLANs.
 
 ## Objectives
 * Building and completing an IP table to fit requirements.
