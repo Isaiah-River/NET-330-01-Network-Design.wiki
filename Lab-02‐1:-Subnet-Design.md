@@ -106,7 +106,8 @@ interface range FastEthernet 0/21-24
 # West-Edge-02 switch ONLY - Set each of these interfaces to set the switch port mode to access, and use the VLAN 140 (Lab2)
 switchport access vlan 140
 ```
-### Part 03 - Configure Trunking
+### Part 03 - Configuring end user devices
+### Part 0x - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
 ### Part 05 - Enable Routing
 ### Part 06 - Configure East-West Trunk
