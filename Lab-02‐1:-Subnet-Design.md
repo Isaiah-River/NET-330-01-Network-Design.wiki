@@ -188,6 +188,19 @@ vlan 140'
 
 # Name the VLAN to 'Lab2'
 name Lab2
+
+# Configure interfaces FastEthernet 0/1-2
+interface range FastEthernet 0/1-2
+
+# Set the switchport mode to trunk and the encapsulation method to dot1q
+switchport trunk encapsulation dot1q
+switchport mode trunk
+
+# Set trunk access for the newly created VLANs (100, 110, 130, 140)
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+switchport trunk allowed vlan add 130
+switchport trunk allowed vlan add 140
 ```
 
 ### Part 0x - Connect Edge Switches to Core
