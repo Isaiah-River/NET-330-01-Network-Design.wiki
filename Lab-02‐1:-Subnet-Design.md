@@ -2,7 +2,14 @@
 * Overview
 * Objectives
 * Completing the lab
-    * Part 01 -
+    * Hardware
+    * Part 01 - Completing an IP table
+    * Part 02 - Packet Tracer Edge Switches Configuration
+    * Part 03 - Configuring end-user devices
+    * Part 04 - Cabling the edge switches
+    * 
+    * 
+
 * Deliverables
 * Further Research
 
@@ -27,7 +34,7 @@ In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18
 * 16x Copper Straight-Through Cables
 * 4x Copper Cross-Over Cables
 
-### Part 01 - Completing an IP table.
+### Part 01 - Completing an IP table
 
 To start this lab we first began by creating an IP table that we will use to complete the rest of this lab. I was given a list of several networks, with the required number of hosts, and an assigned VLAN number.
 
@@ -159,7 +166,7 @@ With each of my PCs cabled, I tested that they had been configured properly. I p
 
 With my PCs communicating properly, I moved on to configuring the core switches.
 
-### Part 04 - Configure switches for trunking
+### Part 05 - Configure switches for trunking
 
 To configure each of the core switches, I double-clicked them and went to the CLI tab. Here I ran the following commands:
 
@@ -237,7 +244,7 @@ switchport trunk allowed vlan add 140
 
 This concludes my switch configuration for now, and I went on to cabling the core switches to the edge switches. 
 
-### Part 04 - Cabling the core switches
+### Part 06 - Cabling the core switches
 
 To start, I selected the Connections tab on the bottom and selected the cross-over cable. I then cabled FastEthernet 0/1 on each edge switch to FastEthernet 0/1-2 on the core switches.
 
@@ -250,7 +257,7 @@ After this, I verified that each PC on a VLAN could ping a PC on the same VLAN o
 
 Next, I went on to enable routing on the multi-layer core switches.
 
-### Part 05 - Enable Routing
+### Part 07 - Enable Routing
 
 To set up routing, I started by going back to the CLI tab on the East-Core-Switch. Here I ran the following commands to enable IP routing, and configure each VLAN with an IP:
 
@@ -282,7 +289,7 @@ ip address 10.1.12.65 255.255.255.192
 ```
 With this all finished, I went on to configure the East and West core switches for trunk access between each other.
 
-### Part 06 - Configure East-West Trunk
+### Part 08 - Configure East-West Trunk
 
 To configure each core switch so that they can communicate with each other, I started by going to the CLI tab for each. Here I ran the following commands:
 
