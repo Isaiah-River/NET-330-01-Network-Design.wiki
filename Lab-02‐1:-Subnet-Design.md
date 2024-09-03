@@ -113,9 +113,6 @@ switchport access vlan 140
 
 # Exit out of the configuration terminal
 exit
-
-# Save the running-config to the startup-config
-copy running-config startup-config
 ```
 
 With my edge switches configured, I moved on to configuring each of the end devices.
@@ -309,6 +306,13 @@ Finally, I cabled these core switches together with copper straight-through cabl
 ![image](https://github.com/user-attachments/assets/1345aa50-3033-408d-a991-677372b73ecf)
 
 ![image](https://github.com/user-attachments/assets/78613a6b-69a8-470f-85ab-a620708571e5)
+
+To wrap everything up, I saved my switch configurations with the following command:
+
+```
+# Save the running-config to the startup-config
+copy running-config startup-config
+```
 
 ## Deliverables
 
