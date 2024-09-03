@@ -148,7 +148,9 @@ I continued this to complete cabling the rest of the Student PCs on interfaces F
 
 ![image](https://github.com/user-attachments/assets/c4122ca6-6d30-4437-827a-0864ff659ea6)
 
+With each of my PCs cabled, I tested that they had been configured properly. I pinged across on and across VLANs to ensure that each of the VMs on the same VLAN should be able to communicate, but not those on different VLANs:
 
+![image](https://github.com/user-attachments/assets/03128cb3-2e0d-4d6a-9c74-24633255f01f)
 
 ### Part 0x - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
