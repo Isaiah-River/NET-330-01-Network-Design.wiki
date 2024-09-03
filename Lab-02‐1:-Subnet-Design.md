@@ -39,7 +39,7 @@ With my IP table finished, I moved on to working with Packet Tracer. I started b
 
 ![image](https://github.com/user-attachments/assets/5c0e88c9-5556-42b8-858c-cb9ba1ca831d)
 
-I began by configuring the East-Core-Switch-01. Here I double-clicked the switch in the working space and went to CLI. Here I used the following commands to create the appropriate VLANs:
+I began by configuring each of my edge switches. Here I double-clicked the switch in the working space and went to CLI. Here I used the following commands to create the appropriate VLANs:
 
 ```
 # Elevate terminal
@@ -60,11 +60,17 @@ vlan 110
 # Name the VLAN to 'Student'
 name Student
 
-# Create a VLAN with a database value of 130
+# East-02 switch ONLY - Create a VLAN with a database value of 130
 vlan 130
 
-# Name the VLAN to 'Lab1'
+# East-02 switch ONLY - Name the VLAN to 'Lab1'
 name Lab1
+
+# West-02 switch ONLY - Create a VLAN with a database value of 140
+vlan 140
+
+# West-02 switch ONLY - Name the VLAN to 'Lab2'
+name Lab2
 ```
 
 From here, I configured my interfaces to use the appropriate VLANs. I did this by running the following commands:
@@ -88,11 +94,17 @@ switchport access vlan 110
 # Exit out of the interface configuration
 exit 
 
-# Configure the ports 21-24
+# East-Edge-02 switch ONLY - Configure the ports 21-24
 interface range FastEthernet 0/21-24
 
-# Set each of these interfaces to set the switch port mode to access, and use the VLAN 130 (Lab1)
+# East-Edge-02 switch ONLY - Set each of these interfaces to set the switch port mode to access, and use the VLAN 130 (Lab1)
 switchport access vlan 130
+
+# West-Edge-02 switch ONLY - Configure the ports 21-24
+interface range FastEthernet 0/21-24
+
+# West-Edge-02 switch ONLY - Set each of these interfaces to set the switch port mode to access, and use the VLAN 140 (Lab2)
+switchport access vlan 140
 ```
 ### Part 03 - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
