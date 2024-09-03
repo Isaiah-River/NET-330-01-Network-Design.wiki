@@ -238,6 +238,11 @@ To start, I selected the Connections tab on the bottom and selected the cross-ov
 
 ![image](https://github.com/user-attachments/assets/aa34fea5-5850-45a3-aab2-2cc4b0b0f0d3)
 
+
+After this, I verified that each PC on a VLAN could ping a PC on the same VLAN on a different switch:
+
+![image](https://github.com/user-attachments/assets/002e9f50-6d42-4250-8fc3-4a596c14b21c)
+
 ### Part 0x - Connect Edge Switches to Core
 ### Part 0x - Enable Routing
 ### Part 0x - Configure East-West Trunk
