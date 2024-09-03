@@ -13,9 +13,15 @@ In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18
 
 ## Completing the lab
 
+### Hardware:
+* Four 2960-24TT Switches
+* Two 3560-24PS Switches
+* Six Laptop-PTs
+* Eight PC-PTs
+
 ### Part 01 - Completing an IP table.
 
-To start this lab we first began by creating a IP table that we will use to complete the rest of this lab. I was given a list of several networks, with a required amount of host needed, and an assigned VLAN number.
+To start this lab we first began by creating an IP table that we will use to complete the rest of this lab. I was given a list of several networks, with the required number of hosts, and an assigned VLAN number.
 
 | VLAN | VLAN_NAME   | Hosts Needed | Network    | Netmask | Router Address  |
 |------|-------------|--------------|------------|---------|-----------------|
@@ -29,7 +35,38 @@ To start this lab we first began by creating a IP table that we will use to comp
 
 ### Part 02 - Packet Tracer Edge Switches Configuration
 
-With my IP table finished, I moved onto working with Packet Tracer. I started by downloading a [template file](https://github.com/user-attachments/files/16840899/NET-330-Module2-Subnet_starter-file-19.zip).
+With my IP table finished, I moved on to working with Packet Tracer. I started by downloading a [template file](https://github.com/user-attachments/files/16840899/NET-330-Module2-Subnet_starter-file-19.zip), which looked as follows:
+
+![image](https://github.com/user-attachments/assets/5c0e88c9-5556-42b8-858c-cb9ba1ca831d)
+
+I began by configuring the East-Core-Switch-01. Here I double-clicked the switch in the working space and went to CLI. Here I used the following commands to create the appropriate VLANs:
+
+```
+# Elevate terminal
+enable 
+
+# Enter the configuration terminal
+configure terminal
+
+# Create a VLAN with the database value of 100
+vlan 100
+
+# Name the VLAN to 'FacStaff'
+name FacStaff
+
+# Create a VLAN with the database value of 110
+vlan 110
+
+# Name the VLAN to 'Student'
+name Student
+
+# Create a VLAN with the database value of 130
+vlan 130
+
+# Name the VLAN to 'Lab1'
+name Lab1
+```
+
 ### Part 03 - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
 ### Part 05 - Enable Routing
