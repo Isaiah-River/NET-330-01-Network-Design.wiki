@@ -156,13 +156,38 @@ With my PCs communicating properly, I moved on to configuring the core switches.
 
 ### Part 04 - Configure switches for trunking
 
-To configure the core switches, I double-clicked them and went to the CLI tab. Here I ran the following commands:
+To configure each of the core switches, I double-clicked them and went to the CLI tab. Here I ran the following commands:
 
 ```
 # Elevate the terminal
 enable
 
+# Enter the configuration terminal
+configure terminal
 
+# Create a VLAN with the database value of 100
+vlan 100
+
+# Name the VLAN to 'FacStaff'
+name FacStaff
+
+# Create a VLAN with the database value of 110
+vlan 110
+
+# Name the VLAN to 'Student'
+name Student
+
+# Create a VLAN with a database value of 130
+vlan 130
+
+# Name the VLAN to 'Lab1'
+name Lab1
+
+# Create a VLAN with a database value of 140
+vlan 140'
+
+# Name the VLAN to 'Lab2'
+name Lab2
 ```
 
 ### Part 0x - Connect Edge Switches to Core
