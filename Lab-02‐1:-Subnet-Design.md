@@ -195,7 +195,7 @@ exit
 # Configure interfaces FastEthernet 0/1-2
 interface range FastEthernet 0/1-2
 
-# Set the switchport mode to trunk
+# Set the switchport mode to trunk and the encapsulation method to dot1q
 switchport trunk encapsulation dot1q
 switchport mode trunk
 
@@ -218,7 +218,7 @@ configuration terminal
 # Configure interfaces FastEthernet 0/1-2
 interface range FastEthernet 0/1-2
 
-# Set the switchport mode to trunk and the encapsulation method to dot1q
+# Set the switchport mode to trunk
 switchport mode trunk
 
 # Set trunk access for the newly created VLANs (100, 110, 130, 140)
@@ -229,6 +229,14 @@ switchport trunk allowed vlan add 130
 # West-Edge-02 ONLY
 switchport trunk allowed vlan add 140
 ```
+
+This concludes my switch configuration for now, and I went on to cabling the core switches to the edge switches. 
+
+### Part 04 - Cabling the core switches
+
+To start, I selected the Connections tab on the bottom and selected the cross-over cable. I then cabled FastEthernet 0/1 on each edge switch to FastEthernet0/1-2 on the core switches.
+
+![image](https://github.com/user-attachments/assets/aa34fea5-5850-45a3-aab2-2cc4b0b0f0d3)
 
 ### Part 0x - Connect Edge Switches to Core
 ### Part 0x - Enable Routing
