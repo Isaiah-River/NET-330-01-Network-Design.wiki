@@ -14,7 +14,7 @@
 ### [Week 2:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-2)
 
 [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-1)
-* [Lab 02-1 - Subnet Design](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901:-Subnet-Design)
+* [Lab 02-1 - Subnet Design](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design)
 
 [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-1)
 * [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity)
