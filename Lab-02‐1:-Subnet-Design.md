@@ -277,8 +277,32 @@ ip address 10.1.12.1 255.255.255.192
 interface vlan 140
 ip address 10.1.12.65 255.255.255.192
 ```
+With this all finished, I went on to configure the East and West core switches for trunk access between each other.
 
-### Part 0x - Configure East-West Trunk
+### Part 06 - Configure East-West Trunk
+
+To configure each core switch so that they can communicate with each other, I started by going to the CLI tab for each. Here I ran the following commands:
+
+```
+# Elevate CLI
+enable
+
+# Enter the configuration terminal
+configuration terminal
+
+# Select the GigabitEthernet 0/1 interface
+interface GigabitEthernet 0/1
+
+# Set the switchport mode to trunk and the encapsulation method to dot1q
+switchport trunk encapsulation dot1q
+switchport mode trunk
+
+# Set trunk access for the newly created VLANs (100, 110, 130, 140)
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+switchport trunk allowed vlan add 130
+switchport trunk allowed vlan add 140
+```
 
 ## Deliverables
 
