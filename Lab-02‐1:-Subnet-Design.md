@@ -315,5 +315,4 @@ copy running-config startup-config
 ```
 
 ## Deliverables
-
-## Further Research
+My submission can be found [at this link here](https://github.com/user-attachments/files/16853196/Lab.02-1.zip). The packet tracer file was the only deliverable required for this lab.
