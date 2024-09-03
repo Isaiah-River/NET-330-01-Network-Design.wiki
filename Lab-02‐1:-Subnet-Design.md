@@ -152,10 +152,18 @@ With each of my PCs cabled, I tested that they had been configured properly. I p
 
 ![image](https://github.com/user-attachments/assets/03128cb3-2e0d-4d6a-9c74-24633255f01f)
 
-With my PCs communicating properly, I moved onto configuring trunking between switches.
+With my PCs communicating properly, I moved on to configuring the core switches.
 
-### Part 04 - Configure Trunking
+### Part 04 - Configure switches for trunking
 
+To configure the core switches, I double-clicked them and went to the CLI tab. Here I ran the following commands:
+
+```
+# Elevate the terminal
+enable
+
+
+```
 
 ### Part 0x - Connect Edge Switches to Core
 ### Part 0x - Enable Routing
