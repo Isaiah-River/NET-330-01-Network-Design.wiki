@@ -21,7 +21,7 @@
             * [Assignment 01-1 - IP Addressing Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignment-01-1---ip-addressing-assignment)
     * [Week 2:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-2)
         * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-1)
-            * [Lab 02-1: Subnet Design](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-02-1-subnet-design)
+            * [Lab 02-1 - Subnet Design](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-02-1---subnet-design)
         * [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-1)
             * [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#subnetting-activity)
             * [Subnetting Homework](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#subnetting-homework)
