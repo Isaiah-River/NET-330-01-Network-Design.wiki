@@ -184,7 +184,7 @@ vlan 130
 name Lab1
 
 # Create a VLAN with a database value of 140
-vlan 140'
+vlan 140
 
 # Name the VLAN to 'Lab2'
 name Lab2
