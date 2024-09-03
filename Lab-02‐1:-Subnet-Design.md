@@ -128,6 +128,15 @@ Next, I configured each of the Student PCs. I gave each of these a default gatew
 
 ![image](https://github.com/user-attachments/assets/76f742a1-99b5-46a2-8c49-b204be165178)
 
+Moving on, I configured each of the Lab1 PCs. I gave each of these a default gateway of 10.1.12.1, a /26 subnet mask of 255.255.255.192, and a valid IP address underneath that network (10.1.12.2-3):
+
+![image](https://github.com/user-attachments/assets/54bda9c6-24dc-40e1-9e33-867b2f4910ae)
+
+Finally, I configured the Lab2 PC. I gave it a default gateway of 10.1.12.65, a /26 subnet mask of 255.255.255.192, and a valid IP address underneath that network (10.1.12.66):
+
+![image](https://github.com/user-attachments/assets/7eb6f05d-a08e-410e-b236-9f22f93b3db8)
+
+
 ### Part 0x - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
 ### Part 05 - Enable Routing
