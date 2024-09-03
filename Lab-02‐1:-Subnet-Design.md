@@ -93,7 +93,6 @@ interface range FastEthernet 0/21-24
 
 # Set each of these interfaces to set the switch port mode to access, and use the VLAN 130 (Lab1)
 switchport access vlan 130
-
 ```
 ### Part 03 - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
