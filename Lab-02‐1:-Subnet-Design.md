@@ -7,9 +7,15 @@
 * Further Research
 
 ## Overview
-In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18-8f28e91b4c3b), 
+In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18-8f28e91b4c3b), I built a small environment in Packet Tracer to practice using VLANs.
 
 ## Objectives
+* Building and completing an IP table to fit requirements.
+* Setting up VLANs across various switches
+* Configuring PCs with IPv4 information
+* Using CLI to:
+    * Configure interfaces VLANs
+    * Enabling routing on a multi-layer switch
 
 ## Completing the lab
 
