@@ -14,10 +14,12 @@ In this [lab](https://github.com/user-attachments/assets/30fb6c60-8e09-4553-bd18
 ## Completing the lab
 
 ### Hardware:
-* Four 2960-24TT Switches
-* Two 3560-24PS Switches
-* Six Laptop-PTs
-* Eight PC-PTs
+* 4x 2960-24TT Switches
+* 2x 3560-24PS Switches
+* 6x Laptop-PTs
+* 8x PC-PTs
+* 16x Copper Straight-Through Cables
+* 4x Copper Cross-Over Cables
 
 ### Part 01 - Completing an IP table.
 
@@ -243,8 +245,39 @@ After this, I verified that each PC on a VLAN could ping a PC on the same VLAN o
 
 ![image](https://github.com/user-attachments/assets/002e9f50-6d42-4250-8fc3-4a596c14b21c)
 
-### Part 0x - Connect Edge Switches to Core
-### Part 0x - Enable Routing
+Next, I went on to enable routing on the multi-layer core switches.
+
+### Part 05 - Enable Routing
+
+To set up routing, I started by going back to the CLI tab on the East-Core-Switch. Here I ran the following commands to enable IP routing, and configure each VLAN with an IP:
+
+```
+# Elevate CLI
+enable
+
+# Enter the configuration terminal
+configuration terminal
+
+# Enable routing
+ip routing
+
+# Configure VLAN 100 (FacStaff)
+interface vlan 100
+ip address 10.25.100.1 255.255.255.0 
+
+# Configure VLAN 110 (Student)
+interface vlan 110
+ip address 10.25.100.1 255.255.255.0 
+
+# Configure VLAN 130 (Lab1)
+interface vlan 130
+ip address 10.25.100.1 255.255.255.0 
+
+# Configure VLAN 140 (Lab2)
+interface vlan 140
+ip address 10.25.100.1 255.255.255.0 
+```
+
 ### Part 0x - Configure East-West Trunk
 
 ## Deliverables
