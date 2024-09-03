@@ -263,19 +263,19 @@ ip routing
 
 # Configure VLAN 100 (FacStaff)
 interface vlan 100
-ip address 10.25.100.1 255.255.255.0 
+ip address 10.1.11.1 255.255.255.0 
 
 # Configure VLAN 110 (Student)
 interface vlan 110
-ip address 10.25.100.1 255.255.255.0 
+ip address 10.1.8.1 255.255.255.0 
 
 # Configure VLAN 130 (Lab1)
 interface vlan 130
-ip address 10.25.100.1 255.255.255.0 
+ip address 10.1.12.1 255.255.255.192
 
 # Configure VLAN 140 (Lab2)
 interface vlan 140
-ip address 10.25.100.1 255.255.255.0 
+ip address 10.1.12.65 255.255.255.192
 ```
 
 ### Part 0x - Configure East-West Trunk
