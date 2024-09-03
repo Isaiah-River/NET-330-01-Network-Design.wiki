@@ -189,6 +189,9 @@ vlan 140'
 # Name the VLAN to 'Lab2'
 name Lab2
 
+# Exit VLAN configuration
+exit
+
 # Configure interfaces FastEthernet 0/1-2
 interface range FastEthernet 0/1-2
 
