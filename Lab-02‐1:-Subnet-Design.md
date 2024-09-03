@@ -267,7 +267,7 @@ ip address 10.1.11.1 255.255.255.0
 
 # Configure VLAN 110 (Student)
 interface vlan 110
-ip address 10.1.8.1 255.255.255.0 
+ip address 10.1.8.1 255.255.254.0 
 
 # Configure VLAN 130 (Lab1)
 interface vlan 130
