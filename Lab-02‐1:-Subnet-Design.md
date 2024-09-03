@@ -108,6 +108,12 @@ interface range FastEthernet 0/21-24
 
 # West-Edge-02 switch ONLY - Set each of these interfaces to set the switch port mode to access, and use the VLAN 140 (Lab2)
 switchport access vlan 140
+
+# Exit out of the configuration terminal
+exit
+
+# Save the running config to the startup config
+copy running-config startup-config
 ```
 ### Part 03 - Configuring end user devices
 ### Part 0x - Configure Trunking
