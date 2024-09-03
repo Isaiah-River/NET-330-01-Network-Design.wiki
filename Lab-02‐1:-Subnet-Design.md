@@ -152,10 +152,14 @@ With each of my PCs cabled, I tested that they had been configured properly. I p
 
 ![image](https://github.com/user-attachments/assets/03128cb3-2e0d-4d6a-9c74-24633255f01f)
 
-### Part 0x - Configure Trunking
-### Part 04 - Connect Edge Switches to Core
-### Part 05 - Enable Routing
-### Part 06 - Configure East-West Trunk
+With my PCs communicating properly, I moved onto configuring trunking between switches.
+
+### Part 04 - Configure Trunking
+
+
+### Part 0x - Connect Edge Switches to Core
+### Part 0x - Enable Routing
+### Part 0x - Configure East-West Trunk
 
 ## Deliverables
 
