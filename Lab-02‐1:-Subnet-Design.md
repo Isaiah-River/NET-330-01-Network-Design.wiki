@@ -195,7 +195,7 @@ exit
 # Configure interfaces FastEthernet 0/1-2
 interface range FastEthernet 0/1-2
 
-# Set the switchport mode to trunk and the encapsulation method to dot1q
+# Set the switchport mode to trunk
 switchport trunk encapsulation dot1q
 switchport mode trunk
 
@@ -203,6 +203,30 @@ switchport mode trunk
 switchport trunk allowed vlan add 100
 switchport trunk allowed vlan add 110
 switchport trunk allowed vlan add 130
+switchport trunk allowed vlan add 140
+```
+
+I then moved on to configuring each of the edge switches' FastEthernet 0/1-2 interfaces to allow for trunking for the newly created VLANs. I did this with the following commands:
+
+```
+# Elevate CLI
+enable
+
+# Enter the configuration terminal
+configuration terminal
+
+# Configure interfaces FastEthernet 0/1-2
+interface range FastEthernet 0/1-2
+
+# Set the switchport mode to trunk and the encapsulation method to dot1q
+switchport mode trunk
+
+# Set trunk access for the newly created VLANs (100, 110, 130, 140)
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+# East-Edge-02 ONLY
+switchport trunk allowed vlan add 130
+# West-Edge-02 ONLY
 switchport trunk allowed vlan add 140
 ```
 
