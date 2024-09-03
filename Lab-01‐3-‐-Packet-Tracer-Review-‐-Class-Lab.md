@@ -25,11 +25,11 @@ In this [lab](https://github.com/user-attachments/assets/93c52dc2-dcf1-4872-9702
 
 ## Completing the lab
 ### Hardware:
-* One [1841 CNCS Router](https://github.com/user-attachments/assets/4bde99df-537f-4ebf-a18c-93e43904e5c8)
-* Two [2960-24TT Switches](https://github.com/user-attachments/assets/3f3e0359-1ea4-47ed-89e7-fbc1ebd7a033)
-* One Laptop-PT
-* One Server-PT
-* Four Straight Through Cables.
+* 1x [1841 CNCS Router](https://github.com/user-attachments/assets/4bde99df-537f-4ebf-a18c-93e43904e5c8)
+* 2x [2960-24TT Switches](https://github.com/user-attachments/assets/3f3e0359-1ea4-47ed-89e7-fbc1ebd7a033)
+* 1x Laptop-PT
+* 1x Server-PT
+* 4x Straight Through Cables.
 
 ### Part 01 - Setting up and cabling hardware
 
