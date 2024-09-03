@@ -60,13 +60,41 @@ vlan 110
 # Name the VLAN to 'Student'
 name Student
 
-# Create a VLAN with the database value of 130
+# Create a VLAN with a database value of 130
 vlan 130
 
 # Name the VLAN to 'Lab1'
 name Lab1
 ```
 
+From here, I configured my interfaces to use the appropriate VLANs. I did this by running the following commands:
+
+```
+# Configure the ports 4-12
+interface range FastEthernet 0/4-12
+
+# Set each of these interfaces to set the switch port mode to access, and use the VLAN 100 (FacStaff)
+switchport access vlan 100
+
+# Exit out of the interface configuration
+exit 
+
+# Configure the ports 13-20
+interface range FastEthernet 0/13-20
+
+# Set each of these interfaces to set the switch port mode to access, and use the VLAN 110 (Student)
+switchport access vlan 110
+
+# Exit out of the interface configuration
+exit 
+
+# Configure the ports 21-24
+interface range FastEthernet 0/21-24
+
+# Set each of these interfaces to set the switch port mode to access, and use the VLAN 130 (Lab1)
+switchport access vlan 130
+
+```
 ### Part 03 - Configure Trunking
 ### Part 04 - Connect Edge Switches to Core
 ### Part 05 - Enable Routing
