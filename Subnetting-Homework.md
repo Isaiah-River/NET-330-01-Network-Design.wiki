@@ -39,7 +39,14 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 > | Care  | 400         |         |             |             |
 > | Psych | 200         |         |             |             |
 > | Guest | 600         |         |             |             |
+
 **My answer:**
+> | VLAN  | Host Needed | Network   | Subnet Mask   | Host Ranges             |
+> |-------|-------------|-----------|---------------|-------------------------|
+> | Admin | 200         | 10.16.6.0 | 255.255.255.0 | 10.16.6.1 - 10.16.6.254 |
+> | Care  | 400         | 10.16.4.0 | 255.255.254.0 | 10.16.4.1 - 10.16.5.254 |
+> | Psych | 200         | 10.16.7.0 | 255.255.255.0 | 10.16.7.0 - 10.16.7.254 |
+> | Guest | 600         | 10.16.0.0 | 255.255.252.0 | 10.16.0.1 - 10.16.3.254 |
 
 ### Question 3 - Valid IP addressing 
 **The prompt:**
