@@ -1,13 +1,13 @@
 # Navigation
-* [Overview]()
-* [Objectives]()
-* [Completing the assignment]()
-    * [Question 1 - ]()
-    * [Question 2 - ]()
-    * [Question 3 - ]()
-    * [Question 4 - ]()
-    * [Question 5 - ]()
-    * [Question 6 - ]()
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#objectives)
+* [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#completing-the-assignment)
+    * [Question 1 - Importance of subnetting](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-1---importance-of-subnetting)
+    * [Question 2 - IP table](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-2---ip-table)
+    * [Question 3 - Valid IP addressing](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-3---valid-ip-addressing)
+    * [Question 4 - Router requirement](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-4---router-requirement)
+    * [Question 5 - Valid IP addressing (continued)](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-5---valid-ip-addressing-continued)
+    * [Question 6 - Router requirement (continued)](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-6---router-requirement-continued)
 
 ## Overview
 
