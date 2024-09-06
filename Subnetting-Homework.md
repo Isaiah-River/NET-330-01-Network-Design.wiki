@@ -51,7 +51,7 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 
 **My answer:**
 
-### Question 4 - 
+### Question 4 - Router requirement
 **The prompt:**
 > Is a router needed for these two IPs to communicate?
 >
@@ -73,7 +73,7 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 
 **My answer:**
 
-### Question 6 - 
+### Question 6 - Router requirement (continued)
 **The prompt:**
 > Is a router needed for these two IPs to communicate?
 >
