@@ -134,6 +134,7 @@ This course examines the basic principles and methodologies for designing local 
 
 * #### Subnetting Homework
 > **Overview:**
+> In this [assignment](https://github.com/user-attachments/assets/cb71da1d-5ce9-4893-8ca9-b435baa14afd),
 >
 > **Objectives:**
 >
