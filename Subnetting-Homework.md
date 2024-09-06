@@ -17,7 +17,7 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 
 ## Completing the assignment
 
-### Question 1 - 
+### Question 1 - Importance of subnetting
 **The prompt:**
 > Do some research on the following question: Why is subnetting important/valuable?
 >
@@ -25,7 +25,7 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 
 **My answer:**
 
-### Question 2 - 
+### Question 2 - IP table
 **The prompt:**
 > You are designing the network for a small hospital.  Your internal address network is 10.16.0.0/16
 >
@@ -41,7 +41,7 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 > | Guest | 600         |         |             |             |
 **My answer:**
 
-### Question 3 - 
+### Question 3 - Valid IP addressing 
 **The prompt:**
 >Is this a valid IP Address?
 >
@@ -53,7 +53,7 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 
 ### Question 4 - 
 **The prompt:**
-> Is a router needed for these two IP's to communicate?
+> Is a router needed for these two IPs to communicate?
 >
 > 153.104.21.200/22
 >
@@ -63,7 +63,7 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 
 **My answer:**
 
-### Question 5 - 
+### Question 5 - Valid IP addressing (continued) 
 **The prompt:**
 > Is this a valid IP Address?
 >
