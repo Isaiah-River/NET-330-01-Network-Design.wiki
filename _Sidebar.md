@@ -18,6 +18,7 @@
 
 [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-1)
 * [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity)
+* [Subnetting Homework](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework)
 
 <!--
 ***
