@@ -110,7 +110,7 @@ www.networkcomputing.com/ip-subnetting/5-subnetting-benefits. 
 > Explain why or why not
 
 **My answer:**
-> Yes, a router is needed for these two IP addresses to communicate. Because a /27 subnet mask is used for each of these IP addresses, it means that the first 27 bits represent the network address. This means the network address for the first address is 153.104.21.192 (153.104.21.200 = 10011001.01101000.00010101.11001000 - First 27 bytes = 153.104.21.192), and the broadcast address is 153.104.21.223. The second address (153.104.33.100) is not within this range, which means that they are on separate subnets, Therefore these addresses will not be able to communicate without a router.
+> Yes, a router is needed for these two IP addresses to communicate. Because a /27 subnet mask is used for each of these IP addresses, it means that the first 27 bits represent the network address. This means the network address for the first address is 153.104.21.192 (153.104.21.200 = 10011001.01101000.00010101.11001000 - First 27 bytes = 153.104.21.192), and the broadcast address is 153.104.21.223. The second address (153.104.33.100) is not within this range, which means that they are on separate subnets, therefore these addresses will not be able to communicate without a router.
 
 ## Submission
 My submission can be viewed [here](https://github.com/user-attachments/assets/4b4428a4-0cb9-45fe-8fbe-a43a4965dfd2).
