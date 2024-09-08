@@ -8,6 +8,7 @@
     * [Question 4 - Router requirement](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-4---router-requirement)
     * [Question 5 - Valid IP addressing (continued)](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-5---valid-ip-addressing-continued)
     * [Question 6 - Router requirement (continued)](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#question-6---router-requirement-continued)
+* [Submission](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework#submission)
 
 ## Overview
 
@@ -17,7 +18,7 @@ In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-40
 * Researching the benefits of subnetting
 * Completing subnetting IP tables
 * Determining valid IP addresses
-* Determining if a router is required for two IP addresses to communicate based on their IP and subnet mask.
+* Determining if a router is required for two IP addresses to communicate based on their IP and subnet mask
 
 ## Completing the assignment
 
