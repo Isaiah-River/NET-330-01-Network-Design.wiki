@@ -134,10 +134,15 @@ This course examines the basic principles and methodologies for designing local 
 
 * #### Subnetting Homework
 > **Overview:**
-> In this [assignment](https://github.com/user-attachments/assets/cb71da1d-5ce9-4893-8ca9-b435baa14afd),
+>
+> In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-4050-80aa-dded338e10c5), I did some research on the benefits of subnetting,  gained more experience putting together subnetting IP tables, and answered various other questions about subnetting.
 >
 > **Objectives:**
 >
+> * Researching the benefits of subnetting
+> * Completing subnetting IP tables
+> * Determining valid IP addresses
+> * Determining if a router is required for two IP addresses to communicate based on their IP and subnet mask
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
