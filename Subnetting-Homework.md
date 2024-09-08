@@ -11,9 +11,13 @@
 
 ## Overview
 
-In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-4050-80aa-dded338e10c5), 
+In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-4050-80aa-dded338e10c5), I did some research on the benefits of subnetting,  gained more experience putting together subnetting IP tables, and answered various other questions about subnetting.
 
 ## Objectives
+* Researching the benefits of subnetting
+* Completing subnetting IP tables
+* Determining valid IP addresses
+* Determining if a router is required for two IP addresses to communicate based on their IP and subnet mask.
 
 ## Completing the assignment
 
