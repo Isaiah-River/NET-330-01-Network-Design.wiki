@@ -16,6 +16,9 @@ The prompt:
 >
 > False
 
+My answer:
+> True
+
 ### Question 02 -
 The prompt:
 > What is the destination IP in the first packet of the DHCP process
@@ -28,6 +31,9 @@ The prompt:
 >
 > 192.168.1.255
 >
+> 255.255.255.255
+
+My answer:
 > 255.255.255.255
 
 ### Question 03 -
@@ -44,6 +50,9 @@ The prompt:
 >
 > SSAK
 
+My answer:
+> DORA
+
 ### Question 04 -
 The prompt:
 > A _______ is a small program that relays DHCP messages between clients and servers on different subnets
@@ -56,6 +65,9 @@ The prompt:
 > Relay Agent
 >
 > DHCP Gateway
+
+My answer:
+> Relay Agent
 
 ## Submission
 My submission can be viewed [here](https://github.com/user-attachments/assets/30caaa05-5051-408a-86fe-f18b30f831cf).
