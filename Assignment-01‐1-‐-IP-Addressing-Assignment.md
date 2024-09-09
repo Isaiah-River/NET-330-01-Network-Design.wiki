@@ -58,7 +58,7 @@ The prompt:
 >
 > **b) 23.34.218.146 netmask /26**
 >
-> **c) 178.27.16.207 netmak /23**
+> **c) 178.27.16.207 netmask /23**
 
 My answer:
 
