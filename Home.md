@@ -143,6 +143,12 @@ This course examines the basic principles and methodologies for designing local 
 > * Completing subnetting IP tables
 > * Determining valid IP addresses
 > * Determining if a router is required for two IP addresses to communicate based on their IP and subnet mask
+
+## Week 3
+#### [Lecture - DHCP](https://github.com/user-attachments/files/16934226/NET-330-Mod3-DHCP.Notes.pdf)
+### Labs:
+### Assignments:
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
