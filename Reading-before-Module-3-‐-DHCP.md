@@ -8,11 +8,57 @@ In this [assignment](https://github.com/user-attachments/assets/a20360e9-5612-49
 ## Completing the assignment
 
 ### Question 01 -
-### Question 01 -
-### Question 01 -
+The prompt:
+> I completed the reading
+> Group of answer choices:
+>
+> True
+>
+> False
+
+### Question 02 -
+The prompt:
+> What is the destination IP in the first packet of the DHCP process
+>
+> Group of answer choices
+>
+> 192.168.1.1
+>
+> 0.0.0.0
+>
+> 192.168.1.255
+>
+> 255.255.255.255
+
+### Question 03 -
+The prompt:
+> What is the acronym used to remember the DHCP order of packets
+>
+> Group of answer choices:
+>
+> CROP
+>
+> PRES
+>
+> DORA
+>
+> SSAK
+
+### Question 04 -
+The prompt:
+> A _______ is a small program that relays DHCP messages between clients and servers on different subnets
+> Group of answer choices
+>
+> Broadcaster
+>
+> Proxy Server
+>
+> Relay Agent
+>
+> DHCP Gateway
 
 ## Submission
-My submission can be viewed [here]().
+My submission can be viewed [here](https://github.com/user-attachments/assets/30caaa05-5051-408a-86fe-f18b30f831cf).
 
 <!--Back to Top button-->
 <p align="center";>
