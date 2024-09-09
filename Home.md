@@ -144,6 +144,17 @@ This course examines the basic principles and methodologies for designing local 
 > * Determining valid IP addresses
 > * Determining if a router is required for two IP addresses to communicate based on their IP and subnet mask
 
+* #### Reading Quiz ‐ 10.10 ‐ DHCP
+> **Overview:**
+>
+> In this [assignment](https://github.com/user-attachments/assets/a20360e9-5612-496d-86c8-3c4e3614fb9c), I took a quiz based on section 10.10 of Introduction to Computer Networks and Cybersecurity which covers the topic of DHCP.
+>
+> **Objectives:**
+> * Reviewing:
+>     * The DHCP process
+>     * Acronym used to remember the DHCP order of packets
+>     * Definition of a Relay Agent
+
 ## Week 3
 #### [Lecture - DHCP](https://github.com/user-attachments/files/16934226/NET-330-Mod3-DHCP.Notes.pdf)
 ### Labs:
