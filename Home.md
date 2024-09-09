@@ -25,7 +25,7 @@
         * [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-1)
             * [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#subnetting-activity)
             * [Subnetting Homework](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#subnetting-homework)
-
+    * [Week 3:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-3)
 # Course Overview
 ### Course Description
 
