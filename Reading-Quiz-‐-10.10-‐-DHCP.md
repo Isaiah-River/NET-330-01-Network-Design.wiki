@@ -1,4 +1,12 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the assignment
+    * Question 01 -
+    * Question 02 -
+    * Question 03 -
+    * Question 04 -
+* Submission
 
 ## Overview
 In this [assignment](https://github.com/user-attachments/assets/a20360e9-5612-496d-86c8-3c4e3614fb9c), I took a quiz based on section 10.10 of Introduction to Computer Networks and Cybersecurity which covers the topic of DHCP.
