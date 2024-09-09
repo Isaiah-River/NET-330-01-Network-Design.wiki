@@ -19,8 +19,8 @@
 [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-1)
 * [Subnetting Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Activity)
 * [Subnetting Homework](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework)
+* [Reading Quiz ‐ 10.10 ‐ DHCP](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP)
 
-<!--
 ***
 
 ### [Week 3:]()
@@ -30,7 +30,7 @@
 
 [Assignments:]()
 * [Assignment 00-0]()
-
+<!--
 ***
 
 ### [Week 4:]()
