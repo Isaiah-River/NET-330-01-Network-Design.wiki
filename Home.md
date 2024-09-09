@@ -132,7 +132,7 @@ This course examines the basic principles and methodologies for designing local 
 > * Determine the most efficient subnet mask to use.
 > * Calculate and complete IP tables.
 
-* #### Subnetting Homework
+* #### [Subnetting Homework](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Subnetting-Homework)
 > **Overview:**
 >
 > In this [assignment](https://github.com/user-attachments/assets/22c79d3f-1bf8-4050-80aa-dded338e10c5), I did some research on the benefits of subnetting,  gained more experience putting together subnetting IP tables, and answered various other questions about subnetting.
@@ -144,7 +144,7 @@ This course examines the basic principles and methodologies for designing local 
 > * Determining valid IP addresses
 > * Determining if a router is required for two IP addresses to communicate based on their IP and subnet mask
 
-* #### Reading Quiz ‐ 10.10 ‐ DHCP
+* #### [Reading Quiz ‐ 10.10 ‐ DHCP](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP)
 > **Overview:**
 >
 > In this [assignment](https://github.com/user-attachments/assets/a20360e9-5612-496d-86c8-3c4e3614fb9c), I took a quiz based on section 10.10 of Introduction to Computer Networks and Cybersecurity which covers the topic of DHCP.
