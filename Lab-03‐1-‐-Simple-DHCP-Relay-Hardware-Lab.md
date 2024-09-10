@@ -236,3 +236,8 @@ My submission can be found at [this link here](https://github.com/user-attachmen
 > This screenshot shows me running the command `cat /var/lib/dhcp/dhcpd.leases` to view the DHCP lease for the Foster Laptop's IP.
 >
 > ![image](https://github.com/user-attachments/assets/a218cdc8-1ad7-43db-9a84-c24db1f8609c)
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
