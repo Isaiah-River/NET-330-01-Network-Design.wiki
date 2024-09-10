@@ -3,6 +3,15 @@
 In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked in groups to recreate a scaled-down version of Lab 2-1 with actual hardware.
 
 ## Objectives
+* Configuring a router
+* Setting up an ISC DHCP server on Kali Linux:
+    * Installation
+    * Specifying the interface DHCPd should listen to
+    * Defining IP ranges
+    * Setting up an IP listener on a router to forward DHCP packages across switches
+* Configuring a Kali workstation to receive an IP through DHCP
+* Viewing DHCP leases
+
 
 ## Completing the lab
 ### Hardware:
