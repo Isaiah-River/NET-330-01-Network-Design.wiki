@@ -29,10 +29,10 @@
 * [Lab 03-1 - Simple DHCP Relay Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab)
 * [Lab 03-2 - Lab Prep]()
 * [Lab 03-3 - DHCP Server in Packet Tracer]()
-
+<!--
 [Assignments:]()
 * [Assignment 00-0]()
-<!--
+
 ***
 
 ### [Week 4:]()
