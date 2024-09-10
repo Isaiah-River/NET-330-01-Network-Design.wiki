@@ -223,7 +223,7 @@ To test our setup, we went on the Foster Laptop and ran the command `ip addr` to
 ![image](https://github.com/user-attachments/assets/2cde7246-ec91-475f-8990-1e944a7c0e94)
 
 ## Deliverables
-My submission can be found at this link here.
+My submission can be found at [this link here](https://github.com/user-attachments/files/16949636/Lab.03.1.Simple.DHCP.Relay.Hardware.Lab.docx).
 
 #### Deliverable 01 - Submit a screenshot of "ip addr" command on Foster Laptop showing the DHCP assignment
 
