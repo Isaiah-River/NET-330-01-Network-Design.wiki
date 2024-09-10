@@ -190,11 +190,13 @@ ip-helper 192.168.1.100
 
 ![image](https://github.com/user-attachments/assets/10dc01a5-21f3-491c-9e3f-064d60b58448)
 
-With this finished, I went on to configure the Foster Laptop.
+With this finished, we went on to test our setup and capture our deliverables.
 
-### Part 07 - Testing out setup
+### Part 07 - Testing out our setup
 
+To test our setup, we went on the Foster Laptop and ran the command `ip addr` to display our IP information to ensure that we were receiving a DHCP address. I took a screenshot of this for my first deliverable:
 
+![image](https://github.com/user-attachments/assets/2cde7246-ec91-475f-8990-1e944a7c0e94)
 
 ## Deliverables
 My submission can be found at this link here.
