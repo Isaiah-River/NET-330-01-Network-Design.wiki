@@ -87,7 +87,6 @@ exit
 
 # Check the running configuration to ensure that everything has been configured properly.
 show running-config
-
 ```
 
 ### Part 04 - 
