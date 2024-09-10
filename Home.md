@@ -27,6 +27,8 @@
             * [Subnetting Homework](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#subnetting-homework)
             * [Reading Quiz ‐ 10.10 ‐ DHCP](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#reading-quiz--1010--dhcp)
     * [Week 3:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-3)
+        * Labs:
+        * Assignments:
 # Course Overview
 ### Course Description
 
