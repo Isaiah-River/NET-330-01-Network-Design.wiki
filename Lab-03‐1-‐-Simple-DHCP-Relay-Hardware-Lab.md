@@ -98,7 +98,7 @@ With our router configured, we needed to boot into Kali on our two wired-up work
 nmtui
 ```
 
-We set the hostname appropriate to each VM and the ethernet they were connected to, as well as the IPv4 address. The VM cabled to FastEthernet0/0 was named Foster-Laptop, and was given an IP address of 192.168.3.1, and the VM cabled to FastEthernet0/1 was named Skiff-Server and was given an IP address of 192.168.1.1. After this, we exited Network Manager, and updated our network settings by running the following commands:
+We set the hostname appropriate to each VM and the ethernet they were connected to, as well as the IPv4 address. The VM cabled to FastEthernet0/0 was named Foster-Laptop, and was set to retrieve an IP address automatically, and the VM cabled to FastEthernet0/1 was named Skiff-Server and was given an IP address of 192.168.1.1. After this, we exited Network Manager, and updated our network settings by running the following commands:
 
 ```
 # Elevate to root.
@@ -192,7 +192,7 @@ ip-helper 192.168.1.100
 
 With this finished, I went on to configure the Foster Laptop.
 
-### Part 07 - Configuring the Foster Laptop
+### Part 07 - Testing out setup
 
 
 
