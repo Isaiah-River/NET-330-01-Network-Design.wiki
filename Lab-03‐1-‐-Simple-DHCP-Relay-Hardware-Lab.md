@@ -131,6 +131,14 @@ ip addr
 
 ![image](https://github.com/user-attachments/assets/4d022efd-832a-477e-a385-fd9084d53aaf)
 
+With the IP address properly set, I configured the ISC DHCP service by running the following commands:
+
+```
+# Open the ISC DHCP server file
+sudo vi /etc/default/isc-dhcp-server
+```
+
+Here I updated the line `INTERFACESv4=` to `INTERFACESv4="eth0"`
 ### Part 06 -
 
 ## Deliverables
