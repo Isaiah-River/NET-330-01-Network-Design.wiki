@@ -10,8 +10,9 @@
     * [Part 05 - Configuring the Skiff Server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-05---configuring-the-skiff-server)
     * [Part 06 - Setting an IP helper to relay DHCP requests](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-06---setting-an-ip-helper-to-relay-dhcp-requests)
     * [Part 07 - Testing out our setup](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-07---testing-out-our-setup)
-
-* Deliverables
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#deliverables)
+    * [Deliverable 01 - Submit a screenshot of "ip addr" command on Foster Laptop showing the DHCP assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#deliverable-01---submit-a-screenshot-of-ip-addr-command-on-foster-laptop-showing-the-dhcp-assignment)
+    * [Deliverable 02 - Submit a screenshot of the contents of "/var/lib/dhcp/dhcpd.leases" on the Skiff Server showing DHCP lease](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#deliverable-02---submit-a-screenshot-of-the-contents-of-varlibdhcpdhcpdleases-on-the-skiff-server-showing-dhcp-lease)
 
 ## Overview
 In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked in groups to recreate a scaled-down version of Lab 2-1 with actual hardware.
