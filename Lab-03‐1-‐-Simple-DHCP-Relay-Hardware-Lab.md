@@ -15,7 +15,7 @@
     * [Deliverable 02 - Submit a screenshot of the contents of "/var/lib/dhcp/dhcpd.leases" on the Skiff Server showing DHCP lease](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#deliverable-02---submit-a-screenshot-of-the-contents-of-varlibdhcpdhcpdleases-on-the-skiff-server-showing-dhcp-lease)
 
 ## Overview
-In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked in groups to recreate a scaled-down version of Lab 2-1 with actual hardware.
+In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked in groups to recreate a scaled-down version of Lab 2-1 with actual hardware. We set up a simple DHCP server with a relay agent to forward DHCP packets to a DHCP server found on a different switch.
 
 ## Objectives
 * Configuring a router
