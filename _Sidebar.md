@@ -26,7 +26,9 @@
 ### [Week 3:]()
 
 [Labs:]()
-* [Lab 00-0]()
+* [Lab 03-1 - Simple DHCP Relay Hardware Lab]()
+* [Lab 03-2 - Lab Prep]()
+* [Lab 03-3 - DHCP Server in Packet Tracer]()
 
 [Assignments:]()
 * [Assignment 00-0]()
