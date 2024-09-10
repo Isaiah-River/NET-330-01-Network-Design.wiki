@@ -1,14 +1,16 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Hardware
-    * Part 01 - Hooking up our hardware
-    * Part 02 - Connecting to our router's console
-    * Part 03 - Configuring our router
-    * Part 04 - Configuring Kali
-    * Part 05 - Configuring the Skiff Server
-    * Part 06 - Setting an IP helper to relay DHCP requests
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#hardware)
+    * [Part 01 - Hooking up our hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-01---hooking-up-our-hardware)
+    * [Part 02 - Connecting to our router's console](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-02---connecting-to-our-routers-console)
+    * [Part 03 - Configuring our router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-03---configuring-our-router)
+    * [Part 04 - Configuring Kali](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-04---configuring-kali)
+    * [Part 05 - Configuring the Skiff Server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-05---configuring-the-skiff-server)
+    * [Part 06 - Setting an IP helper to relay DHCP requests](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-06---setting-an-ip-helper-to-relay-dhcp-requests)
+    * [Part 07 - Testing out our setup](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab#part-07---testing-out-our-setup)
+
 * Deliverables
 
 ## Overview
