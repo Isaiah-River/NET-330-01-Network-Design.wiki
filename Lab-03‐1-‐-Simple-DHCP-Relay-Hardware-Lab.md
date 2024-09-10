@@ -4,7 +4,13 @@
 * Completing the lab
     * Hardware
     * Part 01 - Hooking up our hardware
-    * 
+    * Part 02 - Connecting to our router's console
+    * Part 03 - Configuring our router
+    * Part 04 - Configuring Kali
+    * Part 05 - Configuring the Skiff Server
+    * Part 06 - Setting an IP helper to relay DHCP requests
+* Deliverables
+
 ## Overview
 In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked in groups to recreate a scaled-down version of Lab 2-1 with actual hardware.
 
