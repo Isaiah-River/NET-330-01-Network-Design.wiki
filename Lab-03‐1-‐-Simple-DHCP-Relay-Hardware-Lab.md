@@ -136,9 +136,12 @@ With the IP address properly set, I configured the ISC DHCP service by running t
 ```
 # Open the ISC DHCP server file
 sudo vi /etc/default/isc-dhcp-server
+
+# Update the line "INTERFACESv4="
+INTERFACESv4="eth0"
 ```
 
-Here I updated the line `INTERFACESv4=` to `INTERFACESv4="eth0"`
+
 ### Part 06 -
 
 ## Deliverables
