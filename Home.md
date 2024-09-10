@@ -161,7 +161,7 @@ This course examines the basic principles and methodologies for designing local 
 ## Week 3
 #### [Lecture - DHCP](https://github.com/user-attachments/files/16934226/NET-330-Mod3-DHCP.Notes.pdf)
 ### Labs:
-* #### Lab 03-1 - Simple DHCP Relay Hardware Lab
+* #### [Lab 03-1 - Simple DHCP Relay Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab)
 > **Overview:**
 >
 >In this [lab](https://github.com/user-attachments/assets/f03473b4-2040-4217-95e1-7c12fce3937b), we did some basic hands-on review by hooking up a CNCS router to two switches. We then connected a Kali VM to each of these switches and configured the router and VMs so that each of the VMs would be able to ping one another.
