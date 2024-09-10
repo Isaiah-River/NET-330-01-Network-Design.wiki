@@ -200,3 +200,15 @@ To test our setup, we went on the Foster Laptop and ran the command `ip addr` to
 
 ## Deliverables
 My submission can be found at this link here.
+
+#### Deliverable 01 - Submit a screenshot of "ip addr" command on Foster Laptop showing the DHCP assignment
+
+> This screenshot shows us running the `ip addr` command from the Foster Laptop to showcase it is receiving a DHCP IP:
+>
+> ![image](https://github.com/user-attachments/assets/2cde7246-ec91-475f-8990-1e944a7c0e94)
+
+#### Deliverable 02 - Submit a screenshot of the contents of "/var/lib/dhcp/dhcpd.leases" on the Skiff Server showing DHCP lease
+
+> This screenshot shows me running the command `cat /var/lib/dhcp/dhcpd.leases` to view the DHCP lease for the Foster Laptop's IP.
+>
+> ![image](https://github.com/user-attachments/assets/a218cdc8-1ad7-43db-9a84-c24db1f8609c)
