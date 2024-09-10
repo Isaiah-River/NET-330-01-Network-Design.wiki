@@ -1,6 +1,9 @@
 # Navigation
 ## Overview
+In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked to recreate a scaled-down version of Lab 2-1.
+
 ## Objectives
+
 ## Completing the lab
 ### Hardware:
 * 1x [1841 Router](https://www.newfanglednetworks.com/cdn/shop/products/N_13_800x.jpg?v=1473084705)
