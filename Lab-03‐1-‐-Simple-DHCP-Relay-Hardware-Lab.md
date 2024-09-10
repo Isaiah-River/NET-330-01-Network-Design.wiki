@@ -112,6 +112,24 @@ I then moved to finishing up the configuration on the Skiff Server.
 
 ### Part 05 - Configuring the Skiff Server
 
+Going back to the Skiff Server, I opened up a terminal and ran the following commands to install ISC DHCP services:
+
+```
+# Update packages
+sudo apt update
+
+# Install the ISC DHCP service
+sudo apt install isc-dhcp-server
+```
+
+I then disconnected the ethernet from the Ireland lab connection and swapped it with the connection hooked up to the router. I then went back into my terminal and ran the following command to ensure that my new IP was in effect:
+
+```
+# Display IP information
+ip addr
+```
+
+![image](https://github.com/user-attachments/assets/4d022efd-832a-477e-a385-fd9084d53aaf)
 
 ### Part 06 -
 
