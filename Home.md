@@ -161,6 +161,19 @@ This course examines the basic principles and methodologies for designing local 
 ## Week 3
 #### [Lecture - DHCP](https://github.com/user-attachments/files/16934226/NET-330-Mod3-DHCP.Notes.pdf)
 ### Labs:
+* #### Lab 03-1 - Simple DHCP Relay Hardware Lab
+> **Overview:**
+>
+> **Objectives:**
+* #### Lab 03-2 - Lab Prep
+> **Overview:**
+>
+> **Objectives:**
+* #### Lab 03-3 - DHCP Server in Packet Tracer
+> **Overview:**
+>
+> **Objectives:**
+
 ### Assignments:
 
 <!--Back to Top button-->
