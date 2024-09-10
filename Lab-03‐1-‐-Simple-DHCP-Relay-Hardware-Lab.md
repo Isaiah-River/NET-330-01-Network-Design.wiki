@@ -6,12 +6,41 @@ In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f
 
 ## Completing the lab
 ### Hardware:
-* 1x [1841 Router](https://www.newfanglednetworks.com/cdn/shop/products/N_13_800x.jpg?v=1473084705)
-* 2x [Small Netgear Switches](https://www.netgear.com/cid/fit/1024x633/to/jpg/https/www.netgear.com/media/Image_1_tcm148-112174.png)
+* 1x [1841 Router](https://github.com/user-attachments/assets/850580ee-bab5-472d-86a2-fb2aca076c5f)
+* 2x [Small Netgear Switches](https://github.com/user-attachments/assets/1d4023fc-2b7b-4ffe-abde-5f62186c583b)
 * 2x Workstations Booted Into [Kali Linux Thumbdrives](https://www.kali.org/docs/usb/live-usb-install-with-windows/)
-### Part 01 - 
-### Part 02 - 
-### Part 03 - 
-### Part 04 - 
+* 1x [Cisco Console Cable](https://github.com/user-attachments/assets/17f5c967-f745-4812-9c38-bf709473b40c)
+* 4x [Ethernet Cables](https://github.com/user-attachments/assets/d0a0eb91-9e1d-4b01-8b7e-69ca8cc11829)
+
+### Part 01 - Hooking up our hardware
+To start this lab, we cabled our 1841 router and two Netgear switches with power and ethernet cables. We left our lab cable inside our Skiff server so that we would be able to install the ISC DHCP Server service later down the line.
+
+![Image](https://github.com/user-attachments/assets/cc1fb8be-92a4-4d1d-af40-ef21d7af77bc)
+
+With our gear hooked up, we moved on to configuring our router.
+
+### Part 02 - Connecting to our router's console
+
+With our hardware wired up, we moved on to connecting to our router's console. To do this, we wired up a serial console cable into our router's console port, and into our Workstation. From here we opened up Device Manager and took note of what COM port our serial console cable was using (COM3 in our case). We then opened up PuTTY and changed our connection type to serial, and set our serial line to COM3. 
+
+![image](https://github.com/user-attachments/assets/95376447-520e-4d65-b3ce-d20cde5b4020)
+
+After this, we went to the serial tab underneath the connection. Here we ensured our settings were as follows:
+```
+Serial Line to Connect: COM3
+Bits per sec    :  9600 
+Data bits       :     8 
+Parity          :  none 
+Stop bits       :     1 
+Flow control    :  none
+```
+
+![image](https://github.com/user-attachments/assets/6e93b532-9988-4c99-b60c-4bcff2ea0a0d)
+
+After this we hit open, successfully connected to our router, and selected no for the auto-setup options. With this done we were ready to configure our router.
+
+### Part 03 - Configuring our router
+
+
 ## Deliverables
 My submission can be found at this link here.
