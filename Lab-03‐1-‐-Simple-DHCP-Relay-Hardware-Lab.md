@@ -139,10 +139,62 @@ sudo vi /etc/default/isc-dhcp-server
 
 # Update the line "INTERFACESv4="
 INTERFACESv4="eth0"
+
+# Save and quit vi 
+:wq
+
+# Edit the configuration file
+sudo vi /etc/dhcp/dhcpd.conf
+
+# Add the following content to the bottom of the file
+
+subnet 192.168.1.0 netmask 255.255.255.0 {
+
+    range 192.168.1.200 192.168.1.205;
+
+    option routers 192.168.1.1;
+
+}
+
+subnet 192.168.3.0 netmask 255.255.255.0 {
+
+    range 192.168.3.200 192.168.3.205;
+
+    option routers 192.168.3.1;
+
+}
+
+# Save and quit vi 
+:wq
+
+# Start the ISC DHCP server
+sudo systemctl start isc-dhcp-server
 ```
 
+![image](https://github.com/user-attachments/assets/5160e8a4-390f-408a-9266-f976a6fff453)
 
-### Part 06 -
+### Part 06 - Setting an IP helper to relay DHCP requests
+
+Going back to the router, I ran the following commands to set an IP helper address on the Foster interface:
+
+```
+# Enter the configuration terminal
+configurae terminal
+
+# Select the Foster interface 
+interface FastEthernet 0/0
+
+# Set an IP helper address
+ip-helper 192.168.1.100
+```
+
+![image](https://github.com/user-attachments/assets/10dc01a5-21f3-491c-9e3f-064d60b58448)
+
+With this finished, I went on to configure the Foster Laptop.
+
+### Part 07 - Configuring the Foster Laptop
+
+
 
 ## Deliverables
 My submission can be found at this link here.
