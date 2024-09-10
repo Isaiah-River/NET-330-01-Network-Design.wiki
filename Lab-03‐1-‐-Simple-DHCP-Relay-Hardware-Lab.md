@@ -1,6 +1,6 @@
 # Navigation
 ## Overview
-In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked to recreate a scaled-down version of Lab 2-1.
+In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked in groups to recreate a scaled-down version of Lab 2-1 with actual hardware.
 
 ## Objectives
 
