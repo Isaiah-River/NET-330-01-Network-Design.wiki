@@ -164,7 +164,16 @@ This course examines the basic principles and methodologies for designing local 
 * #### Lab 03-1 - Simple DHCP Relay Hardware Lab
 > **Overview:**
 >
+>In this [lab](https://github.com/user-attachments/assets/f03473b4-2040-4217-95e1-7c12fce3937b), we did some basic hands-on review by hooking up a CNCS router to two switches. We then connected a Kali VM to each of these switches and configured the router and VMs so that each of the VMs would be able to ping one another.
+>
 > **Objectives:**
+>
+> * Connect gear properly.
+> * Configure the CNCS router.
+> * Boot into Kali off of USB sticks.
+> * Configure each Kali VM.
+> * Successfully ping each VM.
+
 * #### Lab 03-2 - Lab Prep
 > **Overview:**
 >
@@ -173,6 +182,8 @@ This course examines the basic principles and methodologies for designing local 
 > **Overview:**
 >
 > **Objectives:**
+
+
 
 ### Assignments:
 
