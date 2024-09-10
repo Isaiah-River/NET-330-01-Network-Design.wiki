@@ -1,4 +1,10 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * Hardware
+    * Part 01 - Hooking up our hardware
+    * 
 ## Overview
 In [this lab](https://github.com/user-attachments/assets/f9eaf79a-476a-4858-994f-c66f8c1f7cc5), we worked in groups to recreate a scaled-down version of Lab 2-1 with actual hardware.
 
