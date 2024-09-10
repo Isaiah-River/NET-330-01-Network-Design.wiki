@@ -42,5 +42,55 @@ After this we hit open, successfully connected to our router, and selected no fo
 ### Part 03 - Configuring our router
 
 
+We started configuring our router by running the following commands:
+
+```
+# Elevate terminal
+enable
+
+# Enter configuration terminal
+conf t
+
+# Set hostname
+hostname CNCS-Router
+```
+
+![image](https://github.com/user-attachments/assets/6313a73a-60e5-4997-8e79-ebc441268817)
+
+From here it was time to adjust our ethernet ports:
+
+```
+# Select the port 0/0, this will be the port for the Foster end of things.
+int FastEthernet0/0
+
+# Set the IP address to 192.168.3.1 with a /24 subnet.
+ip address 192.168.3.1 255.255.255.0
+
+# Enable the interface.
+no shutdown
+
+# Exit out of adjusting interface 0/0.
+exit
+
+# Select the port 0/1, this will be the port for the Skiff end of things.
+int FastEthernet0/1
+
+# Set the IP address to 192.168.3.1 with a /24 subnet.
+ip address 192.168.1.1 255.255.255.0
+
+# Enable the interface.
+no shutdown
+
+# Exit out of the configuration terminal.
+exit
+exit
+
+# Check the running configuration to ensure that everything has been configured properly.
+show running-config
+
+```
+
+### Part 04 - 
+
 ## Deliverables
 My submission can be found at this link here.
