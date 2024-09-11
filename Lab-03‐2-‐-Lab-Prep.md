@@ -9,6 +9,8 @@
 * [Deliverables]()
     * [Deliverable 01 - ]()
 ## Overview
+For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63c-8e371f0cc718), we made some adjustments to [Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design) to prepare the file for [Lab 03-3](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer)
+
 ## Objectives
 ## Completing the lab
 ### Hardware
