@@ -19,6 +19,8 @@ For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63
 * 1 x PC-PT
 
 ### Part 01 - 
+
+I started by selecting end devices and adding a Server-PT to the left of the East Core Switch
 ### Part 02 - 
 ### Part 03 -
 ## Deliverables
