@@ -16,16 +16,42 @@ For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63
 ## Completing the lab
 ### Hardware
 * [Hardware from the Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design#hardware) 
-* 1 x PC-PT
+* 1 x Server-PT
 
-### Part 01 - 
+### Part 01 - Configuring DHCP-Server
 
 I started by selecting end devices and adding a Server-PT to the left of the East Core Switch naming it `DHCP-Server`. Making use of the [IP Table from Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design#part-01---completing-an-ip-table), I then configured this server giving it an IP address of `10.1.10.2`, a subnet of `255.255.255.0`, and a default gateway of `10.1.10.1`.
 
 ![image](https://github.com/user-attachments/assets/37b972d3-4d66-490a-8a72-0783dd0730bb)
 
+With my DHCP-Server placed and set, I configured the East-Core-Switch.
 
-### Part 02 - 
+### Part 02 - Configuring the East-Core-Switch
+
+I moved on and set East-Core-Switch's Fast Ethernet 0/3 as an access port on VLAN 1. I did this with the following commands:
+
+```
+# Elevate the terminal 
+enable
+
+# Enter the configuration terminal
+configure terminal
+
+# Select the FastEthernet0/3 interface
+interface FastEthernet0/3
+
+# Set interface FastEthernet0/3 as an access port on VLAN 1
+switchport access vlan 1
+
+# Exit out of the interface configuration
+exit
+
+# Select VLAN 1 and give it an IP address of 10.1.10.1 and a /24 subnet mask
+interface vlan 1
+ip address 10.1.10.1 255.255.255.0
+
+```
+
 ### Part 03 -
 ## Deliverables
 ### Deliverable 01 -
