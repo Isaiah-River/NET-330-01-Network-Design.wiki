@@ -50,6 +50,8 @@ exit
 interface vlan 1
 ip address 10.1.10.1 255.255.255.0
 
+# Enable the VLAN 1 interface
+no shutdown
 ```
 
 ### Part 03 -
