@@ -56,7 +56,11 @@ ip address 10.1.10.1 255.255.255.0
 no shutdown
 ```
 
+With my switch configured, I went on to wiring the DHCP-Server
+
 ### Part 03 - Wiring DHCP-Server and testing
+
+To finish up this lab, I took a copper straight-through cable and wired the DHCP-Server to East-Core-Switch's Fast Ethernet 0/3 port.
 
 ## Deliverables
 ### Deliverable 01 -
