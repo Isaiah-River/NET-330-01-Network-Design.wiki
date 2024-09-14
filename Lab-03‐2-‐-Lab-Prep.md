@@ -9,10 +9,12 @@
 * [Deliverables]()
     * [Deliverable 01 - ]()
 ## Overview
-For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63c-8e371f0cc718), we made some adjustments to [Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design) to prepare the file for [Lab 03-3](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer)
+For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63c-8e371f0cc718), we made some brief adjustments to [Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design) to prepare the file for [Lab 03-3](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer), most notably adding and configuring our routers to set up a DHCP server.
 
 ## Objectives
-* 
+* Configuring a server that will serve as our DHCP server.
+* Adjusting the East-Core-Switch to prepare for setting up a DHCP server.
+
 ## Completing the lab
 ### Hardware
 * [Hardware from the Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design#hardware) 
@@ -54,6 +56,7 @@ ip address 10.1.10.1 255.255.255.0
 no shutdown
 ```
 
-### Part 03 -
+### Part 03 - Wiring DHCP-Server and testing
+
 ## Deliverables
 ### Deliverable 01 -
