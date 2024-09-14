@@ -20,7 +20,11 @@ For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63
 
 ### Part 01 - 
 
-I started by selecting end devices and adding a Server-PT to the left of the East Core Switch
+I started by selecting end devices and adding a Server-PT to the left of the East Core Switch naming it `DHCP-Server`. Making use of the [IP Table from Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design#part-01---completing-an-ip-table), I then configured this server giving it an IP address of `10.1.10.2`, a subnet of `255.255.255.0`, and a default gateway of `10.1.10.1`.
+
+![image](https://github.com/user-attachments/assets/37b972d3-4d66-490a-8a72-0783dd0730bb)
+
+
 ### Part 02 - 
 ### Part 03 -
 ## Deliverables
