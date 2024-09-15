@@ -62,5 +62,8 @@ With my switch configured, I went on to wiring the DHCP-Server
 
 To finish up this lab, I took a copper straight-through cable and wired the DHCP-Server to East-Core-Switch's Fast Ethernet 0/3 port.
 
+![image](https://github.com/user-attachments/assets/06e589a9-bf1a-4196-bd98-2560b48b0890)
+
+
 ## Deliverables
 ### Deliverable 01 -
