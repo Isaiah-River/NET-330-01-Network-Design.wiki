@@ -1,13 +1,14 @@
 # Navigation
-* [Overview]()
-* [Objectives]()
-* [Completing the lab]()
-    * [Hardware]()
-    * [Part 01 -]()
-    * [Part 02 -]()
-    * [Part 03 -]()
-* [Deliverables]()
-    * [Deliverable 01 - ]()
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#hardware)
+    * [Part 01 - Configuring DHCP-Server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#part-01---configuring-dhcp-server)
+    * [Part 02 - Configuring the East-Core-Switch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#part-02---configuring-the-east-core-switch)
+    * [Part 03 - Wiring DHCP-Server and testing](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#part-03---wiring-dhcp-server-and-testing)
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#deliverables)
+    * [Deliverable 01 - Submit screenshot of successful ping from DHCP-Server to to the router and other IP's on the network](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#deliverable-01---submit-screenshot-of-successful-ping-from-dhcp-server-to-to-the-router-and-other-ips-on-the-network)
+
 ## Overview
 For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63c-8e371f0cc718), we made some brief adjustments to [Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design) to prepare the file for [Lab 03-3](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer), most notably adding and configuring our routers to set up a DHCP server.
 
