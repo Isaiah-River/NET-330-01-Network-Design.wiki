@@ -191,7 +191,8 @@ This course examines the basic principles and methodologies for designing local 
 > **Objectives:**
 
 ## Week 4
-#### [Lecture - ]()
+#### [Lecture - Campus and Enterprise: Network Design Layers](https://github.com/user-attachments/files/17017020/NET-330.Week-4.Hierarchical-Model-Notes-1.pdf)
+
 ### Labs:
 ### Assignments:
 
