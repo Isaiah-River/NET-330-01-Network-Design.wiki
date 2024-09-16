@@ -60,10 +60,14 @@ With my switch configured, I went on to wiring the DHCP-Server
 
 ### Part 03 - Wiring DHCP-Server and testing
 
-To finish up this lab, I took a copper straight-through cable and wired the DHCP-Server to East-Core-Switch's Fast Ethernet 0/3 port.
+To finish up this lab, I took a copper straight-through cable and wired the DHCP-Server to East-Core-Switch's Fast Ethernet 0/3 port. After this pinged from the DHCP-Server to the East-Core-Switch and a couple other PCs on the network.
 
 ![image](https://github.com/user-attachments/assets/06e589a9-bf1a-4196-bd98-2560b48b0890)
 
 
 ## Deliverables
-### Deliverable 01 -
+### Deliverable 01 - Submit screenshot of successful ping from DHCP-Server to to the router and other IP's on the network.
+
+> This screenshot showcases a successful ping from my DHCP-Server to my East-Core switch, and a couple other PCs on the network.
+>
+> ![image](https://github.com/user-attachments/assets/06e589a9-bf1a-4196-bd98-2560b48b0890)
