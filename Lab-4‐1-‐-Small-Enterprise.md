@@ -14,6 +14,29 @@
 ## Completing the lab
 ### Hardware
 ### Part 01 -
+
+```
+
+enable
+conf t
+hostname Central-MLS
+ip routing
+vlan 200
+name Central-Clinic
+ip address 192.168.20.1 255.255.255.0
+vlan 210
+name Central-Admin
+ip address 192.168.20.1 255.255.255.0
+exit
+int GigabitEthernet2/0/1
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan 200
+switchport trunk allowed vlan 210
+int GigabitEthernet2/0/2
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan 200
+switchport trunk allowed vlan 210
+```
 ### Part 02 -
 ### Part 03 -
 ### Part 04 -
