@@ -31,7 +31,7 @@
             * [Lab 03-1 - Simple DHCP Relay Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-03-1---simple-dhcp-relay-hardware-lab)
             * [Lab 03-2 - Lab Prep](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-03-2---lab-prep)
             * [Lab 03-3 - DHCP Server in Packet Tracer](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-03-3---dhcp-server-in-packet-tracer)
-        * Assignments:
+
 # Course Overview
 ### Course Description
 
@@ -190,8 +190,9 @@ This course examines the basic principles and methodologies for designing local 
 >
 > **Objectives:**
 
-
-
+## Week 4
+#### [Lecture - ]()
+### Labs:
 ### Assignments:
 
 <!--Back to Top button-->
