@@ -179,8 +179,12 @@ This course examines the basic principles and methodologies for designing local 
 
 * #### Lab 03-2 - Lab Prep
 > **Overview:**
+> For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63c-8e371f0cc718), we made some brief adjustments to [Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design) to prepare the file for [Lab 03-3](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer), most notably adding and configuring our routers to set up a DHCP server.
 >
 > **Objectives:**
+> * Configuring a server that will serve as our DHCP server.
+> * Adjusting the East-Core-Switch to prepare for setting up a DHCP server.
+
 * #### Lab 03-3 - DHCP Server in Packet Tracer
 > **Overview:**
 >
