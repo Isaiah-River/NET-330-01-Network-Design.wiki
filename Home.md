@@ -204,7 +204,6 @@ This course examines the basic principles and methodologies for designing local 
 
 ### Labs:
 * #### [Lab 4‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-4%E2%80%901-%E2%80%90-Small-Enterprise)
-### Assignments:
 > **Overview:**
 >
 > **Objectives:**
@@ -213,6 +212,7 @@ This course examines the basic principles and methodologies for designing local 
 > **Overview:**
 >
 > **Objectives:**
+
 
 <!--Back to Top button-->
 <p align="center";>
