@@ -10,6 +10,8 @@
     * [Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#part-05---configuring-central-clinic-pc-and-central-admin-pc)
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#deliverables)
     * [Deliverable 01 -  A screenshot showing that Central-Admin-PC can ping Central-Clinic-PC](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#deliverable-01---a-screenshot-showing-that-central-admin-pc-can-ping-central-clinic-pc)
+    * [Deliverable 02 - Notes](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#deliverable-02---notes)
+
 ## Overview
 In this [lab](https://github.com/user-attachments/assets/c5325796-5c52-496e-b30a-df3d8fc6471b), we got some more hands-on experience in building a network that would serve as a mock distribution area.
 
