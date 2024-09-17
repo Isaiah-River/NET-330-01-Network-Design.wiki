@@ -16,8 +16,9 @@ In this lab, we got some more hands-on experience to build a network that would 
 * Configuring switches:
     * Creating VLANs
     * Assigning port access types
-    * Assigning VLANs to ports.
-* Factory resetting a switch
+    * Assigning VLANs to ports
+* Resetting the configuration on a switch
+* Resetting a password on a switch
 
 ## Completing the lab
 ### Hardware
