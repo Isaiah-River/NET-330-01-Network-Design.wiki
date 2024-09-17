@@ -81,4 +81,7 @@ Finally, I pinged from various PCs on my network to ensure that they were still 
 My submission can be found [at this link here](https://github.com/user-attachments/files/17028824/Lab.03-3.zip). The packet tracer file was the only deliverable required for this lab.
 
 
-
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
