@@ -187,8 +187,12 @@ This course examines the basic principles and methodologies for designing local 
 
 * #### [Lab 03-3 - DHCP Server in Packet Tracer](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer)
 > **Overview:**
+> In this lab, I continued building from [Lab 03-2](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep), this time enabling DHCP and setting up IP helper addresses so that all PCs on the network could receive IP addresses through DHCP.
 >
 > **Objectives:**
+> * Configuring a DHCP server with pools
+> * Setting IP helper addresses
+> * Setting PCs to receive IPs through DHCP
 
 ## Week 4
 #### [Lecture - Campus and Enterprise: Network Design Layers](https://github.com/user-attachments/files/17017020/NET-330.Week-4.Hierarchical-Model-Notes-1.pdf)
