@@ -1,7 +1,7 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the assignment
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#objectives)
+* [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#completing-the-assignment)
     * [Question 01 - Have you completed the reading?](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#question-01---have-you-completed-the-reading)
     * [Question 02 - What is the destination address for the first packet in the DHCP process?](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#question-02---what-is-the-destination-address-for-the-first-packet-in-the-dhcp-process)
     * [Question 03 - DHCP process acronym](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#question-03---dhcp-process-acronym)
