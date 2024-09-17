@@ -33,7 +33,7 @@
             * [Lab 03-3 - DHCP Server in Packet Tracer](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-03-3---dhcp-server-in-packet-tracer)
     * [Week 4](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-4)
         * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-3)
-            * [Lab 4‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-41--small-enterprise)
+            * [Lab 04‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-041--small-enterprise)
         * [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-2)
             * [Reading Quiz ‐ 2.1.1‐2.1.4 ‐ DNS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#reading-quiz--211214--dns)
 
@@ -203,7 +203,7 @@ This course examines the basic principles and methodologies for designing local 
 #### [Lecture - Campus and Enterprise: Network Design Layers](https://github.com/user-attachments/files/17017020/NET-330.Week-4.Hierarchical-Model-Notes-1.pdf)
 
 ### Labs:
-* #### [Lab 4‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-4%E2%80%901-%E2%80%90-Small-Enterprise)
+* #### [Lab 04‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise)
 > **Overview:**
 >
 > **Objectives:**
