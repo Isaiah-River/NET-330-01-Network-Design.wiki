@@ -55,7 +55,7 @@ ip address 192.168.20.1 255.255.255.0
 # Configure VLAN 210
 vlan 210
 name Central-Admin
-ip address 192.168.20.1 255.255.255.0
+ip address 192.168.21.1 255.255.255.0
 
 # Exit out of the VLAN configuration
 exit
