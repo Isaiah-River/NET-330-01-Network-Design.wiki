@@ -23,7 +23,7 @@
     * 2 to boot to Kali with USB tokens - they will be your Clinic and Admin PC
 
 ### Part 01 - Setting up our hardware
-To start this lab, our group started by wiring up our switches, leaving out the ethernet cables for the time being. After hooking up our power cables and console cables, we turned our switches on and remotely connected to the server that would serve as our Central multi-layer switch via PuTTY.
+To start this lab, our group started by wiring up our switches, leaving out the ethernet cables for the time being. After hooking up our power cables and console cables, we turned our switches on and [remotely connected](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab#part-02---connecting-to-our-routers-console) to the server that would serve as our Central multi-layer switch via PuTTY .
 
 ### Part 02 - Configuring Central-MLS
 
