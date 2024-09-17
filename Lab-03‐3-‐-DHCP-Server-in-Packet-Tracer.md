@@ -16,9 +16,9 @@
 ### Part 02 - 
 ### Part 03 -
 ## Deliverables
-### Deliverable 01 -
+### Deliverable 01 - Setting up DHCP
 
-Go to Services on DHCP, turn DHCP on
+To start, I began by going to my DHCP-01 server. Here I clicked on the services tab and underneath DHCP, I turned DHCP on:
 
 ![image](https://github.com/user-attachments/assets/ce0c28f8-3cda-4506-8459-c3a97f43bf47)
 
