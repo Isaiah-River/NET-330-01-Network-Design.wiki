@@ -1,5 +1,4 @@
 # Navigation
-## Overview
 * [Overview]()
 * [Objectives]()
 * [Completing the lab]()
@@ -11,6 +10,7 @@
     * [Part 05 -]()
 * [Deliverables]()
     * [Deliverable 01 -]()
+## Overview
 ## Objectives
 ## Completing the lab
 ### Hardware
@@ -170,6 +170,8 @@ exit
 exit
 copy run start
 ```
+
+This finished up the configuration for these two switches, we then plugged ethernet cables into the appropriate ports. We moved to configuring our two PCs.
 
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
 
