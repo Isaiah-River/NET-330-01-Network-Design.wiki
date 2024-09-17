@@ -5,10 +5,10 @@
     * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#hardware)
     * [Part 01 - Setting up our hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#part-01---setting-up-our-hardware)
     * [Part 02 - Configuring Central-MLS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#part-02---configuring-central-mls)
-    * [Part 03 - Resetting North-Central-Switches password]()
-    * [Part 04 -]()
-    * [Part 05 -]()
-* [Deliverables]()
+    * [Part 03 - Resetting the password on the North-Central-Switch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#part-03---resetting-the-password-on-the-north-central-switch)
+    * [Part 04 - Configuring North-Central-Switch and South-Central-Switch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#part-04---configuring-north-central-switch-and-south-central-switch)
+    * [Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#part-05---configuring-central-clinic-pc-and-central-admin-pc)
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#deliverables)
     * [Deliverable 01 -]()
 ## Overview
 In this lab, we got some more hands-on experience to build a network that would serve as a mock distribution area.
