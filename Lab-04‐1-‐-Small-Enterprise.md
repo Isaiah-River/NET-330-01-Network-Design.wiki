@@ -23,36 +23,65 @@
     * 2 to boot to Kali with USB tokens - they will be your Clinic and Admin PC
 
 ### Part 01 - Setting up our hardware
+To start this lab, our group started by wiring up our switches, leaving out the ethernet cables for the time being. After hooking up our power cables and console cables, we turned our switches on and remotely connected to the server that would serve as our Central multi-layer switch via PuTTY.
+
 ### Part 02 - Configuring Central-MLS
+After connecting to our Central-MLS switch, we started by resetting the settings on the switch. We did this by running the following commands:
+
+```
+# Erase the current configuration
+write erase
+
+# Reboot the switch
+reboot
+```
+This reset the configuration for the switch, it's important to note that this does not clean up the VLAN database. We then started to configure our switch by running the following commands:
+
+```
+# Elevate the terminal
+enable
+
+# Enter the configuration terminal
+configuration terminal
+
+# Set the hostname of the switch
+hostname Central-MLS
+
+# Configure VLAN 200
+vlan 200
+name Central-Clinic
+ip address 192.168.20.1 255.255.255.0
+
+# Configure VLAN 210
+vlan 210
+name Central-Admin
+ip address 192.168.20.1 255.255.255.0
+
+# Exit out of the VLAN configuration
+exit
+
+# Configuring the GigabitEthernet2/0/1 interface
+int GigabitEthernet2/0/1
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan add 200
+switchport trunk allowed vlan add 210
+
+# Configuring the GigabitEthernet2/0/2 interface
+int GigabitEthernet2/0/2
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan add 200
+switchport trunk allowed vlan add 210
+
+# Exit out of the configuration terminal and save the running configuration to the startup configuration 
+exit
+exit
+copy run start
+```
+
 ### Part 03 - Resetting North-Central-Switches password
 ### Part 04 - Configuring North-Central-Switch and South-Central-Switch
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
 
-
-
-
-```
-
-enable
-conf t
-hostname Central-MLS
-ip routing
-vlan 200
-name Central-Clinic
-ip address 192.168.20.1 255.255.255.0
-vlan 210
-name Central-Admin
-ip address 192.168.20.1 255.255.255.0
-exit
-int GigabitEthernet2/0/1
-switchport trunk encapsulation dot1q
-switchport trunk allowed vlan 200
-switchport trunk allowed vlan 210
-int GigabitEthernet2/0/2
-switchport trunk encapsulation dot1q
-switchport trunk allowed vlan 200
-switchport trunk allowed vlan 210
-```
 
 ## Deliverables
 ### Deliverable 01 - 
