@@ -175,6 +175,25 @@ This finished up the configuration for these two switches, we then plugged ether
 
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
 
+In order to configure our PCs we first [booted into Kali Linux](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab#part-04---configuring-kali--testing-our-setup) off of the thumb drives. We then edited our network settings, giving each PC appropriate IP addresses (192.168.20.2 and 192.168.21.2). We then restarted networking by opening console and ran the following commands:
+```
+# Restart networking
+sudo systemctl restart networking
+
+# Central-Admin-PC ONLY: Set the hostname
+sudo hostname Central-Admin-PC
+
+# Central-Admin-PC ONLY: Ping Central-Clinic-PC
+ping 192.168.20.2
+
+# Central-Clinic-PC ONLY: Set the hostname
+sudo hostname Central-Clinic-PC
+
+# Central-Clinic-PC ONLY: Ping Central-Admin-PC
+ping 192.168.21.2
+```
+
+We then took photos of these successful pings for our deliverable.
 
 ## Deliverables
 ### Deliverable 01 - 
