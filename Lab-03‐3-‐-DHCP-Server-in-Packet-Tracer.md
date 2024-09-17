@@ -12,6 +12,10 @@
 ## Objectives
 ## Completing the lab
 ### Hardware
+* Hardware from labs 02-1 and 03-2
+* 1x Copper Straight-Through Cables
+* 1x PC-PT
+
 ### Part 01 - 
 To start, I began by going to my DHCP-01 server. Here I clicked on the services tab and underneath DHCP, I turned DHCP on. I then added a pool for each of my VLANs, setting the default gateway, an address, and the maximum number of users. I used the default server pool for my management VLAN.
 
@@ -60,13 +64,11 @@ I went to each of my PCs, selected desktop, and then IP configuration. Here I se
 
 ![image](https://github.com/user-attachments/assets/4635152a-bfc0-4ecb-87a3-1425ed18cc8a)
 
-
+Finally, I pinged from various PCs on my network to ensure that they were still able to communicate.
 
 ![image](https://github.com/user-attachments/assets/253eed88-1a1d-4fee-b6fa-8b7286f46b95)
 
-
-
-### Part 03 -
 ## Deliverables
-### Deliverable 01 - Setting up DHCP
+### Deliverable 01 - 
+
 
