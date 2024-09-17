@@ -13,7 +13,17 @@
 ## Objectives
 ## Completing the lab
 ### Hardware
+* 3x Cisco Switches (3750’s)
+* 3x Power Cables
+* 1x Console Cable
+* 4x Ethernet Cables
+* 3x Workstations:
+    * 1 to Console into switches and have Canvas/Lab materials
+    * 2 to boot to Kali with USB tokens - they will be your Clinic and Admin PC
+
 ### Part 01 -
+
+
 
 ```
 
