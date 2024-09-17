@@ -150,7 +150,6 @@ name Central-Admin
 ip address 192.168.21.1 255.255.255.0
 
 
-
 ```
 
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
