@@ -120,9 +120,39 @@ del flash:vlan.dat
 boot
 ```
 
-After a lengthy restart, our switch was reset, and we moved onto configuring it.
+After a lengthy restart, our switch was reset, and we moved on to configuring it.
 
 ### Part 04 - Configuring North-Central-Switch and South-Central-Switch
+
+To configure each of the switches I ran the following commands:
+
+```
+# Elevate the terminal
+enable
+
+# Enter the configuration terminal
+configuration terminal
+
+# Change the hostname 
+# North-Central-Switch ONLY:
+hostname North-Central-Switch
+# South-Central-Switch ONLY:
+hostname South-Central-Switch
+
+# Configure VLAN 200
+vlan 200
+name Central-Clinic
+ip address 192.168.20.1 255.255.255.0
+
+# Configure VLAN 210
+vlan 210
+name Central-Admin
+ip address 192.168.21.1 255.255.255.0
+
+
+
+```
+
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
 
 
