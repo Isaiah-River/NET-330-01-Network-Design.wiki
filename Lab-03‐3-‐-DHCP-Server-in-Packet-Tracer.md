@@ -13,29 +13,31 @@
 ## Completing the lab
 ### Hardware
 ### Part 01 - 
-### Part 02 - 
-### Part 03 -
-## Deliverables
-### Deliverable 01 - Setting up DHCP
-
-To start, I began by going to my DHCP-01 server. Here I clicked on the services tab and underneath DHCP, I turned DHCP on:
+To start, I began by going to my DHCP-01 server. Here I clicked on the services tab and underneath DHCP, I turned DHCP on. I then added a pool for each of my VLANs, setting the default gateway, an address, and the maximum number of users. I used the default server pool for my management VLAN.
 
 ![image](https://github.com/user-attachments/assets/ce0c28f8-3cda-4506-8459-c3a97f43bf47)
 
-
-Add PC to east core
-
-Get DHCP address
+With DHCP configured, I added a PC to East-Core-Switch, wiring it to the interface FastEthernet0/3. I then double-clicked this PC and then set it to retrieve its IP through DHCP.
 
 ![image](https://github.com/user-attachments/assets/4f187c9a-692a-4ffe-9b19-7ea707c8501c)
 
+I next needed to allow other PCs on the network to retrieve an IP through DHCP, by setting up IP helper addresses.
 
-East core switch
+### Part 02 - Configuring the East-Core-Switch
+
+I began by going into the console on my East-Core-Switch. Here I ran the following commands to set up IP helpers to forward DHCP broadcasts to the 
+
 ```
+# Elevate the console
 enable
-conf t
+
+# enter the configuration terminal
+configuration terminal
+
+# Select the VLAN interfaces 100-140, and give it an IP helper address that points towards DHCP-01
 int vlan 100
 ip helper-address 10.34.100.2
+
 
 int vlan 110
 ip helper-address 10.34.100.2
@@ -50,10 +52,21 @@ int vlan 140
 ip helper-address 10.34.100.2
 ```
 
-Set PCs to get DHCP addresses
+With my IP helper addresses set up, I should be all good to adjust my PCs to retrieve IPs through DHCP.
+
+### Part 03 - Setting PCs to retrieve DHCP IP addresses
+
+I went to each of my PCs, selected desktop, and then IP configuration. Here I set each PC to retrieve an IP through DHCP, which they successfully received.
+
 ![image](https://github.com/user-attachments/assets/4635152a-bfc0-4ecb-87a3-1425ed18cc8a)
 
 
 
 ![image](https://github.com/user-attachments/assets/253eed88-1a1d-4fee-b6fa-8b7286f46b95)
+
+
+
+### Part 03 -
+## Deliverables
+### Deliverable 01 - Setting up DHCP
 
