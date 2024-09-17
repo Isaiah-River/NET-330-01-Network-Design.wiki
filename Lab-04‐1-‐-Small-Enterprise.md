@@ -11,7 +11,8 @@
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#deliverables)
     * [Deliverable 01 -  A screenshot showing that Central-Admin-PC can ping Central-Clinic-PC](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#deliverable-01---a-screenshot-showing-that-central-admin-pc-can-ping-central-clinic-pc)
 ## Overview
-In this lab, we got some more hands-on experience to build a network that would serve as a mock distribution area.
+In this [lab](https://github.com/user-attachments/assets/c5325796-5c52-496e-b30a-df3d8fc6471b), we got some more hands-on experience to build a network that would serve as a mock distribution area.
+
 ## Objectives
 * Configuring switches:
     * Creating VLANs
@@ -212,10 +213,17 @@ We then took photos of these successful pings for our deliverable.
 
 
 ## Deliverables
+
+My submission can be found at this link here.
+
 ### Deliverable 01 - A screenshot showing that Central-Admin-PC can ping Central-Clinic-PC.
 
->The screenshots below showcase a successful ping from Central-Admin-PC can ping Central-Clinic-PC:
+> The screenshots below showcase a successful ping from Central-Admin-PC can ping Central-Clinic-PC:
 >
 > ![image](https://github.com/user-attachments/assets/68954850-0f40-4fbd-a8bb-f2380f003fb1)
 >
 > ![image](https://github.com/user-attachments/assets/129c8175-341a-4a41-949e-8fe2706fb133)
+
+### Deliverable 02 - Notes
+
+> For my final deliverable I had to submit my notes for this lab. This tech journal entry serves as those notes.
