@@ -31,7 +31,7 @@ The prompt:
 My answer:
 > True
 
-### Question 02 - Destination IP for the first packet in the DHCP process
+### Question 02 - What is the destination address for the first packet in the DHCP process?
 The prompt:
 > What is the destination IP in the first packet of the DHCP process
 >
