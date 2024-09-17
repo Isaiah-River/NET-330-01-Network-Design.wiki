@@ -26,6 +26,14 @@
 To start this lab, our group started by wiring up our switches, leaving out the ethernet cables for the time being. After hooking up our power cables and console cables, we turned our switches on and remotely connected to the server that would serve as our Central multi-layer switch via PuTTY.
 
 ### Part 02 - Configuring Central-MLS
+
+We took note of the IP allocation for our VLANs:
+
+| VLAN Name      | VLAN # | Net/Mask        | Default Gateway |
+|----------------|--------|-----------------|-----------------|
+| Central Clinic | 200    | 192.168.20.0/24 | 192.168.20.1    |
+| Central Admin  | 210    | 192.168.21.0/24 | 192.168.21.1    |
+
 After connecting to our Central-MLS switch, we started by resetting the settings on the switch. We did this by running the following commands:
 
 ```
