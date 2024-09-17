@@ -9,15 +9,21 @@
 * [Deliverables]()
     * [Deliverable 01 - ]()
 ## Overview
+In this lab, I continued building from Lab 02-1, this time enabling DHCP and setting up IP helper addresses so that all PCs on the network could receive IP addresses through DHCP.
+
 ## Objectives
+* Configuring a DHCP server with pools
+* Setting IP helper addresses
+* Setting PCs to receive IPs through DHCP
+
 ## Completing the lab
 ### Hardware
-* Hardware from labs 02-1 and 03-2
+* Hardware from Labs 02-1 and 03-2
 * 1x Copper Straight-Through Cables
 * 1x PC-PT
 
-### Part 01 - 
-To start, I began by going to my DHCP-01 server. Here I clicked on the services tab and underneath DHCP, I turned DHCP on. I then added a pool for each of my VLANs, setting the default gateway, an address, and the maximum number of users. I used the default server pool for my management VLAN.
+### Part 01 - Configuring DHCP-01
+To start, I began by going to my DHCP-01 server. Here I clicked on the services tab and underneath DHCP, I turned DHCP on. I then added a pool for each of my VLANs, setting the default gateway, an address, and the maximum number of users. I used the default server pool for my management VLAN. I made sure to make use of the IP table so that I could properly allocate addresses, subnet masks, and hosts.
 
 ![image](https://github.com/user-attachments/assets/ce0c28f8-3cda-4506-8459-c3a97f43bf47)
 
