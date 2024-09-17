@@ -74,3 +74,8 @@ My submission can be found [at this link here](https://github.com/user-attachmen
 > This screenshot showcases a successful ping from my DHCP-Server to my East-Core switch, and a couple of other PCs on the network.
 >
 > ![image](https://github.com/user-attachments/assets/06e589a9-bf1a-4196-bd98-2560b48b0890)
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
