@@ -1,11 +1,11 @@
 # Navigation
-* [Overview]()
-* [Objectives]()
-* [Completing the lab]()
-    * [Hardware]()
-    * [Part 01 -]()
-    * [Part 02 -]()
-    * [Part 03 -]()
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#hardware)
+    * [Part 01 - Setting up our hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#part-01---setting-up-our-hardware)
+    * [Part 02 - Configuring Central-MLS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise#part-02---configuring-central-mls)
+    * [Part 03 - Resetting North-Central-Switches password]()
     * [Part 04 -]()
     * [Part 05 -]()
 * [Deliverables]()
@@ -98,7 +98,7 @@ copy run start
 
 With the Central-MLS configured, I moved on to configuring the North-Central-Switch and the South-Central-Switch.
 
-### Part 03 - Resetting North-Central-Switches password
+### Part 03 - Resetting the password on the North-Central-Switch
 
 Before I could configure these switches, we ran into an issue that North-Central-Switch had a password set on the switch. To remedy this we had to factory reset the switch. We did this by first unplugging the switch. After this, we held down the mode button and plugged the switch button back in, waiting for 15 seconds. After this, we saw the following text:
 
