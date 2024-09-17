@@ -119,6 +119,9 @@ del flash:vlan.dat
 # Boot the switch
 boot
 ```
+
+After a lengthy restart, our switch was reset, and we moved onto configuring it.
+
 ### Part 04 - Configuring North-Central-Switch and South-Central-Switch
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
 
