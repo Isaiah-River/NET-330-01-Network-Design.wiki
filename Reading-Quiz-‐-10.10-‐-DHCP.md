@@ -3,10 +3,10 @@
 * Objectives
 * Completing the assignment
     * [Question 01 - Have you completed the reading?](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#question-01---have-you-completed-the-reading)
-    * Question 02 - What is the destination address for the first packet in the DHCP process?
-    * Question 03 - DHCP process acronym
-    * Question 04 - What is a relay agent?
-* Submission
+    * [Question 02 - What is the destination address for the first packet in the DHCP process?](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#question-02---what-is-the-destination-address-for-the-first-packet-in-the-dhcp-process)
+    * [Question 03 - DHCP process acronym](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#question-03---dhcp-process-acronym)
+    * [Question 04 - What is a relay agent?](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#question-04---what-is-a-relay-agent)
+* [Submission](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#submission)
 
 ## Overview
 In this [assignment](https://github.com/user-attachments/assets/a20360e9-5612-496d-86c8-3c4e3614fb9c), I took a quiz based on section 10.10 of Introduction to Computer Networks and Cybersecurity which covers the topic of DHCP.
