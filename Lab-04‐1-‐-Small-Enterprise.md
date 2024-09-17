@@ -149,8 +149,11 @@ vlan 210
 name Central-Admin
 ip address 192.168.21.1 255.255.255.0
 
+# Exit out of the VLAN configuration
 exit
-int 2/0/2
+
+# Select the GigabitEthernet2/0/2 interface 
+int GigabitEthernet2/0/2
 
 # Set the switchport mode to trunk and the encapsulation method to dot1q
 switchport trunk encapsulation dot1q
