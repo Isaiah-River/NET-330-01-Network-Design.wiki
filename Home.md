@@ -198,7 +198,16 @@ This course examines the basic principles and methodologies for designing local 
 #### [Lecture - Campus and Enterprise: Network Design Layers](https://github.com/user-attachments/files/17017020/NET-330.Week-4.Hierarchical-Model-Notes-1.pdf)
 
 ### Labs:
+* #### [Lab 4‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-4%E2%80%901-%E2%80%90-Small-Enterprise)
 ### Assignments:
+> **Overview:**
+>
+> **Objectives:**
+### Assignments:
+* #### [Reading Quiz ‐ 2.1.1‐2.1.4 ‐ DNS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS)
+> **Overview:**
+>
+> **Objectives:**
 
 <!--Back to Top button-->
 <p align="center";>
