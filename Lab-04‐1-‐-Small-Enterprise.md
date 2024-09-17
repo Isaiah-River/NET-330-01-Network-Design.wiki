@@ -149,7 +149,18 @@ vlan 210
 name Central-Admin
 ip address 192.168.21.1 255.255.255.0
 
+exit
+int 2/0/2
 
+# Set the switchport mode to trunk and the encapsulation method to dot1q
+switchport trunk encapsulation dot1q
+switchport mode trunk
+
+# North-Central-Switch ONLY: Set trunk access for the newly created VLAN 200 (Central Clinic)
+switchport trunk allowed vlan add 200
+
+# South-Central-Switch ONLY: Set trunk access for the newly created VLAN 210 (Central Admin)
+switchport trunk allowed vlan add 210
 ```
 
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
