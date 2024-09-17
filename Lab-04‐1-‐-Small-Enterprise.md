@@ -78,7 +78,39 @@ exit
 copy run start
 ```
 
+With the Central-MLS configured, I moved on to configuring the North-Central-Switch and the South-Central-Switch.
+
 ### Part 03 - Resetting North-Central-Switches password
+
+Before I could configure these switches, we ran into an issue that North-Central-Switch had a password set on the switch. To remedy this we had to factory reset the switch. We did this by first unplugging the switch. After this, we held down the mode button and plugged the switch button back in, waiting for 15 seconds. After this, we saw the following text:
+
+```
+The system has been interrupted prior to initializing the
+flash filesystem.  The following commands will initialize
+the flash filesystem, and finish loading the operating
+system software:
+flash_init
+load_helper
+boot
+switch:
+```
+
+This put the switch in recovery mode. From here we initialized the flash file system and deleted the configuration with the following commands:
+
+```
+# Initalize the flash file system
+flash_init
+
+# View the contents of flash
+dir flash:
+
+# Delete the configuration and VLAN information
+del flash:config.text
+del flash:vlan.dat
+
+# Boot the switch
+boot
+```
 ### Part 04 - Configuring North-Central-Switch and South-Central-Switch
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
 
