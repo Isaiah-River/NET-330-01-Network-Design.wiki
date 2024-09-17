@@ -21,7 +21,12 @@
     * 1 to Console into switches and have Canvas/Lab materials
     * 2 to boot to Kali with USB tokens - they will be your Clinic and Admin PC
 
-### Part 01 -
+### Part 01 - Setting up our hardware
+### Part 02 - Configuring Central-MLS
+### Part 03 - Resetting North-Central-Switches password
+### Part 04 - Configuring North-Central-Switch and South-Central-Switch
+### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
+
 
 
 
@@ -47,8 +52,6 @@ switchport trunk encapsulation dot1q
 switchport trunk allowed vlan 200
 switchport trunk allowed vlan 210
 ```
-### Part 02 -
-### Part 03 -
-### Part 04 -
+
 ## Deliverables
 ### Deliverable 01 - 
