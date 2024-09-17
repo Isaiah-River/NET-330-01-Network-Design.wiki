@@ -212,4 +212,10 @@ We then took photos of these successful pings for our deliverable.
 
 
 ## Deliverables
-### Deliverable 01 - 
+### Deliverable 01 - A screenshot showing that Central-Admin-PC can ping Central-Clinic-PC.
+
+>The screenshots below showcase a successful ping from Central-Admin-PC can ping Central-Clinic-PC:
+>
+> ![image](https://github.com/user-attachments/assets/68954850-0f40-4fbd-a8bb-f2380f003fb1)
+>
+> ![image](https://github.com/user-attachments/assets/129c8175-341a-4a41-949e-8fe2706fb133)
