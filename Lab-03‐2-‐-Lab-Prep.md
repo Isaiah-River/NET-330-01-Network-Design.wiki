@@ -7,7 +7,7 @@
     * [Part 02 - Configuring the East-Core-Switch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#part-02---configuring-the-east-core-switch)
     * [Part 03 - Wiring DHCP-Server and testing](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#part-03---wiring-dhcp-server-and-testing)
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#deliverables)
-    * [Deliverable 01 - Submit screenshot of successful ping from DHCP-Server to to the router and other IP's on the network](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#deliverable-01---submit-screenshot-of-successful-ping-from-dhcp-server-to-to-the-router-and-other-ips-on-the-network)
+    * [Deliverable 01 - Submit screenshot of successful ping from DHCP-Server to the router and other IP's on the network](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#deliverable-01---submit-screenshot-of-successful-ping-from-dhcp-server-to-to-the-router-and-other-ips-on-the-network)
 
 ## Overview
 For this [lab](https://github.com/user-attachments/assets/78d17ffc-954e-4d3a-b63c-8e371f0cc718), we made some brief adjustments to [Lab 02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design) to prepare the file for [Lab 03-3](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer), most notably adding and configuring our routers to set up a DHCP server.
@@ -61,14 +61,16 @@ With my switch configured, I went on to wiring the DHCP-Server
 
 ### Part 03 - Wiring DHCP-Server and testing
 
-To finish up this lab, I took a copper straight-through cable and wired the DHCP-Server to East-Core-Switch's Fast Ethernet 0/3 port. After this pinged from the DHCP-Server to the East-Core-Switch and a couple other PCs on the network.
+To finish up this lab, I took a copper straight-through cable and wired the DHCP-Server to East-Core-Switch's Fast Ethernet 0/3 port. After this pinged from the DHCP-Server to the East-Core-Switch and a couple of other PCs on the network.
 
 ![image](https://github.com/user-attachments/assets/06e589a9-bf1a-4196-bd98-2560b48b0890)
 
 
 ## Deliverables
-### Deliverable 01 - Submit screenshot of successful ping from DHCP-Server to to the router and other IP's on the network.
+My submission can be found [at this link here](https://github.com/user-attachments/files/17028955/Lab.03-2.zip).
 
-> This screenshot showcases a successful ping from my DHCP-Server to my East-Core switch, and a couple other PCs on the network.
+### Deliverable 01 - Submit a screenshot of a successful ping from DHCP-Server to the router and other IPs on the network.
+
+> This screenshot showcases a successful ping from my DHCP-Server to my East-Core switch, and a couple of other PCs on the network.
 >
 > ![image](https://github.com/user-attachments/assets/06e589a9-bf1a-4196-bd98-2560b48b0890)
