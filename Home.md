@@ -206,8 +206,16 @@ This course examines the basic principles and methodologies for designing local 
 ### Labs:
 * #### [Lab 04‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise)
 > **Overview:**
+> In this [lab](https://github.com/user-attachments/assets/c5325796-5c52-496e-b30a-df3d8fc6471b), we got some more hands-on experience in building a network that would serve as a mock distribution area.
 >
 > **Objectives:**
+> * Configuring switches:
+>     * Creating VLANs
+>     * Assigning port access types
+>     * Assigning VLANs to ports
+> * Resetting the configuration on a switch
+> * Resetting a password on a switch
+
 ### Assignments:
 * #### [Reading Quiz ‐ 2.1.1‐2.1.4 ‐ DNS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS)
 > **Overview:**
