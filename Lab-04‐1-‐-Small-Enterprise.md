@@ -164,6 +164,11 @@ switchport trunk allowed vlan add 200
 
 # South-Central-Switch ONLY: Set trunk access for the newly created VLAN 210 (Central Admin)
 switchport trunk allowed vlan add 210
+
+# Exit out of the configuration terminal and save the running configuration to the startup configuration 
+exit
+exit
+copy run start
 ```
 
 ### Part 05 - Configuring Central-Clinic-PC and Central-Admin-PC
