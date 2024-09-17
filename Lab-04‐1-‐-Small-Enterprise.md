@@ -11,7 +11,14 @@
 * [Deliverables]()
     * [Deliverable 01 -]()
 ## Overview
+In this lab, we got some more hands-on experience to build a network that would serve as a mock distribution area.
 ## Objectives
+* Configuring switches:
+    * Creating VLANs
+    * Assigning port access types
+    * Assigning VLANs to ports.
+* Factory resetting a switch
+
 ## Completing the lab
 ### Hardware
 * 3x Cisco Switches (3750’s)
@@ -23,7 +30,7 @@
     * 2 to boot to Kali with USB tokens - they will be your Clinic and Admin PC
 
 ### Part 01 - Setting up our hardware
-To start this lab, our group started by wiring up our switches, leaving out the ethernet cables for the time being. After hooking up our power cables and console cables, we turned our switches on and [remotely connected](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab#part-02---connecting-to-our-routers-console) to the server that would serve as our Central multi-layer switch via PuTTY .
+To start this lab, our group started by wiring up our switches, leaving out the ethernet cables for the time being. After hooking up our power cables and console cables, we turned our switches on and [remotely connected](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-01%E2%80%901-%E2%80%90-Simple-Network-Hardware-Lab#part-02---connecting-to-our-routers-console) to the server that would serve as our Central multi-layer switch via PuTTY.
 
 ### Part 02 - Configuring Central-MLS
 
@@ -51,6 +58,9 @@ enable
 
 # Enter the configuration terminal
 configuration terminal
+
+# Enable routing
+ip routing
 
 # Set the hostname of the switch
 hostname Central-MLS
@@ -194,6 +204,11 @@ ping 192.168.21.2
 ```
 
 We then took photos of these successful pings for our deliverable.
+
+![image](https://github.com/user-attachments/assets/68954850-0f40-4fbd-a8bb-f2380f003fb1)
+
+![image](https://github.com/user-attachments/assets/129c8175-341a-4a41-949e-8fe2706fb133)
+
 
 ## Deliverables
 ### Deliverable 01 - 
