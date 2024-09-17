@@ -7,7 +7,7 @@
     * [Part 02 - Configuring the East-Core-Switch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer#part-02---configuring-the-east-core-switch)
     * [Part 03 - Setting PCs to retrieve DHCP IP addresses](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer#part-03---setting-pcs-to-retrieve-dhcp-ip-addresses)
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer#deliverables)
-    * [Deliverable 01 - ]()
+
 ## Overview
 In this lab, I continued building from Lab 02-1, this time enabling DHCP and setting up IP helper addresses so that all PCs on the network could receive IP addresses through DHCP.
 
