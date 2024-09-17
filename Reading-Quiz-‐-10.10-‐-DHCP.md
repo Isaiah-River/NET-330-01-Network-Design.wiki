@@ -2,10 +2,10 @@
 * Overview
 * Objectives
 * Completing the assignment
-    * Question 01 -
-    * Question 02 -
-    * Question 03 -
-    * Question 04 -
+    * [Question 01 - Have you completed the reading?](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-10.10-%E2%80%90-DHCP#question-01---have-you-completed-the-reading)
+    * Question 02 - What is the destination address for the first packet in the DHCP process?
+    * Question 03 - DHCP process acronym
+    * Question 04 - What is a relay agent?
 * Submission
 
 ## Overview
