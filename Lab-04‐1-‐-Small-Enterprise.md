@@ -8,6 +8,7 @@
     * [Part 02 -]()
     * [Part 03 -]()
     * [Part 04 -]()
+    * [Part 05 -]()
 * [Deliverables]()
     * [Deliverable 01 -]()
 ## Objectives
