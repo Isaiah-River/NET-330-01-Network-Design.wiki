@@ -9,7 +9,7 @@
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer#deliverables)
 
 ## Overview
-In this lab, I continued building from Lab 03-2, this time enabling DHCP and setting up IP helper addresses so that all PCs on the network could receive IP addresses through DHCP.
+In this lab, I continued building from [Lab 03-2](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep), this time enabling DHCP and setting up IP helper addresses so that all PCs on the network could receive IP addresses through DHCP.
 
 ## Objectives
 * Configuring a DHCP server with pools
@@ -18,7 +18,7 @@ In this lab, I continued building from Lab 03-2, this time enabling DHCP and set
 
 ## Completing the lab
 ### Hardware
-* Hardware from Labs 02-1 and 03-2
+* Hardware from Labs [02-1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-02%E2%80%901-%E2%80%90-Subnet-Design#hardware) and [03-2](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep#hardware)
 * 1x Copper Straight-Through Cables
 * 1x PC-PT
 
