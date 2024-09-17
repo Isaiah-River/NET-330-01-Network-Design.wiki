@@ -19,7 +19,7 @@ In this [assignment](https://github.com/user-attachments/assets/a20360e9-5612-49
 
 ## Completing the assignment
 
-### Question 01 -
+### Question 01 - Have you completed the reading?
 The prompt:
 > I completed the reading
 > Group of answer choices:
@@ -31,7 +31,7 @@ The prompt:
 My answer:
 > True
 
-### Question 02 -
+### Question 02 - Destination IP for the first packet in the DHCP process
 The prompt:
 > What is the destination IP in the first packet of the DHCP process
 >
@@ -48,7 +48,7 @@ The prompt:
 My answer:
 > 255.255.255.255
 
-### Question 03 -
+### Question 03 - DHCP process acronym
 The prompt:
 > What is the acronym used to remember the DHCP order of packets
 >
@@ -65,7 +65,7 @@ The prompt:
 My answer:
 > DORA
 
-### Question 04 -
+### Question 04 - What is a relay agent?
 The prompt:
 > A _______ is a small program that relays DHCP messages between clients and servers on different subnets
 > Group of answer choices
