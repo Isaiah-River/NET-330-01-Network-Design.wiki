@@ -39,6 +39,7 @@
 
 [Assignments:]()
 * [Assignment 04-1 - DNS Security Assignment]()
+* [Reading Quiz ‐ 2.1.1‐2.1.4 ‐ DNS]()
 
 <!--
 ***
