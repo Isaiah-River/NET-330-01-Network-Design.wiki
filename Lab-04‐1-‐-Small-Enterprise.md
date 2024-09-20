@@ -216,11 +216,11 @@ We then took photos of these successful pings for our deliverable.
 
 ## Deliverables
 
-My submission can be found at this link here.
+My submission can be found [at this link here](https://github.com/user-attachments/files/17079117/Lab.4-1.-.Small.Enterprise.-.Isaiah.River.pdf).
 
 ### Deliverable 01 - A screenshot showing that Central-Admin-PC can ping Central-Clinic-PC.
 
-> The screenshots below showcase a successful ping from Central-Admin-PC can ping Central-Clinic-PC:
+> The screenshots below showcase a successful ping from Central-Admin-PC to the Central-Clinic-PC:
 >
 > ![image](https://github.com/user-attachments/assets/68954850-0f40-4fbd-a8bb-f2380f003fb1)
 >
