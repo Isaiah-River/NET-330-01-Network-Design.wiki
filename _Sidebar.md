@@ -35,10 +35,10 @@
 ### [Week 4:]()
 
 [Labs:]()
-* [Lab 00-0]()
+* [Lab 04-1 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise)
 
 [Assignments:]()
-* [Assignment 00-0]()
+* [Assignment 04-1 - DNS Security Assignment]()
 
 <!--
 ***
