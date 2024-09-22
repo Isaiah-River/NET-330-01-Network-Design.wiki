@@ -1,5 +1,12 @@
 # Navigation
-
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#objectives)
+* [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#completing-the-assignment)
+    * [Question 1 - Difference between recursive and iterative DNS queries](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#question-1---difference-between-recursive-and-iterative-dns-queries)
+    * [Question 2.a - Vulnerabilities of DNS recursion](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#question-2a---vulnerabilities-of-dns-recursion)
+    * [Question 2.b - Configuring recursion on an organization's DNS server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#question-2b---configuring-recursion-on-an-organizations-dns-server)
+    * [Question 3 - What are DNS views](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#question-3---what-are-dns-views)
+    * [Question 4 - What is IPAM](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#question-4---what-is-ipam)
 
 ## Overview
 
