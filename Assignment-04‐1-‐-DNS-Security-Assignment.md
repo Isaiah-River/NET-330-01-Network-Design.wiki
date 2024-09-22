@@ -7,6 +7,8 @@
     * [Question 2.b - Configuring recursion on an organization's DNS server](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#question-2b---configuring-recursion-on-an-organizations-dns-server)
     * [Question 3 - What are DNS views](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#question-3---what-are-dns-views)
     * [Question 4 - What is IPAM](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#question-4---what-is-ipam)
+    * [References](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#references)
+* [Submission](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment#submission)
 
 ## Overview
 
