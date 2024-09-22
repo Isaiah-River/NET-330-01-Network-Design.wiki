@@ -52,3 +52,16 @@ In this [assignment](https://github.com/user-attachments/assets/26b6be2f-51b1-45
 
 **My answer:**
 > IP Address Management (IPAM) is a method to plan, track, and manage IP addresses within a network. A wide number of organizations are adopting IPAM methods for managing DNS and DHCP for a variety of reasons. By making use of both DNS and DHCP, IPAM allows for more centralized and efficient control over IP addressing. With IPAM software, administrators can generate dynamic IP inventories, greatly simplifying the difficult task of management in larger networks. IPAM solutions can also automate a variety of tasks such as writing DNS records or configuring DHCP settings reducing the overhead for management. 
+
+### References
+> Akamai. (n.d.). What Is Recursive DNS? Akamai. Retrieved September 21, 2024, from https://www.akamai.com/glossary/what-is-recursive-dns
+>
+> BlueCat Networks. (n.d.). What is IPAM? It's crucial for managing IP addresses. BlueCat Networks. Retrieved September 21, 2024, from https://bluecatnetworks.com/glossary/what-is-ipam/
+>
+> Cloudflare. (n.d.). DNS amplification DDoS attack. Cloudflare. Retrieved September 21, 2024, from https://www.cloudflare.com/learning/ddos/dns-amplification-ddos-attack/
+>
+> Geeky much! (2021, May 8). DNS Queries — Recursive and Iterative. Medium. Retrieved September 21, 2024, from https://medium.com/networks-security/dns-queries-recursive-and-iterative-cdb73e290299
+>
+> infoblox. (n.d.). Chapter 18 DNS Views. infoblox. Retrieved September 21, 2024, from https://docs.infoblox.com/space/NAG8/22280613/Chapter+18+DNS+Views
+>
+> Vercara Team. (2023, September 8). Securing Your Recursive DNS Server. Vercara. Retrieved September 21, 2024, from https://vercara.com/resources/securing-your-recursive-dns-server
