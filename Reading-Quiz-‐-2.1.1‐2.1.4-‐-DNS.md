@@ -13,6 +13,10 @@ In this [assignment](https://github.com/user-attachments/assets/fc30c0c7-c798-43
 
 
 ## Objectives
+* Determining the DNS server hierarchy
+* Types of DNS queries
+* What is the purpose of memory caching
+
 ## Completing the assignment
 ### Question 01 - Have you completed the reading?
 The prompt:
