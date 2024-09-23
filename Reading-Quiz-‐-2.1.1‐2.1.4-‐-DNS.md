@@ -27,7 +27,9 @@ The prompt:
 My answer:
 
 > Highest: Root Servers
+>
 > Middle: Top Level Domain (TLD) Servers
+>
 > Lowest: Authoritative DNS Server
 
 ### [Question 03 - Types of DNS queries](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-03---types-of-dns-queries)
@@ -41,10 +43,10 @@ My answer:
 
 ### [Question 04 - Memory Caching](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-04---memory-caching)
 The prompt:
-> Once a DNS server resolves a hostname to an address, it would be very inefficient to repeat all the same steps again to retrieve the same information. In order to shortcut this process and prevent this repetition, once a DNS server learns a mapping it ______ it in its local memory.
+> 
 
 My answer:
-> Caches
+> Once a DNS server resolves a hostname to an address, it would be very inefficient to repeat all the same steps again to retrieve the same information. In order to shortcut this process and prevent this repetition, once a DNS server learns a mapping it `caches` it in its local memory.
 
 ## Submission
 My submission can be viewed [here](https://github.com/user-attachments/assets/88158ea2-9f04-4678-8b84-45888c626231).
