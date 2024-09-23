@@ -23,21 +23,21 @@
 
 ***
 
-### [Week 3:]()
+### [Week 3:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-3)
 
-[Labs:]()
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-2)
 * [Lab 03-1 - Simple DHCP Relay Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%901-%E2%80%90-Simple-DHCP-Relay-Hardware-Lab)
 * [Lab 03-2 - Lab Prep](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%902-%E2%80%90-Lab-Prep)
 * [Lab 03-3 - DHCP Server in Packet Tracer](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-03%E2%80%903-%E2%80%90-DHCP-Server-in-Packet-Tracer)
 
 ***
 
-### [Week 4:]()
+### [Week 4:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-4)
 
-[Labs:]()
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-3)
 * [Lab 04-1 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-04%E2%80%901-%E2%80%90-Small-Enterprise)
 
-[Assignments:]()
+[Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-2)
 * [Assignment 04-1 - DNS Security Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment)
 * [Reading Quiz ‐ 2.1.1‐2.1.4 ‐ DNS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS)
 
@@ -47,7 +47,7 @@
 ### [Week 5:]()
 
 [Labs:]()
-* [Lab 05-1 - Small Enterprise]()
+* [Lab 05-1 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-05%E2%80%901-%E2%80%90-Small-Enterprise)
 
 <!--
 
