@@ -235,6 +235,14 @@ This course examines the basic principles and methodologies for designing local 
 >
 > **Objectives:**
 
+## Week 5
+#### [Lecture - DNS Notes](https://github.com/user-attachments/files/17104813/Notes.5-1_.The.Domain.Name.System.DNS.pdf)
+
+### Labs
+* #### [Lab 05-01 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-05%E2%80%901-%E2%80%90-Small-Enterprise)
+> **Overview:**
+>
+> **Objectives:**
 
 <!--Back to Top button-->
 <p align="center";>
