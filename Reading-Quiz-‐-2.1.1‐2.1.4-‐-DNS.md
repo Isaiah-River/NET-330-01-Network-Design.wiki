@@ -4,9 +4,10 @@
 * [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#completing-the-assignment)
    * [Question 01 - Have you completed the reading?](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-01---have-you-completed-the-reading)
    * [Question 02 - DNS server hierarchy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-02---dns-server-hierarchy)
-   * Question 03 - Types of DNS queries
-   * Question 04 - Memory Caching
-* Submission 
+   * [Question 03 - Types of DNS queries](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-03---types-of-dns-queries)
+   * [Question 04 - Memory Caching](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-04---memory-caching)
+* [Submission ](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#submission)
+
 ## Overview
 In this [assignment](https://github.com/user-attachments/assets/fc30c0c7-c798-43a1-b0b1-40c2ab399cd3), I took a quiz based on chapter 2, [sections 2.1.1-2.1.4](https://github.com/user-attachments/assets/e2753dbc-9637-42fa-af7f-b85493a46810) of Introduction to Computer Networks and Cybersecurity, which covers the topic of DNS. 
 
