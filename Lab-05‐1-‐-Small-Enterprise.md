@@ -24,19 +24,27 @@ I set up a subnet table taking note of VLAN Names, VLAN IDs, network addresses, 
 
 ### Part 03 - 
 ## Deliverables
-Deliverable 01 - Submit the subnet table
+#### Deliverable 01 - Submit the subnet table
+> Below is the subnet table that I used for the rest of this lab:
+>
+> | VLAN Name      | VLAN ID | Network Address | Net/Mask         | Default Gateway | Host Ranges             | DHCP Pool Ranges        |
+> |----------------|---------|-----------------|------------------|-----------------|-------------------------|-------------------------|
+> | Default Subnet | 1       | 10.10.0.0       | 255.255.255.0/24 | 10.10.0.1       | 10.10.0.2 - 10.10.0.254 | 10.10.0.2 - 10.10.0.152 |
+> | Clinic         | 100     | 10.10.1.0       | 255.255.254.0/23 | 10.10.1.1       | 10.10.1.2 - 10.10.2.254 | 10.10.1.2 - 10.10.0.46  |
+> | Visitor        | 110     | 10.10.3.0       | 255.255.254.0/23 | 10.10.3.1       | 10.10.3.2 - 10.10.4.254 | 10.10.3.2 - 10.10.3.46  |
+> | Office         | 120     | 10.10.5.0       | 255.255.254.0/23 | 10.10.5.1       | 10.10.5.2 - 10.10.6.254 | 10.10.5.2 - 10.10.3.46  |
+> | Counseling     | 130     | 10.10.7.0       | 255.255.255.0/24 | 10.10.7.1       | 10.10.7.2 - 10.10.7.254 | 10.10.7.2 - 10.10.0.152 |
+#### Deliverable 02 - Submit a screenshot of your Packet Tracer workspace
 
-Deliverable 02 - Submit a screenshot of your Packet Tracer workspace
+#### Deliverable 03 - Submit a screenshot of a PC with a proper DHCP address (config page in PT)
 
-Deliverable 03 - Submit a screenshot of a PC with proper DHCP address (config page in PT)
+#### Deliverable 04 - Submit a screenshot of PCs on different subnets pinging one another
 
-Deliverable 04 - Submit a screenshot of PC's on different subnets pinging one another
+#### Deliverable 05 - Submit a screenshot of North PC pinging South PC
 
-Deliverable 05 - Submit a screenshot of North PC pinging South PC
+#### Deliverable 06 - Submit a screenshot of a successful DNS resolution
 
-Deliverable 06 - Submit a screenshot of a successful DNS resolution
-
-Deliverable 07 - Submit screenshots of any additional configuration
+#### Deliverable 07 - Submit screenshots of any additional configuration
 
 
 <!--Back to Top button-->
