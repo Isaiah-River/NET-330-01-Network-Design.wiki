@@ -20,7 +20,7 @@ The prompt:
 My answer:
 > True
 
-### [Question 02 - DNS server hierarchy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-02---dns-server-hierarchy)
+### Question 02 - DNS server hierarchy
 The prompt: 
 > Match the order of the DNS server hierarchy from highest to lowest
 
@@ -32,7 +32,7 @@ My answer:
 >
 > Lowest: Authoritative DNS Server
 
-### [Question 03 - Types of DNS queries](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-03---types-of-dns-queries)
+### Question 03 - Types of DNS queries
 
 The prompt:
 
@@ -41,7 +41,7 @@ The prompt:
 My answer:
 > Iterative & Recursive
 
-### [Question 04 - Memory Caching](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-04---memory-caching)
+### Question 04 - Memory Caching
 The prompt:
 > 
 
