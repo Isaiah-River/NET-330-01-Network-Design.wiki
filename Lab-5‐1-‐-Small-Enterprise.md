@@ -8,7 +8,11 @@ To start off this lab, I enabled auto-backups in Packet Tracer. To do this I wen
 
 ![image](https://github.com/user-attachments/assets/3e9b16e8-9c0d-4635-862d-db0b340a670f)
 
+I then saved my lab so that auto backups would initiate. With this done, I went on to set up a subnet table that I would use for the remainder of the lab.
+
 ### Part 02 - Subnet Table
+
+I set up a subnet table taking note of VLAN Names, VLAN IDs, network addresses, default gateways, host ranges, and DHCP pool ranges for each of the required VLANs for this lab: 
 
 | VLAN Name      | VLAN ID | Network Address | Net/Mask         | Default Gateway | Host Ranges             | DHCP Pool Ranges        |
 |----------------|---------|-----------------|------------------|-----------------|-------------------------|-------------------------|
