@@ -14,20 +14,26 @@ My answer:
 ### Question 02 - DNS server hierarchy
 The prompt: 
 > Match the order of the DNS server hierarchy from highest to lowest
+
 My answer:
+
 > Highest: Root Servers
 > Middle: Top Level Domain (TLD) Servers
 > Lowest: Authoritative DNS Server
 
 ### Question 03 - Types of DNS queries
+
 The prompt:
+
 > What are the 2 types of DNS Queries
+
 My answer:
 > Iterative & Recursive
 
 ### Question 04 - 
 The prompt:
 > Once a DNS server resolves a hostname to an address, it would be very inefficient to repeat all the same steps again to retrieve the same information. In order to shortcut this process and prevent this repetition, once a DNS server learns a mapping it ______ it in its local memory.
+
 My answer:
 > Caches
 
