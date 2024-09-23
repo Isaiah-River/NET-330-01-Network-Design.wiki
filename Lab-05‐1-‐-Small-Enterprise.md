@@ -24,6 +24,19 @@ I set up a subnet table taking note of VLAN Names, VLAN IDs, network addresses, 
 
 ### Part 03 - 
 ## Deliverables
+Deliverable 01 - Submit the subnet table
+
+Deliverable 02 - Submit a screenshot of your Packet Tracer workspace
+
+Deliverable 03 - Submit a screenshot of a PC with proper DHCP address (config page in PT)
+
+Deliverable 04 - Submit a screenshot of PC's on different subnets pinging one another
+
+Deliverable 05 - Submit a screenshot of North PC pinging South PC
+
+Deliverable 06 - Submit a screenshot of a successful DNS resolution
+
+Deliverable 07 - Submit screenshots of any additional configuration
 
 
 <!--Back to Top button-->
