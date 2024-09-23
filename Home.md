@@ -31,13 +31,13 @@
             * [Lab 03-1 - Simple DHCP Relay Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-03-1---simple-dhcp-relay-hardware-lab)
             * [Lab 03-2 - Lab Prep](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-03-2---lab-prep)
             * [Lab 03-3 - DHCP Server in Packet Tracer](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-03-3---dhcp-server-in-packet-tracer)
-    * [Week 4](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-4)
+    * [Week 4:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-4)
         * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-3)
             * [Lab 04‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-041--small-enterprise)
         * [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-2)
             * [Assignment 04‐1 ‐ DNS Security Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignment-041--dns-security-assignment)
             * [Reading Quiz ‐ 2.1.1‐2.1.4 ‐ DNS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#reading-quiz--211214--dns)
-    * Week 5
+    * Week 5:
         * Labs:
             * Lab 05‐1 ‐ Small Enterprise
 
