@@ -1,4 +1,12 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the assignment
+   * Question 01 - Have you completed the reading?
+   * Question 02 - DNS server hierarchy
+   * Question 03 - Types of DNS queries
+   * Question 04 - Memory Caching
+* Submission 
 ## Overview
 In this [assignment](https://github.com/user-attachments/assets/fc30c0c7-c798-43a1-b0b1-40c2ab399cd3), I took a quiz based on chapter 2, [sections 2.1.1-2.1.4](https://github.com/user-attachments/assets/e2753dbc-9637-42fa-af7f-b85493a46810) of Introduction to Computer Networks and Cybersecurity, which covers the topic of DNS. 
 
@@ -30,7 +38,7 @@ The prompt:
 My answer:
 > Iterative & Recursive
 
-### Question 04 - 
+### Question 04 - Memory Caching
 The prompt:
 > Once a DNS server resolves a hostname to an address, it would be very inefficient to repeat all the same steps again to retrieve the same information. In order to shortcut this process and prevent this repetition, once a DNS server learns a mapping it ______ it in its local memory.
 
