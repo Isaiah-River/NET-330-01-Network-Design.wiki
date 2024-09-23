@@ -3,6 +3,11 @@
 ## Objectives
 ## Completing the lab
 ### Part 01 - Lab Prep
+
+To start off this lab, I enabled auto-backups in Packet Tracer. To do this I went underneath options and selected preferences. From the preferences window, I went to the miscellaneous tab. From here I set the Auto File Backup Interval to 1 minute:
+
+![image](https://github.com/user-attachments/assets/3e9b16e8-9c0d-4635-862d-db0b340a670f)
+
 ### Part 02 - Subnet Table
 
 | VLAN Name      | VLAN ID | Network Address | Net/Mask         | Default Gateway | Host Ranges             | DHCP Pool Ranges        |
