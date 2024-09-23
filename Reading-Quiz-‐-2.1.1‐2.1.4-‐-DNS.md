@@ -1,9 +1,9 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the assignment
-   * Question 01 - Have you completed the reading?
-   * Question 02 - DNS server hierarchy
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#objectives)
+* [Completing the assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#completing-the-assignment)
+   * [Question 01 - Have you completed the reading?](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-01---have-you-completed-the-reading)
+   * [Question 02 - DNS server hierarchy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-02---dns-server-hierarchy)
    * Question 03 - Types of DNS queries
    * Question 04 - Memory Caching
 * Submission 
@@ -15,11 +15,12 @@ In this [assignment](https://github.com/user-attachments/assets/fc30c0c7-c798-43
 ## Completing the assignment
 ### Question 01 - Have you completed the reading?
 The prompt:
-> I completed the Reading
+> I completed the Reading [True or False]
+ 
 My answer:
 > True
 
-### Question 02 - DNS server hierarchy
+### [Question 02 - DNS server hierarchy](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-02---dns-server-hierarchy)
 The prompt: 
 > Match the order of the DNS server hierarchy from highest to lowest
 
@@ -29,7 +30,7 @@ My answer:
 > Middle: Top Level Domain (TLD) Servers
 > Lowest: Authoritative DNS Server
 
-### Question 03 - Types of DNS queries
+### [Question 03 - Types of DNS queries](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-03---types-of-dns-queries)
 
 The prompt:
 
@@ -38,7 +39,7 @@ The prompt:
 My answer:
 > Iterative & Recursive
 
-### Question 04 - Memory Caching
+### [Question 04 - Memory Caching](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS#question-04---memory-caching)
 The prompt:
 > Once a DNS server resolves a hostname to an address, it would be very inefficient to repeat all the same steps again to retrieve the same information. In order to shortcut this process and prevent this repetition, once a DNS server learns a mapping it ______ it in its local memory.
 
@@ -46,4 +47,4 @@ My answer:
 > Caches
 
 ## Submission
-![image](https://github.com/user-attachments/assets/88158ea2-9f04-4678-8b84-45888c626231)
+My submission can be viewed [here](https://github.com/user-attachments/assets/88158ea2-9f04-4678-8b84-45888c626231).
