@@ -36,8 +36,10 @@
             * [Lab 04‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-041--small-enterprise)
         * [Assignments:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignments-2)
             * [Assignment 04‐1 ‐ DNS Security Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#assignment-041--dns-security-assignment)
-
             * [Reading Quiz ‐ 2.1.1‐2.1.4 ‐ DNS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#reading-quiz--211214--dns)
+    * Week 5
+        * Labs:
+            * Lab 05‐1 ‐ Small Enterprise
 
 # Course Overview
 ### Course Description
