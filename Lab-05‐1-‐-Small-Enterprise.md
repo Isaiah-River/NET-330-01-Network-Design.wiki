@@ -22,6 +22,8 @@ I set up a subnet table taking note of VLAN Names, VLAN IDs, network addresses, 
 | Office         | 120     | 10.10.5.0       | 255.255.254.0/23 | 10.10.5.1       | 10.10.5.2 - 10.10.6.254 | 10.10.5.2 - 10.10.3.46  |
 | Counseling     | 130     | 10.10.7.0       | 255.255.255.0/24 | 10.10.7.1       | 10.10.7.2 - 10.10.7.254 | 10.10.7.2 - 10.10.0.152 |
 
+With my subnet table complete I could move to actually working within Packet Tracer to build my network
+
 ### Part 03 - 
 ## Deliverables
 #### Deliverable 01 - Submit the subnet table
