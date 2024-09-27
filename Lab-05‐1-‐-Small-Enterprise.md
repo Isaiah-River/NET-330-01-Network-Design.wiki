@@ -48,9 +48,6 @@ configure terminal
 hostname Hospital-Router
 ip routing 
 
-vlan 1
-ip address 10.10.0.1 255.255.255.0
-
 vlan 100
 name Clinic
 ip address 10.10.1.1 255.255.254.0
@@ -69,7 +66,22 @@ ip address 10.10.7.1 255.255.255.0
 
 exit
 
-int FastEthernet0/1-3
+interface vlan 1
+ip address 10.10.0.1 255.255.255.0
+
+interface vlan 100
+ip address 10.10.1.1 255.255.254.0
+
+interface vlan 110
+ip address 10.10.3.1 255.255.254.0
+
+interface vlan 120
+ip address 10.10.5.1 255.255.254.0
+
+vlan 130
+ip address 10.10.7.1 255.255.255.0
+
+interface range FastEthernet0/1-3
 switchport trunk encapsulation dot1q
 switchport trunk allowed vlan add 1
 switchport trunk allowed vlan add 100
