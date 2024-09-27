@@ -48,6 +48,24 @@ configure terminal
 hostname Hospital-Router
 ip routing 
 
+vlan 1
+ip address 10.10.0.1 255.255.255.0
+
+vlan 100
+name Clinic
+ip address 10.10.1.1 255.255.254.0
+
+vlan 110
+name Visitor
+ip address 10.10.3.1 255.255.254.0
+
+vlan 120
+name Office
+ip address 10.10.5.1 255.255.254.0
+
+vlan 130
+name Counseling
+ip address 10.10.7.1 255.255.255.0
 
 ```
 
