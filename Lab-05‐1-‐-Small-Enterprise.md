@@ -1,9 +1,16 @@
 # Navigation
 ## Overview
+In this lab, we worked in Packet Tracer to build a small enterprise network representing a single distribution zone, setting up DHCP and DNS services.
+
 ## Objectives
 ## Completing the lab
 
 ### Hardware
+* 6x 2960-24TT switches
+* 1x 3560-24PS multilayer switch
+* 2x Server-PTs
+* 6x Copper cross-over cables
+* 2x Copper straight-through cables
 
 ### Part 01 - Lab Prep
 
