@@ -31,7 +31,7 @@ With my subnet table complete I could move to actually working within Packet Tra
 
 The goal for our lab is to create a single-distribution area. I started by creating three sections: border, core, and edge. I dropped a 3560-24PS multilayer switch in my border section, and named it `Hospital Router`. I then dropped three 2960-24TT switches naming them `North Core`, `South Core`, and `Data Center Core`. I then attached two Server-PTs to the `Data Center Core`, naming them `DNS Server` and `DHCP Server`. Finally, I used copper-cross-over wires and wired each of the core switches to the `Hospital Router`, and the edge switches to the respective core switches. Then using copper-straight-through, I connected each of the servers to the `Data Center Core`. I took a screenshot of this for my second deliverable.  
 
-![image](https://github.com/user-attachments/assets/7b915525-af58-4cf6-a157-c16e39e6fa4b)
+![image](https://github.com/user-attachments/assets/5feb77aa-8359-4db7-a95e-b3c0eb74cc76)
 
 
 
@@ -48,6 +48,9 @@ The goal for our lab is to create a single-distribution area. I started by creat
 > | Counseling     | 130     | 10.10.7.0       | 255.255.255.0/24 | 10.10.7.1       | 10.10.7.2 - 10.10.7.254 | 10.10.7.2 - 10.10.0.152 |
 
 #### Deliverable 02 - Submit a screenshot of your Packet Tracer workspace
+> This screenshot shows my packet tracer workplace after setting up my basic unconfigured components.
+>
+> ![image](https://github.com/user-attachments/assets/5feb77aa-8359-4db7-a95e-b3c0eb74cc76)
 
 #### Deliverable 03 - Submit a screenshot of a PC with a proper DHCP address (config page in PT)
 
