@@ -29,9 +29,10 @@ With my subnet table complete I could move to actually working within Packet Tra
 
 ### Part 03 - Setting up the infrastructure
 
-The goal for our lab is to create a single-distribution area. I started by creating three sections: border, core, and edge. I dropped a 3560-24PS multilayer switch in my border section, and named it `Hospital Router`. I then dropped three 2960-24TT switches naming them `North Core`, `South Core`, and `Data Center Core`. I then attached two Server-PTs to the `Data Center Core`, naming them `DNS Server` and `DHCP Server`. I took a screenshot of this for my second deliverable.  
+The goal for our lab is to create a single-distribution area. I started by creating three sections: border, core, and edge. I dropped a 3560-24PS multilayer switch in my border section, and named it `Hospital Router`. I then dropped three 2960-24TT switches naming them `North Core`, `South Core`, and `Data Center Core`. I then attached two Server-PTs to the `Data Center Core`, naming them `DNS Server` and `DHCP Server`. Finally, I used copper-cross-over wires and wired each of the core switches to the `Hospital Router`, and the edge switches to the respective core switches. Then using copper-straight-through, I connected each of the servers to the `Data Center Core`. I took a screenshot of this for my second deliverable.  
 
-![image](https://github.com/user-attachments/assets/0714d9b5-1e71-410c-ae68-550952be0159)
+![image](https://github.com/user-attachments/assets/7b915525-af58-4cf6-a157-c16e39e6fa4b)
+
 
 
 ## Deliverables
