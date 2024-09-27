@@ -40,7 +40,16 @@ The goal for our lab is to create a single-distribution area. I started by creat
 
 ![image](https://github.com/user-attachments/assets/5feb77aa-8359-4db7-a95e-b3c0eb74cc76)
 
+### Part 04 - Configuring the `Hospital Router`
 
+```
+enable 
+conf t
+hostname Hospital-Router
+
+
+
+```
 
 ## Deliverables
 #### Deliverable 01 - Submit the subnet table
