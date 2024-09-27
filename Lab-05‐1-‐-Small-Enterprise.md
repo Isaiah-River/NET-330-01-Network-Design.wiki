@@ -2,6 +2,9 @@
 ## Overview
 ## Objectives
 ## Completing the lab
+
+### Hardware
+
 ### Part 01 - Lab Prep
 
 To start off this lab, I enabled auto-backups in Packet Tracer. To do this I went underneath options and selected preferences. From the preferences window, I went to the miscellaneous tab. From here I set the Auto File Backup Interval to 1 minute:
@@ -24,7 +27,13 @@ I set up a subnet table taking note of VLAN Names, VLAN IDs, network addresses, 
 
 With my subnet table complete I could move to actually working within Packet Tracer to build my network
 
-### Part 03 - 
+### Part 03 - Setting up the infrastructure
+
+The goal for our lab is to create a single-distribution area. I started by creating three sections: border, core, and edge. I dropped a 3560-24PS multilayer switch in my border section, and named it `Hospital Router`. I then dropped three 2960-24TT switches naming them `North Core`, `South Core`, and `Data Center Core`. I then attached two Server-PTs to the `Data Center Core`, naming them `DNS Server` and `DHCP Server`. I took a screenshot of this for my second deliverable.  
+
+![image](https://github.com/user-attachments/assets/0714d9b5-1e71-410c-ae68-550952be0159)
+
+
 ## Deliverables
 #### Deliverable 01 - Submit the subnet table
 > Below is the subnet table that I used for the rest of this lab:
@@ -36,6 +45,7 @@ With my subnet table complete I could move to actually working within Packet Tra
 > | Visitor        | 110     | 10.10.3.0       | 255.255.254.0/23 | 10.10.3.1       | 10.10.3.2 - 10.10.4.254 | 10.10.3.2 - 10.10.3.46  |
 > | Office         | 120     | 10.10.5.0       | 255.255.254.0/23 | 10.10.5.1       | 10.10.5.2 - 10.10.6.254 | 10.10.5.2 - 10.10.3.46  |
 > | Counseling     | 130     | 10.10.7.0       | 255.255.255.0/24 | 10.10.7.1       | 10.10.7.2 - 10.10.7.254 | 10.10.7.2 - 10.10.0.152 |
+
 #### Deliverable 02 - Submit a screenshot of your Packet Tracer workspace
 
 #### Deliverable 03 - Submit a screenshot of a PC with a proper DHCP address (config page in PT)
