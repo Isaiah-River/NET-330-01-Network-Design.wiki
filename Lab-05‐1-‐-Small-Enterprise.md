@@ -88,8 +88,18 @@ switchport trunk allowed vlan add 100
 switchport trunk allowed vlan add 110
 switchport trunk allowed vlan add 120
 switchport trunk allowed vlan add 130
+```
+
+This concluded the configuration for the `Hospital Router`.
+
+### Part 05 - Configuring the `North Wing` edge switch
 
 ```
+enable
+configuration terminal 
+hostname 
+```
+
 
 ## Deliverables
 #### Deliverable 01 - Submit the subnet table
