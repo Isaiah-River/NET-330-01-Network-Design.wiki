@@ -44,9 +44,9 @@ The goal for our lab is to create a single-distribution area. I started by creat
 
 ```
 enable 
-conf t
+configure terminal
 hostname Hospital-Router
-
+ip routing 
 
 
 ```
