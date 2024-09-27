@@ -67,6 +67,16 @@ vlan 130
 name Counseling
 ip address 10.10.7.1 255.255.255.0
 
+exit
+
+int FastEthernet0/1-3
+switchport trunk encapsulation dot1q
+switchport trunk allowed vlan add 1
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+switchport trunk allowed vlan add 120
+switchport trunk allowed vlan add 130
+
 ```
 
 ## Deliverables
