@@ -100,7 +100,7 @@ configuration terminal
 hostname North-Core
 
 vlan 100
-name clinic
+name Clinic
 
 vlan 110 
 name Visitor
@@ -129,17 +129,84 @@ interface vlan 130
 ip address 10.10.7.1 255.255.255.0
 
 interface range FastEthernet0/1-3
-switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan add 1
+switchport trunk allowed vlan add 100
+switchport trunk allowed vlan add 110
+switchport trunk allowed vlan add 120
+switchport trunk allowed vlan add 130
+```
+
+### Configure the `North Wing` edge switch
+
+```
+enable
+conf t
+hostname North-Wing
+
+vlan 100
+name Clinic
+
+vlan 110 
+name Visitor
+
+vlan 120
+name Office
+
+vlan 130
+name Counseling
+
+exit 
+
+interface vlan 1
+ip address 10.10.0.1 255.255.255.0
+
+interface vlan 100
+ip address 10.10.1.1 255.255.254.0
+
+interface vlan 110
+ip address 10.10.3.1 255.255.254.0
+
+interface vlan 120
+ip address 10.10.5.1 255.255.254.0
+
+interface vlan 130
+ip address 10.10.7.1 255.255.255.0
+
+interface FastEthernet0/1
+switchport mode trunk
 switchport trunk allowed vlan add 1
 switchport trunk allowed vlan add 100
 switchport trunk allowed vlan add 110
 switchport trunk allowed vlan add 120
 switchport trunk allowed vlan add 130
 
+# Set Clinic 
+interface range FastEthernet0/2-7
+switchport mode access 
+switchport access vlan 100
 
+# Set Visitor
+interface range FastEthernet0/8-11
+switchport mode access 
+switchport access vlan 110
+
+# Set Office
+interface range FastEthernet0/12-17 
+switchport mode access 
+switchport access vlan 120
+
+copy run start
 ```
 
+### Configuring the `Data Center Core` switch
 
+```
+enable
+conf t
+hostname Data-Center-Core
+```
+ 
 ## Deliverables
 #### Deliverable 01 - Submit the subnet table
 > Below is the subnet table that I used for the rest of this lab:
