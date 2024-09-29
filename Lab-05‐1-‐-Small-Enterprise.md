@@ -213,10 +213,21 @@ no shutdown
 
 ### Part 08 - Configure `DHCP Server`
 
-To configure the `DHCP Server` I started by going to its IP configuration and giving it an IP address of 10.10.0.2, a /24 subnet of 255.255.255.0, and finally a default gateway of 10.10.0.1. I then went to the 'Services' tab and selected DHCP. I turned DHCP on and added the corresponding DHCP pools for the client VLANs.
+To configure the `DHCP Server` I started by going to its IP configuration and giving it an IP address of 10.10.0.2, a /24 subnet of 255.255.255.0, and finally a default gateway of 10.10.0.1.
+
+![image](https://github.com/user-attachments/assets/92569aa2-ca68-4226-bed8-7e30898ed63f)
+
+I then went to the 'Services' tab and selected DHCP. I turned DHCP on and added the corresponding DHCP pools for the client VLANs.
 
 ![image](https://github.com/user-attachments/assets/84fa6af3-acc2-4bd4-9628-810a4700413e)
 
+Finally, I went to the CLI on the `Hospital Router` and ran the following commands to set an IP helper address pointing to the `DHCP Server`:
+
+```
+enable
+conf t
+ip helper-address 10.10.0.2
+```
 
 ### Part 09 - Configure `DNS Server`
  
