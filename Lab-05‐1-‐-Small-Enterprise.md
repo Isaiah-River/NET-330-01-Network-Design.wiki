@@ -137,7 +137,7 @@ switchport trunk allowed vlan add 120
 switchport trunk allowed vlan add 130
 ```
 
-### Configure the `North Wing` edge switch
+### Part 06 - Configure the `North Wing` edge switch
 
 ```
 enable
@@ -199,13 +199,20 @@ switchport access vlan 120
 copy run start
 ```
 
-### Configuring the `Data Center Core` switch
+### Part 07 - Configuring the `Data Center Core` switch
 
 ```
 enable
 conf t
 hostname Data-Center-Core
+
+int vlan 1
+ip address 10.10.0.1 255.255.255.0
+no shutdown
 ```
+
+### Part 08 - Configure `DHCP Server`
+### Part 09 - Configure `DNS Server`
  
 ## Deliverables
 #### Deliverable 01 - Submit the subnet table
