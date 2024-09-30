@@ -252,6 +252,19 @@ This course examines the basic principles and methodologies for designing local 
 >
 > **Objectives:**
 
+## Week 6
+#### [Lecture - Network Address Translation](https://github.com/user-attachments/files/17194618/NET-330-Network.Address.Translation.pdf)
+
+### Labs
+* ### NAT Static Lab 1
+> **Overview:**
+>
+> **Objectives:**
+
+* ### NAT Static Lab 2
+> **Overview:**
+>
+> **Objectives:**
 
 <!--Back to Top button-->
 <p align="center";>
