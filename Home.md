@@ -247,7 +247,7 @@ This course examines the basic principles and methodologies for designing local 
 #### [Lecture - DNS Notes](https://github.com/user-attachments/files/17104813/Notes.5-1_.The.Domain.Name.System.DNS.pdf)
 
 ### Labs
-* #### [Lab 05-01 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-05%E2%80%901-%E2%80%90-Small-Enterprise)
+* #### [Lab 05-1 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-05%E2%80%901-%E2%80%90-Small-Enterprise)
 > **Overview:**
 >
 > **Objectives:**
@@ -256,12 +256,17 @@ This course examines the basic principles and methodologies for designing local 
 #### [Lecture - Network Address Translation](https://github.com/user-attachments/files/17194618/NET-330-Network.Address.Translation.pdf)
 
 ### Labs
-* ### NAT Static Lab 1
+* ### Lab 06-1 NAT Configuration - Static NAT
 > **Overview:**
 >
 > **Objectives:**
 
-* ### NAT Static Lab 2
+* ### Lab 06-2 NAT Configuration - PAT
+> **Overview:**
+>
+> **Objectives:**
+
+* ### Lab 06-3 NAT Configuration - Champlain Example Lab
 > **Overview:**
 >
 > **Objectives:**
