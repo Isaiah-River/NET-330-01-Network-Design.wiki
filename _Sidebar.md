@@ -49,17 +49,14 @@
 [Labs:]()
 * [Lab 05-1 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-05%E2%80%901-%E2%80%90-Small-Enterprise)
 
-<!--
-
-[Assignments:]()
-* [Assignment 00-0]()
-
 ***
 
 ### [Week 6:]()
 
 [Labs:]()
-* [Lab 00-0]()
+* [Lab 06-1 - NAT Configuration - Static NAT]()
+* [Lab 06-2 - NAT Configuration - PAT]()
+* [Lab 06-3 - NAT Configuration - Champlain Example Lab]()
 
 [Assignments:]()
 * [Assignment 00-0]()
@@ -73,6 +70,8 @@
 
 [Assignments:]()
 * [Assignment 00-0]()
+
+<!--
 
 ***
 
