@@ -22,7 +22,12 @@ ip address 172.16.31.1 255.255.255.0
 no shutdown
 exit 
 int GigabitEthernet 2/0/1
-switchport 
+switchport xxxxx
+
+
+ip route 0.0.0.0 0.0.0.0 153.104.1.1
+int vlan 1
+ip address 153.104.1.30 255.255.255.0
 ```
 
 Configure Edge switch
@@ -36,7 +41,7 @@ enable
 conf t
 hostname G3-Edge
 
-ip route 0.0.0.0 0.0.0.0 153.104.1.1
+
 
 
 ```
