@@ -84,13 +84,21 @@ After this, I tested each PC's connectivity by pinging the router addresses of 2
 
 ### Part 04 - Configure Static NAT on Router 1
 
+Finally, I had to configure the inside and outside NAT interfaces and create a static rule. I did this with the following commands:
+
+On Router 1:
 ```
+# Set the inside interface
 interface fastEthernet 0/0
 ip nat inside
 exit
+
+# Set the outside interface
 interface serial 0/0/0
 ip nat outside
 exit
+
+# Create a static rule
 ip nat inside source static 10.0.0.2 50.0.0.1
 ```
 
