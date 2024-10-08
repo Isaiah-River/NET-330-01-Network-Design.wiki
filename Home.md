@@ -253,7 +253,13 @@ This course examines the basic principles and methodologies for designing local 
 * #### [Lab 05-1 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-05%E2%80%901-%E2%80%90-Small-Enterprise)
 > **Overview:**
 >
+> In this [lab](https://github.com/user-attachments/assets/20bd4201-3ce4-4f9e-a776-d3a0af0209bc), we worked in Packet Tracer to build a small enterprise network representing a single distribution zone, setting up DHCP, DNS, and HTTP services.
+>
 > **Objectives:**
+> * Setting up auto-backups in Packet Tracer
+> * Configuring edge, distribution, and core switches
+> * Setting up an IP helper
+> * Setting up DNS, DHCP, and HTTP services
 
 ## Week 6
 #### [Lecture - Network Address Translation](https://github.com/user-attachments/files/17194618/NET-330-Network.Address.Translation.pdf)
