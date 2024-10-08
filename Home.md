@@ -224,9 +224,11 @@ This course examines the basic principles and methodologies for designing local 
 ### Assignments:
 * #### [Assignment 04‐1 ‐ DNS Security Assignment](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Assignment-04%E2%80%901-%E2%80%90-DNS-Security-Assignment)
 > **Overview:**
+>
 > In this [assignment](https://github.com/user-attachments/assets/26b6be2f-51b1-45ca-b154-619ab0ea63e6), I did some research into DNS, answering various questions about it. 
 >
 > **Objectives:**
+>
 > * Know the difference between recursive and iterative DNS
 > * Researching vulnerabilities caused by enabling recursive DNS
 > * Describing how recursions should be set up inside an organization
@@ -236,6 +238,7 @@ This course examines the basic principles and methodologies for designing local 
 
 * #### [Reading Quiz ‐ 2.1.1‐2.1.4 ‐ DNS](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Reading-Quiz-%E2%80%90-2.1.1%E2%80%902.1.4-%E2%80%90-DNS)
 > **Overview:**
+>
 > In this [assignment](https://github.com/user-attachments/assets/fc30c0c7-c798-43a1-b0b1-40c2ab399cd3), I took a quiz based on chapter 2, [sections 2.1.1-2.1.4](https://github.com/user-attachments/assets/e2753dbc-9637-42fa-af7f-b85493a46810) of Introduction to Computer Networks and Cybersecurity, which covers the topic of DNS. 
 >
 > **Objectives:**
