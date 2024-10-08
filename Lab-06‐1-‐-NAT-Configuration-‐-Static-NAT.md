@@ -110,4 +110,8 @@ Finally, I opened a web page and navigated to the webpage at 50.0.0.1 and took a
 
 ![image](https://github.com/user-attachments/assets/93ff10b9-0dd4-4053-992d-cd77adf60a98)
 
-### Deliverables 
+## Deliverables 
+### Deliverable 01 - Submit a screenshot of the PC successfully viewing the page at 50.0.0.1
+> This screenshot shows PC0 successfully navigating to the web server’s NAT address of 50.0.0.1 after completing the lab.
+>
+> ![image](https://github.com/user-attachments/assets/93ff10b9-0dd4-4053-992d-cd77adf60a98)
