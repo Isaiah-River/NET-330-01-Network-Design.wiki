@@ -301,7 +301,6 @@ This course examines the basic principles and methodologies for designing local 
 > **Objectives:**
 
 ## Week 7
-#### [Lecture - ]()
 ### Labs
 * #### [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab)
 > **Overview:**
