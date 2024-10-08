@@ -1,9 +1,13 @@
 # Navigation
 ## Overview
+In this lab, we worked to set up a basic PAT configuration within Packet Tracer.
 ## Objectives
 ## Completing the lab
 ### Hardware
 ### Part 01 - Configure Router 1
+
+To start the lab I did some basic configuration on Router 1. I did this with the following commands:
+
 ```
 # Elevate the terminal, enter the configuration terminal, and set the hostname
 enable
@@ -22,6 +26,8 @@ exit
 ```
 
 ### Part 02 - Configure Router 2
+
+I continued to configure Router 2 by running the following commands:
 
 ```
 # Elevate the terminal, enter the configuration terminal, and set the hostname
@@ -42,7 +48,8 @@ exit
 
 ### Part 03 - Configure routing
 
-On Router 1:
+Next up I configured the default routing by running the following command on Router 1:
+
 ```
 # Configure the default routing
 ip route 0.0.0.0 0.0.0.0 30.0.0.2
@@ -50,7 +57,8 @@ ip route 0.0.0.0 0.0.0.0 30.0.0.2
 
 ### Part 04 - Configure PAT on Router 1
 
-On router 1:
+Finally, I had to configure Port Address Translation on Router 1. I did this by running the following commands
+
 ```
 # Set the inside interface
 interface fastEthernet 0/0
@@ -65,8 +73,11 @@ exit
 # Create a static rule
 ip nat inside source static 10.0.0.2 50.0.0.1
 
+# Create a NAT pool named 'test' that 192.168 clients can use. In this case, the pool has only one IP (30.0.0.120)
 ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
+# Create an access list that defines which internal IPs can use the pool
 access-list 1 permit 192.168.0.0 0.0.0.255
+# Assign pool and access rule to the interface
 ip nat inside source list 1 pool test overload
 ```
 
@@ -74,9 +85,10 @@ After this, I opened up the web browser on PC0 and connected to the web server o
 
 ![image](https://github.com/user-attachments/assets/10edbb9a-91a0-4dda-85c4-f7f8afd7eb50)
 
-I then ran the following command to view NAT translations:
+I then ran the following command to view NAT table:
 
 ```
+# Show NAT table
 show ip nat translations
 ```
 
