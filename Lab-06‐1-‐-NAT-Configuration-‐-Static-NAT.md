@@ -19,10 +19,16 @@ In this [lab](https://github.com/user-attachments/assets/59aaea33-269e-4040-81f3
 * x1 Serial DCE cable
 
 ### Part 01 - Configure interfaces on Router 1
+
+To start this lab, I began by configuring Router 1 and setting up its connections between Router 0 and the web server. I did this by using the following commands: 
+
 ```
+# Elevate the terminal, enter the configuration terminal, and set the hostname
 enable
 configure terminal
 hostname R1
+
+# Configure the two interfaces
 interface fastethernet 0/0
 ip address 10.0.0.1 255.0.0.0
 no shutdown
@@ -32,17 +38,25 @@ ip address 20.0.0.2 255.0.0.0
 no shutdown
 exit
 ```
+
 ### Part 02 -  Configure Interfaces on Router 0
+I then needed to set up Router 0 and its connections between Router 1 and Switch 0. I did this with the following commands:
+
 ```
+# Elevate the terminal, enter the configuration terminal, and set the hostname
 enable
 configure terminal
 hostname R0
+
+# Configure the two interfaces
 interface fastethernet 0/0
 ip address 30.0.0.1 255.0.0.0
 no shutdown
 exit
 interface serial 0/0/0
 ip address 20.0.0.1 255.0.0.0
+
+# Set the serial DCE settings
 clock rate 64000
 bandwidth 64
 no shutdown
@@ -50,19 +64,23 @@ exit
 ```
 
 ### Part 03 - Configure Routing
+I moved on to configuring routing on each of the routers, I did this with the following commands:
+
 On Router 1:
 ```
+# Set up a static route
 ip route 30.0.0.0 255.0.0.0 20.0.0.1
 ```
+
 On Router 0:
 ```
+# Set up a static route
 ip route 50.0.0.0 255.0.0.0 20.0.0.2
 ```
 
-After this, I tested the PCs connectivity by pinging the router addresses of 20.0.0.1 and 30.0.0.1
+After this, I tested each PC's connectivity by pinging the router addresses of 20.0.0.1 and 30.0.0.1.
 
 ![image](https://github.com/user-attachments/assets/17be27be-7adb-4d47-a78b-eadb77dfc7c2)
-
 
 ### Part 04 - Configure Static NAT on Router 1
 
