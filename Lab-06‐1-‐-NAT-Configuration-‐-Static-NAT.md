@@ -1,8 +1,23 @@
 # Navigation
 ## Overview
+In this [lab](https://github.com/user-attachments/assets/59aaea33-269e-4040-81f3-028c244cbf7e), we worked to set up a simple static NAT configuration within Packet Tracer. The goal was to masquerade the source IP of a web server with a static IP.
+
 ## Objectives
+* Configuring serial interfaces
+* Configuring IP routing
+* Defining the "inside" and "outside" on a NAT interface
+* Creating a static rule
+
 ## Completing the lab
 ### Hardware
+* x3 PC-PTs
+* x1 2960-24TT switch
+* x2 1841 routers
+* x1 Server-PT
+* x4 Copper straight-through cables
+* x1 Copper cross-over cable
+* x1 Serial DCE cable
+
 ### Part 01 - Configure interfaces on Router 1
 ```
 enable
