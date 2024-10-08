@@ -44,31 +44,32 @@
 
 ***
 
-### [Week 5:]()
+### [Week 5:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-5)
 
-[Labs:]()
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-4)
 * [Lab 05-1 - Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-05%E2%80%901-%E2%80%90-Small-Enterprise)
 
 ***
 
-### [Week 6:]()
+### [Week 6:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-6)
 
-[Labs:]()
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-5)
 * [Lab 06-1 - NAT Configuration - Static NAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT)
 * [Lab 06-2 - NAT Configuration - PAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT)
 * [Lab 06-3 - NAT Configuration - Champlain Example Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%903-%E2%80%90-NAT-Configuration-%E2%80%90-Champlain-Example-Lab)
 
 ***
 
-### [Week 7:]()
+### [Week 7:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-7)
 
-[Labs:]()
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-6)
 * [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab)
 
+<!--
 [Assignments:]()
 * [Assignment 00-0]()
 
-<!--
+
 
 ***
 
