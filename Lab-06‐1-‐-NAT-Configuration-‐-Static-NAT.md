@@ -43,4 +43,30 @@ On Router 0:
 ```
 ip route 50.0.0.0 255.0.0.0 20.0.0.2
 ```
+
+After this, I tested the PCs connectivity by pinging the router addresses of 20.0.0.1 and 30.0.0.1
+
+![image](https://github.com/user-attachments/assets/17be27be-7adb-4d47-a78b-eadb77dfc7c2)
+
+
+### Part 04 - Configure Static NAT on Router 1
+
+```
+interface fastEthernet 0/0
+ip nat inside
+exit
+interface serial 0/0/0
+ip nat outside
+exit
+ip nat inside source static 10.0.0.2 50.0.0.1
+```
+
+I then pinged the web server using its NAT address of 50.0.0.1 from PC1
+
+![image](https://github.com/user-attachments/assets/f4501af7-a390-455d-aa68-c458ffc82af7)
+
+Finally, I opened a web page and navigated to the webpage at 50.0.0.1 and took a screenshot for my deliverable.
+
+![image](https://github.com/user-attachments/assets/93ff10b9-0dd4-4053-992d-cd77adf60a98)
+
 ### Deliverables 
