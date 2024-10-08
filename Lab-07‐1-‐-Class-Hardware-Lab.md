@@ -120,3 +120,23 @@ With everything configured, we were ready to capture our last two deliverables. 
 
 ![image](https://github.com/user-attachments/assets/c7efb631-3dc9-41a2-8690-e5a1e79b9a0e)
 
+## Deliverable
+
+My submission can be found [at this link here]().
+
+### Deliverable 01 - Screenshot of the multilayer switch config
+> This screenshot shows our multilayer switch configuration.
+>
+> ![image](https://github.com/user-attachments/assets/fd099009-44c5-4fba-ac71-053a06aa6550)
+>
+> ![image](https://github.com/user-attachments/assets/3f647e4f-2d30-45bc-852e-f4962770e846)
+
+### Deliverable 02 - Screenshot of successful access of 153.104.5.10 webpage from Admin PC
+> This screenshot shows the Admin PC successfully pulling up the 153.104.5.10 webpage.
+>
+> ![image](https://github.com/user-attachments/assets/1af784e5-6672-489b-8fa8-e0ab3d1ff641)
+
+### Deliverable 03 - Screenshot of successful access of 153.104.5.10 webpage from Staff PC
+> This screenshot shows the Staff PC successfully pulling up the 153.104.5.10 webpage.
+>
+> ![image](https://github.com/user-attachments/assets/c7efb631-3dc9-41a2-8690-e5a1e79b9a0e)
