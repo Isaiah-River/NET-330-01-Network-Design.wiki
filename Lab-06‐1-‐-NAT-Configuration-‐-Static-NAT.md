@@ -1,4 +1,15 @@
 # Navigation
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#hardware)
+    * [Part 01 - Configure interfaces on Router 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#part-01---configure-interfaces-on-router-1)
+    * [Part 02 - Configure Interfaces on Router 0](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#part-02----configure-interfaces-on-router-0)
+    * [Part 03 - Configure Routing](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#part-03---configure-routing)
+    * [Part 04 - Configure Static NAT on Router 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#part-04---configure-static-nat-on-router-1)
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#deliverables)
+    * [Deliverable 01 - Submit a screenshot of the PC successfully viewing the page at 50.0.0.1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT#deliverable-01---submit-a-screenshot-of-the-pc-successfully-viewing-the-page-at-50001)
+
 ## Overview
 In this [lab](https://github.com/user-attachments/assets/59aaea33-269e-4040-81f3-028c244cbf7e), we worked to set up a simple static NAT configuration within Packet Tracer. The goal was to masquerade the source IP of a web server with a static IP.
 
