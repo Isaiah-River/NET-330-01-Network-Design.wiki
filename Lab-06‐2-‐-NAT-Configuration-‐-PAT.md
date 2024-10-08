@@ -1,4 +1,15 @@
 # Navigation
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#hardware)
+    * [Part 01 - Configure Router 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#part-01---configure-router-1)
+    * [Part 02 - Configure Router 2](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#part-02---configure-router-2)
+    * [Part 03 - Configure routing](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#part-03---configure-routing)
+    * [Part 04 - Configure PAT on Router 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#part-04---configure-pat-on-router-1)
+[* Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#deliverables)
+    * [Deliverable 01 - Submit a screenshot of IP NAT Table](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#deliverable-01---submit-a-screenshot-of-ip-nat-table)
+
 ## Overview
 In this lab, we worked to set up a basic PAT configuration within Packet Tracer. The goal of this lab was to set up a port address from one outside address to several inside addresses.
 
@@ -11,6 +22,14 @@ In this lab, we worked to set up a basic PAT configuration within Packet Tracer.
 
 ## Completing the lab
 ### Hardware
+* x6 PC-PTs
+* x1 Server-PT
+* x2 1841 routers
+* x1 2960-24TT switch
+* x7 Straight-through cables
+* x1 Cross-over cables
+* x1 Serial DTE cable
+
 ### Part 01 - Configure Router 1
 
 To start the lab I did some basic configuration on Router 1. I did this with the following commands:
