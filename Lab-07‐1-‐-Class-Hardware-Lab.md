@@ -158,3 +158,8 @@ My submission can be found [at this link here]().
 > This screenshot shows the Staff PC successfully pulling up the 153.104.5.10 webpage.
 >
 > ![image](https://github.com/user-attachments/assets/c7efb631-3dc9-41a2-8690-e5a1e79b9a0e)
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
