@@ -58,9 +58,6 @@
 * [Lab 06-2 - NAT Configuration - PAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT)
 * [Lab 06-3 - NAT Configuration - Champlain Example Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%903-%E2%80%90-NAT-Configuration-%E2%80%90-Champlain-Example-Lab)
 
-[Assignments:]()
-* [Assignment 00-0]()
-
 ***
 
 ### [Week 7:]()
