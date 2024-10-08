@@ -40,6 +40,11 @@
     * [Week 5:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-5)
         * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-4)
             * [Lab 05‐1 ‐ Small Enterprise](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-05-01---small-enterprise)
+    * [Week 6:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-6)
+        * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-5)
+            * [Lab 06-1 NAT Configuration - Static NAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-06-1-nat-configuration---static-nat)
+            * [Lab 06-2 NAT Configuration - PAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-06-2-nat-configuration---pat)
+            * [Lab 06-3 NAT Configuration - Champlain Example Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-06-3-nat-configuration---champlain-example-lab)
 
 # Course Overview
 ### Course Description
