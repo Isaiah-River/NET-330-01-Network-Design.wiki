@@ -65,6 +65,7 @@ I then ran the following command to view NAT translations:
 show ip nat translations
 ```
 
-![image](https://github.com/user-attachments/assets/66fc9cb9-8a56-4dd2-93b8-68096e8a4a20)
+![image](https://github.com/user-attachments/assets/4fa78d77-985b-4bc6-aa9c-d6eed4d61011)
+
 
 ### Deliverables 
