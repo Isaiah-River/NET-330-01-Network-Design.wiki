@@ -126,3 +126,8 @@ My submission can be found [at this link here](https://github.com/user-attachmen
 > This screenshot shows me running the show ip nat translations command to display the IP NAT table:
 >
 > ![image](https://github.com/user-attachments/assets/10edbb9a-91a0-4dda-85c4-f7f8afd7eb50)
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
