@@ -7,7 +7,7 @@
     * [Part 02 - Configure Router 2](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#part-02---configure-router-2)
     * [Part 03 - Configure routing](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#part-03---configure-routing)
     * [Part 04 - Configure PAT on Router 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#part-04---configure-pat-on-router-1)
-[* Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#deliverables)
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#deliverables)
     * [Deliverable 01 - Submit a screenshot of IP NAT Table](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#deliverable-01---submit-a-screenshot-of-ip-nat-table)
 
 ## Overview
