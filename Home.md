@@ -45,6 +45,9 @@
             * [Lab 06-1 NAT Configuration - Static NAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-06-1-nat-configuration---static-nat)
             * [Lab 06-2 NAT Configuration - PAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-06-2-nat-configuration---pat)
             * [Lab 06-3 NAT Configuration - Champlain Example Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-06-3-nat-configuration---champlain-example-lab)
+    * [Week 7:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-7)
+        * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-6)
+            * [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-071--class-hardware-lab)
 
 # Course Overview
 ### Course Description
