@@ -1,7 +1,14 @@
 # Navigation
 ## Overview
-In this lab, we worked to set up a basic PAT configuration within Packet Tracer.
+In this lab, we worked to set up a basic PAT configuration within Packet Tracer. The goal of this lab was to set up a port address from one outside address to several inside addresses.
+
 ## Objectives
+* Assigning the gateway of the last address
+* Defining inside and outside NAT interfaces
+* Creating address pools
+* Creating access lists for IP pools
+* Assigning pool and access rules to an interface
+
 ## Completing the lab
 ### Hardware
 ### Part 01 - Configure Router 1
