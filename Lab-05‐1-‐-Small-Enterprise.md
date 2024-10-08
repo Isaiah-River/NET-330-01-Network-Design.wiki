@@ -1,6 +1,6 @@
 # Navigation
 ## Overview
-In this [lab](https://github.com/user-attachments/assets/20bd4201-3ce4-4f9e-a776-d3a0af0209bc), we worked in Packet Tracer to build a small enterprise network representing a single distribution zone, setting up DHCP and DNS services.
+In this [lab](https://github.com/user-attachments/assets/20bd4201-3ce4-4f9e-a776-d3a0af0209bc), we worked in Packet Tracer to build a small enterprise network representing a single distribution zone, setting up DHCP, DNS, and HTTP services.
 
 ## Objectives
 * Setting up auto-backups in Packet Tracer 
