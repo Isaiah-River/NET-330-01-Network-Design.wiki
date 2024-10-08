@@ -256,17 +256,17 @@ This course examines the basic principles and methodologies for designing local 
 #### [Lecture - Network Address Translation](https://github.com/user-attachments/files/17194618/NET-330-Network.Address.Translation.pdf)
 
 ### Labs
-* ### Lab 06-1 NAT Configuration - Static NAT
+* ### Lab [06-1 NAT Configuration - Static NAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT)
 > **Overview:**
 >
 > **Objectives:**
 
-* ### Lab 06-2 NAT Configuration - PAT
+* ### [Lab 06-2 NAT Configuration - PAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT)
 > **Overview:**
 >
 > **Objectives:**
 
-* ### Lab 06-3 NAT Configuration - Champlain Example Lab
+* ### [Lab 06-3 NAT Configuration - Champlain Example Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%903-%E2%80%90-NAT-Configuration-%E2%80%90-Champlain-Example-Lab)
 > **Overview:**
 >
 > **Objectives:**
