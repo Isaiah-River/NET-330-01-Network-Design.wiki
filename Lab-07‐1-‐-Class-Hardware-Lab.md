@@ -18,6 +18,7 @@ After everything was hooked up we could move on to configuring our switches.
 We first configured our distribution switch by using PuTTY to connect through the console cable and running the following commands:
 ```
 # Erase the current configuration and restart the switch
+enable
 write erase
 do reload
 
@@ -25,6 +26,9 @@ do reload
 enable
 conf t
 hostname G3-DR
+
+# Enable routing
+ip routing
 
 # Create the two VLANS for our group (VLAN 300 & 310)
 vlan 300
@@ -58,18 +62,42 @@ int vlan 1
 ip address 153.104.1.30 255.255.255.0
 ```
 
-Configure Edge switch
+### Part 03- Configuring the edge switch
+
+With our distribution switch set up, we could move onto setting up our edge switch. We did this by one again connecting through PuTTY and running the following commands:
 
 ```
+# Erase the current configuration and restart the switch
 enable 
 write erase
 do reload
 
+# Elevate the terminal, enter the configuration terminal, and set the hostname
 enable
 conf t
 hostname G3-Edge
 
+# Add our VLANs
+vlan 300
+name G3-Admin
+vlan 310
+name G3-Staff
+exit
 
+# Configure the interface connected to our distribution switch
+int GigabitEthernet 2/0/1
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan add 300
+switchport trunk allowed vlan add 310
 
+# Configure the interface connected to our Admin PC
+int GigabitEthernet 2/0/2
+switchport mode access
+switchport access vlan 300
 
+# Configure the interface connected to our Staff PC
+int GigabitEthernet 2/0/3
+switchport mode access
+switchport access vlan 310
 ```
