@@ -53,6 +53,18 @@ ip nat inside source static 10.0.0.2 50.0.0.1
 ip nat pool test 30.0.0.120 30.0.0.120 netmask 255.0.0.0
 access-list 1 permit 192.168.0.0 0.0.0.255
 ip nat inside source list 1 pool test overload
+```
+
+After this, I opened up the web browser on PC0 and connected to the web server on 20.0.0.2:
+
+![image](https://github.com/user-attachments/assets/10edbb9a-91a0-4dda-85c4-f7f8afd7eb50)
+
+I then ran the following command to view NAT translations:
+
+```
 show ip nat translations
 ```
+
+![image](https://github.com/user-attachments/assets/66fc9cb9-8a56-4dd2-93b8-68096e8a4a20)
+
 ### Deliverables 
