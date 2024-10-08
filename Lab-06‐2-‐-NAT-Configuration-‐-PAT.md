@@ -11,7 +11,7 @@
     * [Deliverable 01 - Submit a screenshot of IP NAT Table](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT#deliverable-01---submit-a-screenshot-of-ip-nat-table)
 
 ## Overview
-In this lab, we worked to set up a basic PAT configuration within Packet Tracer. The goal of this lab was to set up a port address from one outside address to several inside addresses.
+In this [lab](https://github.com/user-attachments/assets/add3644f-9fcd-4717-ab35-c7585183e1a5), we worked to set up a basic PAT configuration within Packet Tracer. The goal of this lab was to set up a port address from one outside address to several inside addresses.
 
 ## Objectives
 * Assigning the gateway of the last address
