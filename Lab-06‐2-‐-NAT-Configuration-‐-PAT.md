@@ -29,8 +29,6 @@ no shutdown
 exit
 interface serial 0/0/0
 ip address 30.0.0.2 255.0.0.0
-clock rate 64000
-bandwidth 64
 no shutdown
 exit
 ```
