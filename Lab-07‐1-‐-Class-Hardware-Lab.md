@@ -101,3 +101,15 @@ int GigabitEthernet 2/0/3
 switchport mode access
 switchport access vlan 310
 ```
+
+### Part 04 - Configuring end devices
+With both of our switches set up, we booted into Kali using thumb drives on two computers. Here we set the IP of the one hooked up to the GigabitEthernet2/0/2 to 172.16.30.2 (Admin), and the one hooked up to the GigabitEthernet2/0/2 to 172.16.31.2 (Staff).
+
+![image](https://github.com/user-attachments/assets/c03fff02-0c28-40bd-9bb3-14f87bb4fa83)
+
+With everything configured, we were ready to capture our deliverables. We started by accessing the web server from both our Staff and Admin PCs by navigating to the address 153.104.5.10 and taking screenshots of two of our deliverables.
+
+![image](https://github.com/user-attachments/assets/1af784e5-6672-489b-8fa8-e0ab3d1ff641)
+
+![image](https://github.com/user-attachments/assets/c7efb631-3dc9-41a2-8690-e5a1e79b9a0e)
+
