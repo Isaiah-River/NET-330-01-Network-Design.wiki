@@ -271,7 +271,7 @@ This course examines the basic principles and methodologies for designing local 
 #### [Lecture - Network Address Translation](https://github.com/user-attachments/files/17194618/NET-330-Network.Address.Translation.pdf)
 
 ### Labs
-* ### [Lab 06-1 NAT Configuration - Static NAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT)
+* #### [Lab 06-1 NAT Configuration - Static NAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%901-%E2%80%90-NAT-Configuration-%E2%80%90-Static-NAT)
 > **Overview:**
 >
 > In this [lab](https://github.com/user-attachments/assets/59aaea33-269e-4040-81f3-028c244cbf7e), we worked to set up a simple static NAT configuration within Packet Tracer. The goal was to masquerade the source IP of a web server with a static IP.
@@ -282,7 +282,7 @@ This course examines the basic principles and methodologies for designing local 
 > * Defining the "inside" and "outside" of a NAT interface
 > * Creating a static rule
 
-* ### [Lab 06-2 NAT Configuration - PAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT)
+* #### [Lab 06-2 NAT Configuration - PAT](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%902-%E2%80%90-NAT-Configuration-%E2%80%90-PAT)
 > **Overview:**
 >
 > In this [lab](https://github.com/user-attachments/assets/add3644f-9fcd-4717-ab35-c7585183e1a5), we worked to set up a basic PAT configuration within Packet Tracer. The goal of this lab was to set up a port address from one outside address to several inside addresses.
@@ -295,7 +295,7 @@ This course examines the basic principles and methodologies for designing local 
 > * Assigning pool and access rules to an interface
 
 
-* ### [Lab 06-3 NAT Configuration - Champlain Example Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%903-%E2%80%90-NAT-Configuration-%E2%80%90-Champlain-Example-Lab)
+* #### [Lab 06-3 NAT Configuration - Champlain Example Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%903-%E2%80%90-NAT-Configuration-%E2%80%90-Champlain-Example-Lab)
 > **Overview:**
 >
 > **Objectives:**
@@ -303,7 +303,7 @@ This course examines the basic principles and methodologies for designing local 
 ## Week 7
 #### [Lecture - ]()
 ### Labs
-* ### [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab)
+* #### [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab)
 > **Overview:**
 >
 > In this [lab](https://github.com/user-attachments/assets/d5b87cf9-d6f7-42ef-9cd7-b331fd1a1daf), we worked in groups to set up an edge and distribution switch with the goal of having two PCs on different VLANs connect to a web server.
