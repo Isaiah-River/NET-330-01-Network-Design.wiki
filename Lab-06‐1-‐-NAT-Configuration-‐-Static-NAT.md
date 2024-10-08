@@ -126,3 +126,8 @@ Finally, I opened a web page and navigated to the webpage at 50.0.0.1 and took a
 > This screenshot shows PC0 successfully navigating to the web server’s NAT address of 50.0.0.1 after completing the lab.
 >
 > ![image](https://github.com/user-attachments/assets/93ff10b9-0dd4-4053-992d-cd77adf60a98)
+
+<!--Back to Top button-->
+<p align="center";>
+<a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
+</p>
