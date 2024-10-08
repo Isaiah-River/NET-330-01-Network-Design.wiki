@@ -62,9 +62,16 @@ int vlan 1
 ip address 153.104.1.30 255.255.255.0
 ```
 
+After setting up our MLS, we ran the `do show run` command to view our configuration and took a screenshot for our first deliverable.
+
+![image](https://github.com/user-attachments/assets/fd099009-44c5-4fba-ac71-053a06aa6550)
+
+![image](https://github.com/user-attachments/assets/3f647e4f-2d30-45bc-852e-f4962770e846)
+
+
 ### Part 03- Configuring the edge switch
 
-With our distribution switch set up, we could move onto setting up our edge switch. We did this by one again connecting through PuTTY and running the following commands:
+With our distribution switch set up, we could move on to setting up our edge switch. We did this by once again connecting through PuTTY and running the following commands:
 
 ```
 # Erase the current configuration and restart the switch
@@ -107,7 +114,7 @@ With both of our switches set up, we booted into Kali using thumb drives on two 
 
 ![image](https://github.com/user-attachments/assets/c03fff02-0c28-40bd-9bb3-14f87bb4fa83)
 
-With everything configured, we were ready to capture our deliverables. We started by accessing the web server from both our Staff and Admin PCs by navigating to the address 153.104.5.10 and taking screenshots of two of our deliverables.
+With everything configured, we were ready to capture our last two deliverables. We did this by accessing the web server from both our Staff and Admin PCs by navigating to the address 153.104.5.10 and taking screenshots of two of our deliverables.
 
 ![image](https://github.com/user-attachments/assets/1af784e5-6672-489b-8fa8-e0ab3d1ff641)
 
