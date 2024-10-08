@@ -2,26 +2,38 @@
 ## Overview
 ## Objectives
 ## Completing the lab
-### Part 01 -
-## Deliverables
-### Deliverable 01 -
+### Hardware 
+* 2x [1841 Router](https://github-production-user-asset-6210df.s3.amazonaws.com/122812369/366048537-850580ee-bab5-472d-86a2-fb2aca076c5f.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20241008%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20241008T164732Z&X-Amz-Expires=300&X-Amz-Signature=f48cf90805e717d787a3858fbc24a789f5393cd161ef921cb12ec0d4dc73fef7&X-Amz-SignedHeaders=host)
+* 4x [Copper straight-through cables](https://github-production-user-asset-6210df.s3.amazonaws.com/122812369/366048278-d0a0eb91-9e1d-4b01-8b7e-69ca8cc11829.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAVCODYLSA53PQK4ZA%2F20241008%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20241008T164713Z&X-Amz-Expires=300&X-Amz-Signature=f32aee8da0bcf7f1f68f01c7c9f52e6083355063dbf2e5bd850e68b4b71c0d11&X-Amz-SignedHeaders=host)
+* 2x Workstations Booted Into [Kali Linux Thumbdrives](https://www.kali.org/docs/usb/live-usb-install-with-windows/)
+* 1x [Cisco Console Cable](https://github.com/user-attachments/assets/17f5c967-f745-4812-9c38-bf709473b40c)
+### Part 01 - Setting up our hardware
+To start this lab off we had to set up our hardware from the distribution layer down.
 
-Configure Distribution 
+![image](https://github.com/user-attachments/assets/5c24691d-2079-4bdb-a019-e3d50cbc087f)
 
+After everything was hooked up we could move on to configuring our switches.
 
+### Part 02 - Configure distribution switch
+We first configured our distribution switch by using PuTTY to connect through the console cable and running the following commands:
 ```
+# Erase the current configuration and restart the switch
 write erase
 do reload
 
+# Elevate the terminal, enter the configuration terminal, and set the hostname
 enable
 conf t
 hostname G3-DR
 
+# Create the two VLANS for our group (VLAN 300 & 310)
 vlan 300
 name G3-Admin
 vlan 310
 name G3-Staff
 exit
+
+# Configure the VLAN addresses
 int vlan 300
 ip address 172.16.30.1 255.255.255.0
 no shutdown
@@ -29,11 +41,19 @@ int vlan 310
 ip address 172.16.31.1 255.255.255.0
 no shutdown
 exit 
+
+# Configure the interface connected to our edge switch
 int GigabitEthernet 2/0/1
-switchport xxxxx
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan add 300
+switchport trunk allowed vlan add 310
 
 
+# Set our gateway of last resort pointing to the web server
 ip route 0.0.0.0 0.0.0.0 153.104.1.1
+
+# Set the address for our default VLAN
 int vlan 1
 ip address 153.104.1.30 255.255.255.0
 ```
