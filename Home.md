@@ -299,6 +299,7 @@ This course examines the basic principles and methodologies for designing local 
 ### Labs
 * ### [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab)
 > **Overview:**
+>
 > In this [lab](https://github.com/user-attachments/assets/d5b87cf9-d6f7-42ef-9cd7-b331fd1a1daf), we worked in groups to set up an edge and distribution switch with the goal of having two PCs on different VLANs connect to a web server.
 >
 > **Objectives:**
