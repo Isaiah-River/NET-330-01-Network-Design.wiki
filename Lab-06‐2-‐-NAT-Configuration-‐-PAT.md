@@ -94,5 +94,9 @@ show ip nat translations
 
 ![image](https://github.com/user-attachments/assets/4fa78d77-985b-4bc6-aa9c-d6eed4d61011)
 
-
-### Deliverables 
+## Deliverables 
+My submission can be found [at this link here](https://github.com/user-attachments/files/17295541/Lab.06.2.NAT.Configuration.PAT.pdf).
+### Deliverable 01 - Submit a screenshot of IP NAT Table
+> This screenshot shows me running the show ip nat translations command to display the IP NAT table:
+>
+> ![image](https://github.com/user-attachments/assets/10edbb9a-91a0-4dda-85c4-f7f8afd7eb50)
