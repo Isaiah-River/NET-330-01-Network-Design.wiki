@@ -1,5 +1,7 @@
 # Navigation
 ## Overview
+In this [lab](https://github.com/user-attachments/assets/d5b87cf9-d6f7-42ef-9cd7-b331fd1a1daf), we worked in groups to set up an edge and distribution switch with the goal of having two PCs on different VLANs connect to a web server.
+
 ## Objectives
 ## Completing the lab
 ### Hardware 
