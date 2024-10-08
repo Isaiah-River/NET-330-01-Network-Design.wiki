@@ -1,4 +1,16 @@
 # Navigation
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#hardware)
+    * [Part 01 - Setting up our hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#part-01---setting-up-our-hardware)
+    * [Part 02 - Configure distribution switch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#part-02---configure-distribution-switch)
+    * [Part 03 - Configuring the edge switch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#part-03--configuring-the-edge-switch)
+    * [Part 04 - Configuring end devices](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#part-04---configuring-end-devices)
+* [Deliverables ](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#deliverable)
+    * [Deliverable 01 - Screenshot of the multilayer switch config](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#deliverable-01---screenshot-of-the-multilayer-switch-config)
+    * [Deliverable 02 - Screenshot of successful access of 153.104.5.10 webpage from Admin PC](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#deliverable-02---screenshot-of-successful-access-of-153104510-webpage-from-admin-pc)
+    * [Deliverable 03 - Screenshot of successful access of 153.104.5.10 webpage from Staff PC](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab#deliverable-03---screenshot-of-successful-access-of-153104510-webpage-from-staff-pc)
 ## Overview
 In this [lab](https://github.com/user-attachments/assets/d5b87cf9-d6f7-42ef-9cd7-b331fd1a1daf), we worked in groups to set up an edge and distribution switch with the goal of having two PCs on different VLANs connect to a web server.
 
