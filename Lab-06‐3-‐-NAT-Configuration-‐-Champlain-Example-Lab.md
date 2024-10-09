@@ -8,12 +8,26 @@ To start this lab I had to configure each end device with an IP address, subnet 
 
 ![image](https://github.com/user-attachments/assets/c4f5b2d1-fc3d-4ee0-8f53-da2692ed9634)
 
-### Part 02 - 
+### Part 02 - Setting up PAT on CC Border Router
+
 ### Part 03 -
 ### Deliverables 
 
 ```
+enable 
+conf t
 
+ip route 0.0.0.0 0.0.0.0 219.93.144.0
+
+interface FastEthernet0/0
+ip nat inside
+exit
+
+interface FastEthernet0/1
+ip nat outside
+exit 
+
+ip nat inside source static 192.168.100.2 219.93.144.1
 ```
 
 
