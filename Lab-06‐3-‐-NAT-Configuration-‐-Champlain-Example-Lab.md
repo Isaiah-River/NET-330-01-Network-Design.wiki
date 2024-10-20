@@ -9,8 +9,30 @@ To start this lab I had to configure each end device with an IP address, subnet 
 ![image](https://github.com/user-attachments/assets/c4f5b2d1-fc3d-4ee0-8f53-da2692ed9634)
 
 ### Part 02 - Setting up PAT on CC Border Router
+```
 
-### Part 03 -
+# Permit the Foster network (192.168.3.0/24)
+access-list 1 permit 192.168.3.0 0.0.0.255
+
+# Permit the Skiff network (192.168.1.0/24)
+access-list 1 permit 192.168.1.0 0.0.0.255
+
+# Define FastEthernet0/0 (192.168.100.1) as the inside interface
+interface FastEthernet0/0
+ip nat inside
+
+# Define FastEthernet0/1 (219.93.144.1) as the outside interface
+interface FastEthernet0/1
+ip nat outside
+
+# Configure NAT overload (PAT) using the public IP on FastEthernet0/1
+ip nat inside source list 1 interface FastEthernet0/1 overload
+```
+### Part 03 - Configuring Static NAT 
+```
+# Static NAT mapping: Map private IP 192.168.7.2 to public IP 219.93.144.2
+ip nat inside source static 192.168.7.2 219.93.144.2
+```
 ### Deliverables 
 
 ```
