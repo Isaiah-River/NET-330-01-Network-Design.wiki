@@ -7,7 +7,8 @@
 * Deliverables
 
 ## Overview
-In this lab, we used Champlain and the CNCS labs as an example for implementing NAT within a Packet Tracer environment. 
+In this [lab](https://github.com/user-attachments/assets/f15c445b-0521-4ae9-8107-6c69867256ad), we used Champlain and the CNCS labs as an example for implementing NAT within a Packet Tracer environment. 
+
 ## Objectives
 * Configuring all endpoints using a provided subnet information table.
 * Configuring PAT on a border router
@@ -86,6 +87,7 @@ show ip nat translations
 
 ### Deliverables 
 
+My submission can be found [at this link here](https://github.com/user-attachments/files/17452058/Lab.06-3.zip). The packet tracer file was the only deliverable required for this lab.
 
 <!--Back to Top button-->
 <p align="center";>
