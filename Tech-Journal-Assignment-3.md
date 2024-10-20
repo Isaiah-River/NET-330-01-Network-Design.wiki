@@ -58,7 +58,7 @@ You can see the layers (OSI model) involved and inspect headers, addressing, and
 
 ![image](https://github.com/user-attachments/assets/23806758-c529-4709-a877-d62ce8f77dad)
 
-6. Resetting Simulation:
+#### 6. Resetting Simulation:
 After completing your observations, you can reset the simulation:
 
 Click the Reset Simulation button to clear events and restart packet capturing.
