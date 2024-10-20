@@ -87,6 +87,8 @@ Finally, I ran the following command to view the NAT mappings:
 show ip nat translations
 ```
 
+![image](https://github.com/user-attachments/assets/e1124bbb-8db3-49c2-a450-403792e66ebf)
+
 ### Deliverables 
 
 My submission can be found [at this link here](https://github.com/user-attachments/files/17452058/Lab.06-3.zip). The packet tracer file was the only deliverable required for this lab.
