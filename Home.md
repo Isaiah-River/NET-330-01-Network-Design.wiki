@@ -300,8 +300,12 @@ This course examines the basic principles and methodologies for designing local 
 
 * #### [Lab 06-3 NAT Configuration - Champlain Example Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-06%E2%80%903-%E2%80%90-NAT-Configuration-%E2%80%90-Champlain-Example-Lab)
 > **Overview:**
+> In this [lab](https://github.com/user-attachments/assets/f15c445b-0521-4ae9-8107-6c69867256ad), we used Champlain and the CNCS labs as an example for implementing NAT within a Packet Tracer environment. 
 >
 > **Objectives:**
+> * Configuring all endpoints using a provided subnet information table.
+> * Configuring PAT on a border router
+> * Configuring static NAT on a border router
 
 ## Week 7
 ### Labs
