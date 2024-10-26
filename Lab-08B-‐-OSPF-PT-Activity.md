@@ -74,6 +74,28 @@ I then gave West-PC an IP address of `10.1.40.2`, a subnet mask of `255.255.255.
 ![image](https://github.com/user-attachments/assets/04d35758-8fcb-4760-bfac-796056af0662)
 
 
-East PC
+### Configure OSPF on routers
 
-West PC
+East-Router2
+```
+enable
+conf t
+router ospf 1
+network 10.1.1.20 0.0.0.3 area 0
+network 10.1.20.0 0.0.0.255 area 0
+exit
+exit
+copy run start
+```
+
+West-Router4
+```
+enable
+conf t
+router ospf 1
+network 10.1.1.32 0.0.0.3 area 0
+network 10.1.40.0 0.0.0.255 area 0
+exit
+exit
+copy run start
+```
