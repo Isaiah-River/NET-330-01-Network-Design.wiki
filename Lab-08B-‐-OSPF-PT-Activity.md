@@ -124,3 +124,16 @@ exit
 exit
 copy run start
 ```
+
+### Deliverables
+
+![image](https://github.com/user-attachments/assets/3a02e4ca-ca4f-4bee-8477-041ec1ca4389)
+
+Data Center Router
+![image](https://github.com/user-attachments/assets/f9ad5184-ba92-4eaf-9871-3e0ed484c4a5)
+East Router
+![image](https://github.com/user-attachments/assets/a1bce1e1-f0e1-4817-925f-ce864a66227d)
+West Router
+![image](https://github.com/user-attachments/assets/01f10f2f-d863-4665-81bb-096826c78e10)
+
+
