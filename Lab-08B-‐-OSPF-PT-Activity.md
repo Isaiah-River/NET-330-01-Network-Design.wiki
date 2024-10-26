@@ -1,3 +1,4 @@
+### Configuring Routers
 Border Router
 ```
 enable
@@ -61,11 +62,18 @@ exit
 exit
 copy run start
 ```
-Isaiah-West-Router4(config)#
-Isaiah-West-Router4(config-if)#
-Isaiah-West-Router4(config-if)#ip address 10.1.1.34 255.255.255.252
-Isaiah-West-Router4(config-if)#
-Isaiah-West-Router4(config-if)#exit
-Isaiah-West-Router4(config)#
-Isaiah-West-Router4(config-if)#
-Isaiah-West-Router4(config-if)#ip address 10.1.40.1 255.255.255.0
+
+### Configuring end devices
+
+With my routers configured, I moved on and configured the end devices. I started by giving East-PC an IP address of `10.1.20.2`, a subnet mask of `255.255.255.0` and a default gateway of `10.1.20.1`. 
+
+![image](https://github.com/user-attachments/assets/c081164f-b979-4f46-8324-7c056b40cc13)
+
+I then gave West-PC an IP address of `10.1.40.2`, a subnet mask of `255.255.255.0` and a default gateway of `10.1.40.1`.
+
+![image](https://github.com/user-attachments/assets/04d35758-8fcb-4760-bfac-796056af0662)
+
+
+East PC
+
+West PC
