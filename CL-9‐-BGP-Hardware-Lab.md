@@ -1,3 +1,4 @@
+```
 enable
 conf t 
 hostname BTV-Dist-MultiLayerSwitch
@@ -45,5 +46,4 @@ switchport trunk allowed vlan add 6
 switchport trunk allowed vlan add 10
 no shutdown
 
-
-
+```
