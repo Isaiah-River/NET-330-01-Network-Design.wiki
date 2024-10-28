@@ -32,7 +32,7 @@ To start this lab I began by filling out the provided IP table template.
 | East                               | 10.1.20.0       | 255.255.255.0   | 10.1.20.1       | East-Router2             |
 | West                               | 10.1.40.0       | 255.255.255.0   | 10.1.40.1       | West-Router4             |
 
-### Configuring Routers
+### Part 02 - Configuring Routers
 I then moved on to configuring each of my networks. I did this by running the following commands on the corresponding routers, changing both their IP addresses on their interfaces, as well as their hostnames:
 
 Border-Router1:
@@ -101,7 +101,7 @@ copy run start
 
 This concluded my basic configuration for the routers.
 
-### Configuring end devices
+### Part 03 - Configuring end devices
 
 With my routers configured, I moved on and configured the end devices. I started by giving East-PC an IP address of `10.1.20.2`, a subnet mask of `255.255.255.0` and a default gateway of `10.1.20.1`. 
 
@@ -112,7 +112,7 @@ I then gave West-PC an IP address of `10.1.40.2`, a subnet mask of `255.255.255.
 ![image](https://github.com/user-attachments/assets/04d35758-8fcb-4760-bfac-796056af0662)
 
 
-### Configure OSPF on routers
+### Part 04 - Configure OSPF on routers
 
 At this point I was ready to configure OSPF on my routers. I did this by running the following commands on the corresponding routers: 
 
