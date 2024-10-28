@@ -1,4 +1,18 @@
-### Configuring Routers
+# Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * Hardware
+    * Part 01 - Configuring Routers
+## Overview
+## Objectives
+## Completing the Lab
+### Hardware
+### Deliverables
+
+
+
+### Part 01 - Configuring Routers
 Border Router
 ```
 enable
