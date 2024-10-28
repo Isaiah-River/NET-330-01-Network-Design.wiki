@@ -174,6 +174,7 @@ copy run start
 ```
 
 ### Deliverables
+My submission can be found [at this link here](https://docs.google.com/document/d/1ecRrBs2XqDp604La03nYQY0gzBTRzd1Fi660X-jEzqM/edit?usp=sharing). My packet tracer file can be found at this link here.
 
 ![image](https://github.com/user-attachments/assets/3a02e4ca-ca4f-4bee-8477-041ec1ca4389)
 
