@@ -1,0 +1,49 @@
+enable
+conf t 
+hostname BTV-Dist-MultiLayerSwitch
+ip routing
+vlan 5
+name BTVUser
+
+exit 
+
+vlan 6 
+name BTVDataCenter
+
+exit
+
+vlan 10
+name GW
+
+int vlan 5
+ip address 172.16.5.1 255.255.255.0
+
+int vlan 6
+ip address 172.16.6.1 255.255.255.0
+
+int vlan 10
+ip address 172.16.10.1 255.255.255.0
+
+# Set the BTV user network
+int GigabitEthernet1/0/2
+switchport mode access
+switchport access vlan 5
+no shutdown
+
+# Set the BTV data center network
+int GigabitEthernet1/0/3
+switchport mode access
+switchport access vlan 6
+no shutdown
+
+# Set the GW network
+int GigabitEthernet1/0/1
+switchport trunk encapsulation dot1q
+switchport mode trunk
+switchport trunk allowed vlan add 5
+switchport trunk allowed vlan add 6
+switchport trunk allowed vlan add 10
+no shutdown
+
+
+
