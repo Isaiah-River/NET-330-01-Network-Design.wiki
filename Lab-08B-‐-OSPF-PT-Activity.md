@@ -99,6 +99,8 @@ exit
 copy run start
 ```
 
+This concluded my basic configuration for the routers.
+
 ### Configuring end devices
 
 With my routers configured, I moved on and configured the end devices. I started by giving East-PC an IP address of `10.1.20.2`, a subnet mask of `255.255.255.0` and a default gateway of `10.1.20.1`. 
@@ -112,11 +114,15 @@ I then gave West-PC an IP address of `10.1.40.2`, a subnet mask of `255.255.255.
 
 ### Configure OSPF on routers
 
-Border-Router1
+At this point I was ready to configure OSPF on my routers. I did this by running the following commands on the corresponding routers: 
+
+Border-Router1:
 ```
 enable
 conf t
+# Create an OSPF instance with an ID of 1
 router ospf 1
+# Advertise all the directly connected networks
 network 10.1.1.0 0.0.0.7 area 0
 exit
 exit
@@ -127,7 +133,9 @@ DataCenter-Router3
 ```
 enable
 conf t
+# Create an OSPF instance with an ID of 1
 router ospf 1
+# Advertise all the directly connected networks
 network 10.1.1.0 0.0.0.7 area 0
 network 10.1.1.20 0.0.0.3 area 0
 network 10.1.1.32 0.0.0.3 area 0
@@ -141,7 +149,9 @@ East-Router2
 ```
 enable
 conf t
+# Create an OSPF instance with an ID of 1
 router ospf 1
+# Advertise all the directly connected networks
 network 10.1.1.20 0.0.0.3 area 0
 network 10.1.20.0 0.0.0.255 area 0
 exit
@@ -153,7 +163,9 @@ West-Router4
 ```
 enable
 conf t
+# Create an OSPF instance with an ID of 1
 router ospf 1
+# Advertise all the directly connected networks
 network 10.1.1.32 0.0.0.3 area 0
 network 10.1.40.0 0.0.0.255 area 0
 exit
