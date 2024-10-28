@@ -176,13 +176,23 @@ copy run start
 ### Deliverables
 My submission can be found [at this link here](https://docs.google.com/document/d/1ecRrBs2XqDp604La03nYQY0gzBTRzd1Fi660X-jEzqM/edit?usp=sharing). My packet tracer file can be found at this link here.
 
-![image](https://github.com/user-attachments/assets/3a02e4ca-ca4f-4bee-8477-041ec1ca4389)
+#### Deliverable 01 - Submit a screenshot of a successful ping from East to West PC
+> This screenshot shows a successful ping from the East PC to the West PC after setting up my devices and configuring OSPF.
+> 
+> ![image](https://github.com/user-attachments/assets/3a02e4ca-ca4f-4bee-8477-041ec1ca4389)
+#### Deliverable 02 - Output of "sh ip route" on Data Center Router 
+> This screenshot shows me running the “sh ip route” command on DataCenter-Router3 to display the routing table for all the configured networks. 
+> 
+> ![image](https://github.com/user-attachments/assets/f9ad5184-ba92-4eaf-9871-3e0ed484c4a5)
 
-Data Center Router
-![image](https://github.com/user-attachments/assets/f9ad5184-ba92-4eaf-9871-3e0ed484c4a5)
-East Router
-![image](https://github.com/user-attachments/assets/a1bce1e1-f0e1-4817-925f-ce864a66227d)
-West Router
-![image](https://github.com/user-attachments/assets/01f10f2f-d863-4665-81bb-096826c78e10)
+#### Deliverable 03 - Output of "sh ip route" on East Router
+> This screenshot shows me running the “sh ip route” command on East-Router2 to display the routing table for the configured networks.
+> 
+> ![image](https://github.com/user-attachments/assets/a1bce1e1-f0e1-4817-925f-ce864a66227d)
+
+#### Deliverable 04 - Output of "sh ip route" on West Router
+> This screenshot shows me running the “sh ip route” command on West-Router4 to display the routing table for the configured networks.
+> 
+> ![image](https://github.com/user-attachments/assets/01f10f2f-d863-4665-81bb-096826c78e10)
 
 
