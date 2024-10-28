@@ -3,8 +3,9 @@
 * Objectives
 * Completing the lab
     * Hardware
-    * Part 01 - Configuring Routers
-
+    * Part 01 -
+    * Part 02 -
+    * Part 03 -
 ## Overview
 In this [lab](https://github.com/user-attachments/assets/82586987-fb1b-4c15-adb3-2e9b08eee2e8), I worked in Packet Tracer to configure OSPF for a small enterprise with 4 routers.
 
@@ -14,8 +15,22 @@ In this [lab](https://github.com/user-attachments/assets/82586987-fb1b-4c15-adb3
 
 ## Completing the Lab
 ### Hardware
-* 2x P
+* 2x PC-PTs
+* 2x 2960-24TT switches
+* 4x 2911 routers
+* 4x Copper straight-through cables
+* 3x Copper cross-over cables
+
 ### Part 01 - Filling out an IP table
+To start this lab I began by filling out the provided IP table template. 
+
+| Network Name                       | Network Address | Subnet Mask     | Default Gateway | Router Acting as Gateway |
+|------------------------------------|-----------------|-----------------|-----------------|--------------------------|
+| Border-to-DataCenter-Router3       | 10.1.10.0       | 255.255.255.248 | 10.1.10.1       | Border-Router1           |
+| East-Router2-to-DataCenter-Router3 | 10.1.1.20       | 255.255.255.252 | 10.1.1.21       | East-Router2             |
+| DataCenter-to-West-Router4         | 10.1.1.32       | 255.255.255.252 | 10.1.1.33       | DataCenterRouter3        |
+| East                               | 10.1.20.0       | 255.255.255.0   | 10.1.20.1       | East-Router2             |
+| West                               | 10.1.40.0       | 255.255.255.0   | 10.1.40.1       | West-Router4             |
 
 ### Configuring Routers
 Border Router
