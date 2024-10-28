@@ -33,7 +33,9 @@ To start this lab I began by filling out the provided IP table template.
 | West                               | 10.1.40.0       | 255.255.255.0   | 10.1.40.1       | West-Router4             |
 
 ### Configuring Routers
-Border Router
+I then moved on to configuring each of my networks. I did this by running the following commands on the corresponding routers, changing both their IP addresses on their interfaces, as well as their hostnames:
+
+Border-Router1:
 ```
 enable
 conf t
@@ -46,7 +48,7 @@ exit
 copy run start 
 ```
 
-DataCenter-Router3
+DataCenter-Router3:
 
 ```
 enable
@@ -66,7 +68,7 @@ exit
 copy run start
 ```
 
-East-Router2
+East-Router2:
 ```
 enable
 conf t
@@ -81,7 +83,7 @@ exit
 exit
 copy run start
 ```
-West-Router4
+West-Router4:
 ```
 enable
 conf t
