@@ -4,15 +4,20 @@
 * Completing the lab
     * Hardware
     * Part 01 - Configuring Routers
+
 ## Overview
+In this [lab](https://github.com/user-attachments/assets/82586987-fb1b-4c15-adb3-2e9b08eee2e8), I worked in Packet Tracer to configure OSPF for a small enterprise with 4 routers.
+
 ## Objectives
+* Configure routers and end points using an IP table
+* Configuring OSPF on routers
+
 ## Completing the Lab
 ### Hardware
-### Deliverables
+* 2x P
+### Part 01 - Filling out an IP table
 
-
-
-### Part 01 - Configuring Routers
+### Configuring Routers
 Border Router
 ```
 enable
