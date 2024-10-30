@@ -1,27 +1,53 @@
+# Navigation
+## Overview
+In this lab, we worked together as a class to build a more complicated network using hardware.
+## Objectives
+## Completing the lab
+### Hardware
+### Splitting up the workload
+To start this lab, the class split up into groups to cover each section of the network. I was one of the last to pick, so most of the groups had already filled up. This left me to take section one which no one had signed up for.
+
+![image](https://github.com/user-attachments/assets/26589819-bd05-4af0-8d80-cfcbf5376672)
+
+This was an easy section to configure, so I had no problem working alone. 
+
+### Configuring BTV-Dist-Multi-LayerSwitch
+
+To start my section, I grabbed my hardware, hooked it up, and moved on to configuring the multi-layer switch. In order to do this I ran the following commands:
+
 ```
 enable
 conf t 
 hostname BTV-Dist-MultiLayerSwitch
+
+# Enable routing
 ip routing
+
+# Create the BTVUser VLAN
 vlan 5
 name BTVUser
 
 exit 
 
+# Create the BTVDataCenter VLAN
 vlan 6 
 name BTVDataCenter
 
 exit
 
+# Create the GW VLAN
 vlan 10
 name GW
 
+# Set the IP for the BTVUser VLAN
 int vlan 5
 ip address 172.16.5.1 255.255.255.0
 
+# Set the IP for the BTVDataCenter VLAN
 int vlan 6
 ip address 172.16.6.1 255.255.255.0
 
+# Set the IP for the GW VLAN
 int vlan 10
 ip address 172.16.10.1 255.255.255.0
 
@@ -47,8 +73,13 @@ switchport trunk allowed vlan add 10
 no shutdown
 
 exit
+
+# Configure OSPF for each of the directly connected networks
 router ospf 1
 network 172.16.10.0 0.0.0.255 area 0
 network 172.16.6.0 0.0.0.255 area 0
 network 172.16.5.0 0.0.0.255 area 0
 ```
+
+### Part 02 - Configuring end devices
+With my network all setup, I had to configure the two end devices. I did this by first 
