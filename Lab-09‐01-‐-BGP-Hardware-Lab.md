@@ -84,5 +84,4 @@ network 172.16.5.0 0.0.0.255 area 0
 ### Part 02 - Configuring end devices
 With my network all setup, I had to configure the two end devices. I did this by first booting into Kali Linux on two PCs. I then went to my network configuration. Here I set the IP of the one connected to the interface GigabitEthernet1/0/2 to 172.16.5.2. I then set the GigabitEthernet1/0/1 to 172.16.6.2. After doing this, I pinged from one PC to the other to confirm that they had connectivity.
 
-![image](https://github.com/user-attachments/assets/46a4d137-aad0-450a-bfc6-6d6a8044fc74)
-
+![image](https://github.com/user-attachments/assets/ffa41560-e466-4cac-b27f-e7c142bda74e)
