@@ -11,7 +11,7 @@ To start this lab, the class split up into groups to cover each section of the n
 
 This was an easy section to configure, so I had no problem working alone. 
 
-### Configuring BTV-Dist-Multi-LayerSwitch
+### Part 01 - Configuring BTV-Dist-Multi-LayerSwitch
 
 To start my section, I grabbed my hardware, hooked it up, and moved on to configuring the multi-layer switch. In order to do this I ran the following commands:
 
