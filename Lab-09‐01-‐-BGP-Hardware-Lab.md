@@ -49,7 +49,7 @@ ip address 172.16.6.1 255.255.255.0
 
 # Set the IP for the GW VLAN
 int vlan 10
-ip address 172.16.10.1 255.255.255.0
+ip address 172.16.10.2 255.255.255.0
 
 # Set the BTV user network
 int GigabitEthernet1/0/2
@@ -83,3 +83,18 @@ network 172.16.5.0 0.0.0.255 area 0
 
 ### Part 02 - Configuring end devices
 With my network all setup, I had to configure the two end devices. I did this by first booting into Kali Linux on two PCs. I then went to my network configuration. Here I set the IP of the one connected to the interface GigabitEthernet1/0/2 to 172.16.5.2. I then set the GigabitEthernet1/0/1 to 172.16.6.2. After doing this, I pinged from one PC to the other to confirm that they had connectivity.
+
+BTV Router
+```
+enable
+conf t
+hostname BTVRouter
+interface FastEthernet 0/0
+no shutdown
+ip address 172.16.10.1 255.255.255.0 
+interface Serial0/1/0
+ip address 172.16.0.1 255.255.255.252
+no shutdown
+
+
+```
