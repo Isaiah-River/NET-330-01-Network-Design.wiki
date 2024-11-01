@@ -95,6 +95,10 @@ ip address 172.16.10.1 255.255.255.0
 interface Serial0/1/0
 ip address 172.16.0.1 255.255.255.252
 no shutdown
+exit
+router ospf 1
+network 172.16.0.0 0.0.0.3 area 1
+network 172.16.10.0 0.0.0.255 area 1
 
 
 ```
@@ -110,5 +114,10 @@ no shutdown
 interface FastEthernet0/0
 ip address 172.16.20.1 255.255.255.0
 no shutdown
+exit
+router ospf 1
+network 172.16.0.0 0.0.0.3 area 1
+network 172.16.20.0 0.0.0.255 area 1
 ```
+
 
