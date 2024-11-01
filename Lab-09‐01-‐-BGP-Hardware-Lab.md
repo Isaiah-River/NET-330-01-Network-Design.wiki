@@ -88,7 +88,7 @@ BTV Router
 ```
 enable
 conf t
-hostname BTVRouter
+hostname BTV-Router
 interface FastEthernet 0/0
 no shutdown
 ip address 172.16.10.1 255.255.255.0 
@@ -98,3 +98,17 @@ no shutdown
 
 
 ```
+
+MTL Router
+```
+enable
+conf t
+hostname MTL-Router
+interface Serial0/1/0
+ip address 172.16.0.2 255.255.255.252
+no shutdown
+interface FastEthernet0/0
+ip address 172.16.20.1 255.255.255.0
+no shutdown
+```
+
