@@ -4,16 +4,11 @@ In this lab, we worked together as a class to build a more complicated network u
 ## Objectives
 ## Completing the lab
 ### Hardware
-### Splitting up the workload
-To start this lab, the class split up into groups to cover each section of the network. I was one of the last to pick, so most of the groups had already filled up. This left me to take section one which no one had signed up for.
 
-![image](https://github.com/user-attachments/assets/26589819-bd05-4af0-8d80-cfcbf5376672)
-
-This was an easy section to configure, so I had no problem working alone. 
 
 ### Part 01 - Configuring BTV-Dist-Multi-LayerSwitch
 
-To start my section, I grabbed my hardware, hooked it up, and moved on to configuring the multi-layer switch. In order to do this I ran the following commands:
+To start, I configured the multi-layer switch. In order to do this, I ran the following commands:
 
 ```
 enable
@@ -81,8 +76,6 @@ network 172.16.6.0 0.0.0.255 area 0
 network 172.16.5.0 0.0.0.255 area 0
 ```
 
-### Part 02 - Configuring end devices
-With my network all setup, I had to configure the two end devices. I did this by first booting into Kali Linux on two PCs. I then went to my network configuration. Here I set the IP of the one connected to the interface GigabitEthernet1/0/2 to 172.16.5.2. I then set the GigabitEthernet1/0/1 to 172.16.6.2. After doing this, I pinged from one PC to the other to confirm that they had connectivity.
 
 BTV Router
 ```
@@ -119,5 +112,6 @@ router ospf 1
 network 172.16.0.0 0.0.0.3 area 1
 network 172.16.20.0 0.0.0.255 area 1
 ```
+
 
 
