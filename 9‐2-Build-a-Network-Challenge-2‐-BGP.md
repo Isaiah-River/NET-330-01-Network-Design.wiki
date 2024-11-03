@@ -53,5 +53,14 @@ hostname Pacific-ISP
 
 
 interface FastEthernet0/0
+ip address 192.168.1.2 255.255.255.252
+no shutdown
 
+interface FastEthernet0/1
+ip address 192.168.3.1 255.255.255.252
+no shutdown
+
+interface Serial0/1/0
+ip address 192.168.4.1 255.255.255.252
+no shutdown
 ```
