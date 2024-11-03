@@ -82,4 +82,15 @@ no shutdown
 
 Customer Co
 ```
+enable
+conf t
+hostname Customer-Co
+interface Serial0/1/0
+ip address 192.168.4.2 255.255.255.252
+no shutdown
+
+interface FastEthernet0/0
+ip address 10.200.24.1 255.255.255.0
+no shutdown
+
 ```
