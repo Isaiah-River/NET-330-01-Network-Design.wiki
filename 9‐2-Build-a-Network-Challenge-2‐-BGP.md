@@ -43,6 +43,11 @@ interface FastEthernet0/1
 ip address 192.168.2.1 255.255.255.252
 no shutdown
 
+exit
+router bgp 1010
+neighbor 192.168.1.1 remote-as 2054
+network 10.10.52.0 mask 255.255.255.0
+
 ```
 
 Pacific ISP
@@ -50,6 +55,14 @@ Pacific ISP
 enable
 conf t
 hostname Pacific-ISP
+
+router bgp 2054
+neighbor 192.168.1.1 remote-as 1010
+neighbor 192.168.3.2 remote-as 34908
+neighbor 192.168.4.2 remote-as 5132
+network 192.168.1.0 mask 255.255.255.252
+network 192.168.4.0 mask 255.255.255.252
+network 192.168.3.0 mask 255.255.255.252
 
 
 interface FastEthernet0/0
