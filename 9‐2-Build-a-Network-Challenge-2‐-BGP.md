@@ -1,0 +1,57 @@
+BTV Router
+```
+enable
+conf t
+
+interface FastEthernet0/1
+ip address 192.168.2.2 255.255.255.252
+no shutdown
+exit
+
+
+# Configure the default routing 
+ip route 0.0.0.0 0.0.0.0 192.168.2.1
+
+router ospf 1
+
+network 192.168.2.0 0.0.0.3 area 1
+
+# Send default route to other routers in the area
+default-information originate
+
+redistribute ospf 1
+
+exit
+
+# Advertise all of the Foster 202 Co routes
+router bgp 1010
+redistribute ospf 1
+```
+
+
+Vermont ISP
+```
+enable
+conf t
+hostname Vermont-ISP
+
+interface FastEthernet0/0
+ip address 192.168.1.1 255.255.255.252
+no shutdown
+
+interface FastEthernet0/1
+ip address 192.168.2.1 255.255.255.252
+no shutdown
+
+```
+
+Pacific ISP
+```
+enable
+conf t
+hostname Pacific-ISP
+
+
+interface FastEthernet0/0
+
+```
