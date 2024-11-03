@@ -106,4 +106,9 @@ interface FastEthernet0/0
 ip address 10.200.24.1 255.255.255.0
 no shutdown
 
+router bgp 5132 
+neighbor 192.168.4.1 remote-as 2054
+network 192.168.4.0 mask 255.255.255.252
+network 10.200.24.0 mask 255.255.255.0
+
 ```
