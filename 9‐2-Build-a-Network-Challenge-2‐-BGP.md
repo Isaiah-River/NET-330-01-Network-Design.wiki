@@ -84,6 +84,13 @@ enable
 conf t
 hostname Partner-Co
 
+router bgp 34908
+neighbor 192.168.3.1 remote-as 2054
+network 192.168.3.0 mask 255.255.255.252
+network 10.16.6.0 mask 255.255.255.0
+
+
+
 interface FastEthernet0/0
 ip address 192.168.3.2 255.255.255.252
 no shutdown
