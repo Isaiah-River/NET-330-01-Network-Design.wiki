@@ -48,9 +48,9 @@
     * [Week 7:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-7)
         * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-6)
             * [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-071--class-hardware-lab)
-    * Week 8:
-        * Labs:
-            * 
+    * [Week 8:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-8)
+        * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-7)
+            * [Lab 08B ‐ OSPF PT Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-08b--ospf-pt-activity)
 # Course Overview
 ### Course Description
 
