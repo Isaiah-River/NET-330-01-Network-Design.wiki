@@ -337,7 +337,7 @@ This course examines the basic principles and methodologies for designing local 
 ## Week 9
 ### Labs
 ## Week 10
-[Lecture - Zoning and ACLs](https://github.com/user-attachments/files/17622890/NET-330-Week11-Zoning.and.ACLs2.pptx.pdf)
+#### [Lecture - Zoning and ACLs](https://github.com/user-attachments/files/17622890/NET-330-Week11-Zoning.and.ACLs2.pptx.pdf)
 
 ### Labs
 <!--Back to Top button-->
