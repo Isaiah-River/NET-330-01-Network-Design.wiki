@@ -320,6 +320,8 @@ This course examines the basic principles and methodologies for designing local 
 > * Configuring VLANs
 
 ## Week 8
+#### [Lecture - Interior Routing](https://github.com/user-attachments/files/17622102/NET-330.Module.8_.Interior.Routing.pdf)
+
 ### Labs
 * #### [Lab 08B ‐ OSPF PT Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity)
 > **Overview:**
