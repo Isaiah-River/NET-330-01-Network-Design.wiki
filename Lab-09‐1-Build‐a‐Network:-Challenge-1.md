@@ -114,14 +114,16 @@ network 172.16.20.0 0.0.0.255 area 1
 ```
 
 
+## Deliverables 
 
 
-Screenshot of  "sh ip route" on BTV-Router
+
+### Deliverable 01 - Screenshot of  "sh ip route" on BTV-Router
 ![image](https://github.com/user-attachments/assets/f21e60dd-5be7-40a9-a7d4-474aec02c6aa)
 
-Screenshot of "sh ip route" on MTL-Router
+### Deliverable 02 - Screenshot of "sh ip route" on MTL-Router
 ![image](https://github.com/user-attachments/assets/dec21b69-545c-4b33-a77b-8de0eb27a839)
 
-Screenshot of User Laptop pinging Montreal Laptop
+### Deliverable 03 - Screenshot of User Laptop pinging Montreal Laptop
 
 ![image](https://github.com/user-attachments/assets/5d485a18-5836-4283-9b33-08595cedb901)
