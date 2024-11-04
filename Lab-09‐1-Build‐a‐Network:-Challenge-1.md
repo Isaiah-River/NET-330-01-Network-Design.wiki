@@ -1,10 +1,9 @@
 # Navigation
 ## Overview
-In this lab, we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP.
+In this [lab](https://github.com/user-attachments/assets/43951ad9-ffae-42bb-ba7d-ba3455b590dd), we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP.
 ## Objectives
 ## Completing the lab
 ### Hardware
-
 
 ### Part 01 - Configuring BTV-Dist-Multi-LayerSwitch
 
