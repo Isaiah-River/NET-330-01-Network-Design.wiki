@@ -76,43 +76,59 @@ network 172.16.6.0 0.0.0.255 area 0
 network 172.16.5.0 0.0.0.255 area 0
 ```
 
+### Part 02 - Configuring the BTV Router
 
-BTV Router
+After configuring my multi-layer switch, I went on to configuring the BTV router. I did this by running the following commands:
+
 ```
 enable
 conf t
 hostname BTV-Router
+
+# Set interface to BTV-Mulit-Layer-Switch
 interface FastEthernet 0/0
 no shutdown
 ip address 172.16.10.1 255.255.255.0 
+
+# Set interface to MTL-Router
 interface Serial0/1/0
 ip address 172.16.0.1 255.255.255.252
 no shutdown
+
 exit
+# Set up OSPF with the instance number of 1
 router ospf 1
+# Add both directly connected networks underneath area 1
 network 172.16.0.0 0.0.0.3 area 1
 network 172.16.10.0 0.0.0.255 area 1
-
-
 ```
 
-MTL Router
+### Part 04 - Configuring the MTL Router
+I then moved on and configured the last router. I did this by running the following commands:
 ```
 enable
 conf t
 hostname MTL-Router
+
+# Set interface to BTV router
 interface Serial0/1/0
 ip address 172.16.0.2 255.255.255.252
 no shutdown
+
+# Set interface to the MTL switch
 interface FastEthernet0/0
 ip address 172.16.20.1 255.255.255.0
 no shutdown
 exit
+
+# Set up ospf with instance of 1
 router ospf 1
+# Set the directly connected networks underneath area 1
 network 172.16.0.0 0.0.0.3 area 1
 network 172.16.20.0 0.0.0.255 area 1
 ```
 
+At this point, I checked connectivity. After confirming that the network had connectivity and was able to ping each other, I was ready to capture my deliverables.
 
 ## Deliverables 
 
