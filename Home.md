@@ -328,7 +328,7 @@ This course examines the basic principles and methodologies for designing local 
 * #### [Lab 08B ‐ OSPF PT Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity)
 > **Overview:**
 >
-> In this lab, I worked in Packet Tracer to configure OSPF for a small enterprise with 4 routers.
+> In this [lab](https://github.com/user-attachments/assets/82586987-fb1b-4c15-adb3-2e9b08eee2e8), I worked in Packet Tracer to configure OSPF for a small enterprise with 4 routers.
 >
 > **Objectives:**
 > * Configure routers and end points using an IP table
