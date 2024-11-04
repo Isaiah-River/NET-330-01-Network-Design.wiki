@@ -133,8 +133,10 @@ At this point, I checked connectivity. After confirming that the network had con
 
 
 
-### Deliverable 01 - Screenshot of  "sh ip route" on BTV-Router
-![image](https://github.com/user-attachments/assets/f21e60dd-5be7-40a9-a7d4-474aec02c6aa)
+### Deliverable 01 - Screenshot of "sh ip route" on BTV-Router
+> This screenshot shows the `sh ip route` command ran on the BTV-Router to show its IP routing table.
+>
+>![image](https://github.com/user-attachments/assets/f21e60dd-5be7-40a9-a7d4-474aec02c6aa)
 
 ### Deliverable 02 - Screenshot of "sh ip route" on MTL-Router
 ![image](https://github.com/user-attachments/assets/dec21b69-545c-4b33-a77b-8de0eb27a839)
