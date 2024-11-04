@@ -319,6 +319,17 @@ This course examines the basic principles and methodologies for designing local 
 > * Setting up a gateway of last resort
 > * Configuring VLANs
 
+## Week 8
+### Labs
+* #### [Lab 08B ‐ OSPF PT Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity)
+> **Overview:**
+>
+> In this lab, I worked in Packet Tracer to configure OSPF for a small enterprise with 4 routers.
+>
+> **Objectives:**
+> * Configure routers and end points using an IP table
+> * Configuring OSPF on routers
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
