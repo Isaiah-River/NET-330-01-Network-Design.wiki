@@ -48,7 +48,9 @@
     * [Week 7:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-7)
         * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-6)
             * [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-071--class-hardware-lab)
-
+    * Week 8:
+        * Labs:
+            * 
 # Course Overview
 ### Course Description
 
