@@ -334,6 +334,12 @@ This course examines the basic principles and methodologies for designing local 
 > * Configure routers and end points using an IP table
 > * Configuring OSPF on routers
 
+## Week 9
+### Labs
+## Week 10
+[Lecture - Zoning and ACLs](https://github.com/user-attachments/files/17622890/NET-330-Week11-Zoning.and.ACLs2.pptx.pdf)
+
+### Labs
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
