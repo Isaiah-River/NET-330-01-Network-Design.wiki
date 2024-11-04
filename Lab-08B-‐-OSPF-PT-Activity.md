@@ -1,11 +1,18 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Hardware
-    * Part 01 -
-    * Part 02 -
-    * Part 03 -
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#hardware)
+    * [Part 01 - Filling out an IP table](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#part-01---filling-out-an-ip-table)
+    * [Part 02 - Configuring Routers](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#part-02---configuring-routers)
+    * [Part 03 - Configuring end devices](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#part-03---configuring-end-devices)
+    * [Part 04 - Configure OSPF on routers](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#part-04---configure-ospf-on-routers)
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#deliverables)
+    * [Deliverable 01 - Submit a screenshot of a successful ping from East to West PC](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#deliverable-01---submit-a-screenshot-of-a-successful-ping-from-east-to-west-pc)
+    * [Deliverable 02 - Output of "sh ip route" on Data Center Router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#deliverable-02---output-of-sh-ip-route-on-data-center-router)
+    * [Deliverable 03 - Output of "sh ip route" on East Router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#deliverable-03---output-of-sh-ip-route-on-east-router)
+    * [Deliverable 04 - Output of "sh ip route" on West Router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity#deliverable-04---output-of-sh-ip-route-on-west-router)
+
 ## Overview
 In this [lab](https://github.com/user-attachments/assets/82586987-fb1b-4c15-adb3-2e9b08eee2e8), I worked in Packet Tracer to configure OSPF for a small enterprise with 4 routers.
 
