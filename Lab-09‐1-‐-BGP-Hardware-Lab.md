@@ -98,3 +98,5 @@ With my network all setup, I had to configure the two end devices. I did this by
 
 ### Part 03 - Working with the adjacent groups
 After ensuring my setup was up and running properly, I went to the adjacent groups and ensured that they had connectivity with my network. After this, I had nothing else to do, so I went to these groups asking if there was anything I could help with. After finding out they were pretty much set, I was trying to think through why some of our connections would drop at a certain point.
+
+## Deliverable
