@@ -1,13 +1,13 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Hardware
-    * Splitting up the workload
-    * Part 01 - Configuring BTV-Dist-Multi-LayerSwitch
-    * Part 02 - Configuring end devices
-    * Part 03 - Working with the adjacent groups
-* Deliverable
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#hardware)
+    * [Splitting up the workload](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#splitting-up-the-workload)
+    * [Part 01 - Configuring BTV-Dist-Multi-LayerSwitch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#part-01---configuring-btv-dist-multi-layerswitch)
+    * [Part 02 - Configuring end devices](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#part-02---configuring-end-devices)
+    * [Part 03 - Working with the adjacent groups](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#part-03---working-with-the-adjacent-groups)
+* [Deliverable](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#deliverable)
 
 ## Overview
 In this lab, we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. I took on a small segment at the end of the Burlington network by myself.
