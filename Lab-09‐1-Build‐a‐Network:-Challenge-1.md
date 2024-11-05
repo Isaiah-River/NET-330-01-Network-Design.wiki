@@ -130,8 +130,7 @@ network 172.16.20.0 0.0.0.255 area 1
 At this point, I checked connectivity. After confirming that the network had connectivity and was able to ping each other, I was ready to capture my deliverables.
 
 ## Deliverables 
-
-
+My submission can be found at this link here.
 
 ### Deliverable 01 - Screenshot of "sh ip route" on BTV-Router
 > This screenshot shows the `sh ip route` command ran on the BTV-Router to show its IP routing table.
@@ -139,8 +138,11 @@ At this point, I checked connectivity. After confirming that the network had con
 >![image](https://github.com/user-attachments/assets/f21e60dd-5be7-40a9-a7d4-474aec02c6aa)
 
 ### Deliverable 02 - Screenshot of "sh ip route" on MTL-Router
-![image](https://github.com/user-attachments/assets/dec21b69-545c-4b33-a77b-8de0eb27a839)
+> This screenshot shows the `sh ip route` command ran on the MTL-Router to show its IP routing table.
+> 
+> ![image](https://github.com/user-attachments/assets/dec21b69-545c-4b33-a77b-8de0eb27a839)
 
 ### Deliverable 03 - Screenshot of User Laptop pinging Montreal Laptop
-
-![image](https://github.com/user-attachments/assets/5d485a18-5836-4283-9b33-08595cedb901)
+> This screenshot shows a successful ping from the User Laptop to the Montreal Laptop.
+> 
+> ![image](https://github.com/user-attachments/assets/5d485a18-5836-4283-9b33-08595cedb901)
