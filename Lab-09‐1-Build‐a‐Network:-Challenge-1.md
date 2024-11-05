@@ -77,7 +77,7 @@ network 172.16.5.0 0.0.0.255 area 0
 
 ### Part 02 - Configuring the BTV Router
 
-After configuring my multi-layer switch, I went on to configuring the BTV router. I did this by running the following commands:
+After configuring my multi-layer switch, I went on to configure the BTV router. I did this by running the following commands:
 
 ```
 enable
@@ -127,10 +127,10 @@ network 172.16.0.0 0.0.0.3 area 1
 network 172.16.20.0 0.0.0.255 area 1
 ```
 
-At this point, I checked connectivity. After confirming that the network had connectivity and was able to ping each other, I was ready to capture my deliverables.
+At this point, I checked connectivity. After confirming that the networks had connectivity and were able to ping each other, I was ready to capture my deliverables.
 
 ## Deliverables 
-My submission can be found at this link here.
+My submission can be found [at this link here](https://github.com/user-attachments/files/17633293/Class.Lab.09-1.Build.a.Network.Challenge.1.docx).
 
 ### Deliverable 01 - Screenshot of "sh ip route" on BTV-Router
 > This screenshot shows the `sh ip route` command ran on the BTV-Router to show its IP routing table.
