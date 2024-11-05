@@ -1,4 +1,14 @@
 # Navigation
+* Overview
+* Objectives
+* Completing the lab
+    * Hardware
+    * Splitting up the workload
+    * Part 01 - Configuring BTV-Dist-Multi-LayerSwitch
+    * Part 02 - Configuring end devices
+    * Part 03 - Working with the adjacent groups
+* Deliverable
+
 ## Overview
 In this lab, we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. I took on a small segment at the end of the Burlington network by myself.
 ## Objectives
