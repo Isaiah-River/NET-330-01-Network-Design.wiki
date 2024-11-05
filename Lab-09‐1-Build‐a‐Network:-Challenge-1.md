@@ -4,6 +4,12 @@ In this [lab](https://github.com/user-attachments/assets/43951ad9-ffae-42bb-ba7d
 ## Objectives
 ## Completing the lab
 ### Hardware
+* 3x Laptop-PTs
+* 1x 3550-24PS multilayer switch
+* 2x 1841 routers
+* 1x 2950T-24 switch
+* 5x copper straight-through cables
+* 1x serial cable
 
 ### Part 01 - Configuring BTV-Dist-Multi-LayerSwitch
 
