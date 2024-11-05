@@ -5,8 +5,7 @@
     * Hardware
     * Part 01 - Configuring BTV-Dist-Multi-LayerSwitch
     * Part 02 - Configuring the BTV Router
-    * 
-    * 
+    * Part 03 - Configuring the MTL Router
 
 ## Overview
 In this [lab](https://github.com/user-attachments/assets/43951ad9-ffae-42bb-ba7d-ba3455b590dd), we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. This first part involved setting up a simple network using OSPF between a Burlington network and a Montreal network. 
@@ -120,7 +119,7 @@ network 172.16.0.0 0.0.0.3 area 1
 network 172.16.10.0 0.0.0.255 area 1
 ```
 
-### Part 04 - Configuring the MTL Router
+### Part 03 - Configuring the MTL Router
 I then moved on and configured the last router. I did this by running the following commands:
 ```
 enable
