@@ -1,11 +1,15 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab
-    * Hardware
-    * Part 01 - Configuring BTV-Dist-Multi-LayerSwitch
-    * Part 02 - Configuring the BTV Router
-    * Part 03 - Configuring the MTL Router
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#completing-the-lab)
+    * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#hardware)
+    * [Part 01 - Configuring BTV-Dist-Multi-LayerSwitch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#part-01---configuring-btv-dist-multi-layerswitch)
+    * [Part 02 - Configuring the BTV Router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#part-02---configuring-the-btv-router)
+    * [Part 03 - Configuring the MTL Router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#part-03---configuring-the-mtl-router)
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#deliverables)
+    * [Deliverable 01 - Screenshot of "sh ip route" on BTV-Router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#deliverable-01---screenshot-of-sh-ip-route-on-btv-router)
+    * [Deliverable 02 - Screenshot of "sh ip route" on MTL-Router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#deliverable-02---screenshot-of-sh-ip-route-on-mtl-router)
+    * [Deliverable 03 - Screenshot of User Laptop pinging Montreal Laptop](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-Build%E2%80%90a%E2%80%90Network:-Challenge-1#deliverable-03---screenshot-of-user-laptop-pinging-montreal-laptop)
 
 ## Overview
 In this [lab](https://github.com/user-attachments/assets/43951ad9-ffae-42bb-ba7d-ba3455b590dd), we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. This first part involved setting up a simple network using OSPF between a Burlington network and a Montreal network. 
