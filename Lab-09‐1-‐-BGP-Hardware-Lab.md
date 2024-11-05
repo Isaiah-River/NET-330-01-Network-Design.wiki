@@ -16,7 +16,7 @@ In this lab, we worked together as a class to build a more complicated network u
 * Setting up multi-layer switches and routers
 ## Completing the lab
 ### Hardware
-### Splitting up the workload
+### Pre-Lab - Splitting up the workload
 To start this lab, the class split up into groups to cover each section of the network. I was one of the last to pick, so most of the groups had already filled up. This left me to take section one, which no one had signed up for.
 
 ![image](https://github.com/user-attachments/assets/26589819-bd05-4af0-8d80-cfcbf5376672)
