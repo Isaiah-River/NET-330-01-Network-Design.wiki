@@ -3,7 +3,7 @@
 * [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#objectives)
 * [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#completing-the-lab)
     * [Hardware](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#hardware)
-    * [Pre-lab Splitting up the workload]()
+    * [Pre-lab Splitting up the workload](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#pre-lab---splitting-up-the-workload)
     * [Part 01 - Configuring BTV-Dist-Multi-LayerSwitch](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#part-01---configuring-btv-dist-multi-layerswitch)
     * [Part 02 - Configuring end devices](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#part-02---configuring-end-devices)
     * [Part 03 - Working with the adjacent groups](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#part-03---working-with-the-adjacent-groups)
@@ -14,8 +14,14 @@ In this lab, we worked together as a class to build a more complicated network u
 ## Objectives
 * Splitting the workload of a more complicated network into different groups
 * Setting up multi-layer switches and routers
+* Configuring OSPF to directly connected routers
 ## Completing the lab
 ### Hardware
+This hardware list is limited to my section of the network.
+* 2x PCs booted into Kali Linux
+* 1x Multi-layer switch
+* 3x Copper straight-through cables
+
 ### Pre-Lab - Splitting up the workload
 To start this lab, the class split up into groups to cover each section of the network. I was one of the last to pick, so most of the groups had already filled up. This left me to take section one, which no one had signed up for.
 
