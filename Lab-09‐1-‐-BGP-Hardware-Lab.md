@@ -1,7 +1,9 @@
 # Navigation
 ## Overview
-In this lab, we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP.
+In this lab, we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. I took on a small segment at the end of the Burlington network by myself.
 ## Objectives
+* Splitting the workload of a more complicated network into different groups
+* Setting up multi-layer switches and routers
 ## Completing the lab
 ### Hardware
 ### Splitting up the workload
