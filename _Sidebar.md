@@ -65,11 +65,8 @@
 [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-6)
 * [Lab 07‐1 ‐ Class Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-07%E2%80%901-%E2%80%90-Class-Hardware-Lab)
 
-<!--
 [Assignments:]()
 * [Assignment 00-0]()
-
-
 
 ***
 
@@ -80,4 +77,16 @@
 
 [Assignments:]()
 * [Assignment 00-0]()
+
+<!--
+***
+
+### [Week 8:]()
+
+[Labs:]()
+* [Lab 00-0]()
+
+[Assignments:]()
+* [Assignment 00-0]()
 -->
+
