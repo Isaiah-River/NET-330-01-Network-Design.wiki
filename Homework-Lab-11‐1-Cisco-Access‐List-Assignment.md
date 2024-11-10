@@ -39,6 +39,7 @@ int Serial 0/0/0
 ip access-group EXTEND-1 out
 ```
 
+![image](https://github.com/user-attachments/assets/3462a3ee-011c-461d-8854-66d23557a18e)
 
 
 Bonus activities
@@ -48,4 +49,16 @@ R1
 enable
 conf t
 
+ip access-list extended Bonus1
+deny ICMP 200.200.200.0 0.0.0.255 host 192.168.20.210
+exit
+interface Serial 0/2/0
+ip access-group Bonus1 in
 ```
+
+![image](https://github.com/user-attachments/assets/c33d62e0-9cd2-4024-aecd-97dbfaf6a929)
+
+
+
+
+
