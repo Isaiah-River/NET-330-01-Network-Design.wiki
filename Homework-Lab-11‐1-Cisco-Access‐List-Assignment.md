@@ -41,3 +41,11 @@ ip access-group EXTEND-1 out
 
 
 
+Bonus activities
+Deny ISP Access to File Server
+R1
+```
+enable
+conf t
+
+```
