@@ -32,7 +32,7 @@ enable
 conf t
 ip access-list extended EXTEND-1
 
-deny tcp host 192.168.10.0 host 200.200.200.1 eq 80
+deny ip 192.168.10.0 0.0.0.255 host 200.200.200.1
 permit ip any any
 exit
 int Serial 0/0/0
@@ -59,6 +59,15 @@ ip access-group Bonus1 in
 ![image](https://github.com/user-attachments/assets/c33d62e0-9cd2-4024-aecd-97dbfaf6a929)
 
 
-
-
-
+Bonus 2
+r1
+```
+ip access-list extended Bonus2
+permit tcp any host 192.168.20.200 eq 25
+permit tcp any host 192.168.20.200 eq 110
+permit tcp any host 192.168.20.200 eq 143
+deny ip any host 192.168.20.200
+exit
+int FastEthernet 0/0
+ip access-group Bonus2 in
+```
