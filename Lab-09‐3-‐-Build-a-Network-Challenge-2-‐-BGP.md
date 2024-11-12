@@ -15,12 +15,9 @@ In this lab, we worked on an extension from Challenge 1.  The goal was to use BG
 
 ## Completing the lab 
 ### Part 01 - Additional work on BTV router
-### Part 02 - Configuring Vermont ISP router
-### Part 03 - Configuring Pacific ISP router
-### Part 04 - Configuring Partner Co router
-### Part 05 - Configuring Customer Co router
 
-BTV Router
+To start this lab, I had to do some additional configuration on the BTV router, setting OSPF to send its default route to other routes in the area. I did this by running the following commands:
+
 ```
 enable
 conf t
@@ -50,6 +47,10 @@ router bgp 1010
 redistribute ospf 1
 ```
 
+### Part 02 - Configuring Vermont ISP router
+### Part 03 - Configuring Pacific ISP router
+### Part 04 - Configuring Partner Co router
+### Part 05 - Configuring Customer Co router
 
 Vermont ISP
 ```
