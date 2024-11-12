@@ -49,12 +49,8 @@ redistribute ospf 1
 
 ### Part 02 - Configuring Vermont ISP router
 
+After finishing up the configuration for the BTV router, I had to configure the ISP router, setting its interface's IPs and the BGP configuration. I did this by running the following commands on the Vermont ISP router:
 
-### Part 03 - Configuring Pacific ISP router
-### Part 04 - Configuring Partner Co router
-### Part 05 - Configuring Customer Co router
-
-Vermont ISP
 ```
 enable
 conf t
@@ -74,6 +70,7 @@ neighbor 192.168.1.1 remote-as 2054
 network 10.10.52.0 mask 255.255.255.0
 ```
 
+### Part 03 - Configuring Pacific ISP router
 Pacific ISP
 ```
 enable
@@ -101,7 +98,7 @@ interface Serial0/1/0
 ip address 192.168.4.1 255.255.255.252
 no shutdown
 ```
-
+### Part 04 - Configuring Partner Co router
 Partner Co
 ```
 enable
@@ -123,6 +120,7 @@ interface FastEthernet0/1
 ip address 10.15.6.1 255.255.255.0
 no shutdown
 ```
+### Part 05 - Configuring Customer Co router
 
 Customer Co
 ```
