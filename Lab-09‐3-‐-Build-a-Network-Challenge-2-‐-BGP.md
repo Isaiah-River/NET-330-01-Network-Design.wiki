@@ -9,8 +9,9 @@
     * [Part 05 - Configuring Customer Co router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-05---configuring-customer-co-router)
 * [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#deliverables)
     * Deliverable 01 - 
+
 ## Overview
-In this lab, we worked on an extension from Challenge 1.  The goal was to use BGP to extend network connectivity to a Partner Network and a Customer Network.
+In this [lab](https://github.com/user-attachments/assets/ab7503cb-df2c-4ed7-9a3f-d20a9f0def0c), we worked on an extension from Challenge 1.  The goal was to use BGP to extend network connectivity to a Partner Network and a Customer Network.
 
 ## Objectives
 * Configure default route
