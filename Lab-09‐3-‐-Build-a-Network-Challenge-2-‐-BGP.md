@@ -48,6 +48,8 @@ redistribute ospf 1
 ```
 
 ### Part 02 - Configuring Vermont ISP router
+
+
 ### Part 03 - Configuring Pacific ISP router
 ### Part 04 - Configuring Partner Co router
 ### Part 05 - Configuring Customer Co router
@@ -70,7 +72,6 @@ exit
 router bgp 1010
 neighbor 192.168.1.1 remote-as 2054
 network 10.10.52.0 mask 255.255.255.0
-
 ```
 
 Pacific ISP
