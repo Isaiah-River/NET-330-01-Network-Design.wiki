@@ -22,6 +22,7 @@ To start this lab, I had to do some additional configuration on the BTV router, 
 enable
 conf t
 
+# Configure interface to the Vermont ISP router
 interface FastEthernet0/1
 ip address 192.168.2.2 255.255.255.252
 no shutdown
