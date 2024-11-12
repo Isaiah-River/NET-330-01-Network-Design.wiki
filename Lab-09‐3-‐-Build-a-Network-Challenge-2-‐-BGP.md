@@ -1,13 +1,13 @@
 # Navigation
-* Overview
-* Objectives
-* Completing the lab 
+* [Overview](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#overview)
+* [Objectives](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#objectives)
+* [Completing the lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#completing-the-lab) 
     * [Part 01 - Additional work on BTV router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-01---additional-work-on-btv-router)
     * [Part 02 - Configuring Vermont ISP router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-02---configuring-vermont-isp-router)
     * [Part 03 - Configuring Pacific ISP router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-03---configuring-pacific-isp-router)
     * [Part 04 - Configuring Partner Co router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-04---configuring-partner-co-router)
     * [Part 05 - Configuring Customer Co router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-05---configuring-customer-co-router)
-* Deliverables
+* [Deliverables](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#deliverables)
     * Deliverable 01 - 
 ## Overview
 In this lab, we worked on an extension from Challenge 1.  The goal was to use BGP to extend network connectivity to a Partner Network and a Customer Network.
