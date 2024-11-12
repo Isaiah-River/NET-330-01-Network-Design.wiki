@@ -2,7 +2,11 @@
 * Overview
 * Objectives
 * Completing the lab 
-    * Part 01 -
+    * [Part 01 - Additional work on BTV router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-01---additional-work-on-btv-router)
+    * [Part 02 - Configuring Vermont ISP router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-02---configuring-vermont-isp-router)
+    * [Part 03 - Configuring Pacific ISP router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-03---configuring-pacific-isp-router)
+    * [Part 04 - Configuring Partner Co router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-04---configuring-partner-co-router)
+    * [Part 05 - Configuring Customer Co router](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP#part-05---configuring-customer-co-router)
 * Deliverables
     * Deliverable 01 - 
 ## Overview
@@ -139,5 +143,6 @@ router bgp 5132
 neighbor 192.168.4.1 remote-as 2054
 network 192.168.4.0 mask 255.255.255.252
 network 10.200.24.0 mask 255.255.255.0
-
 ```
+
+## Deliverables
