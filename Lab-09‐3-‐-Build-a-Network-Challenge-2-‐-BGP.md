@@ -6,11 +6,19 @@
 * Deliverables
     * Deliverable 01 - 
 ## Overview
+In this lab, we worked on an extension from Challenge 1.  The goal was to use BGP to extend network connectivity to a Partner Network and a Customer Network.
+
 ## Objectives
+* Configure default route
+* Configure OSPF on the Foster 202 Co
+* Configure BGP routing for ISPs, Partner, Customer, and external Foster 202
+
 ## Completing the lab 
-### Part 01 - 
-### Part 02 - 
-### Part 03 - 
+### Part 01 - Additional work on BTV router
+### Part 02 - Configuring Vermont ISP router
+### Part 03 - Configuring Pacific ISP router
+### Part 04 - Configuring Partner Co router
+### Part 05 - Configuring Customer Co router
 
 BTV Router
 ```
