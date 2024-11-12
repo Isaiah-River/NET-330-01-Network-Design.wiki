@@ -28,7 +28,6 @@ ip address 192.168.2.2 255.255.255.252
 no shutdown
 exit
 
-
 # Configure the default routing 
 ip route 0.0.0.0 0.0.0.0 192.168.2.1
 
