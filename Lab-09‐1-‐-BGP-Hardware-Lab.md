@@ -10,7 +10,7 @@
 * [Deliverable](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab#deliverable)
 
 ## Overview
-In this lab, we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. I took on a small segment at the end of the Burlington network by myself.
+In this ![image](https://github.com/user-attachments/assets/fdb4b25e-08e4-40fa-a95f-60d27d8d255b), we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. I took on a small segment at the end of the Burlington network by myself.
 ## Objectives
 * Splitting the workload of a more complicated network into different groups
 * Setting up multi-layer switches and routers
