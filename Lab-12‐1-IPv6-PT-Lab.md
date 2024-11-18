@@ -1,3 +1,4 @@
+Champlain College Router
 ```
 enable
 conf t
@@ -8,21 +9,10 @@ no shutdown
 exit
 ipv6 unicast-routing
 ```
+![image](https://github.com/user-attachments/assets/ff29b481-8aff-4ab6-a600-4b58739fc565)
 
-```
-enable
-conf t
-ipv6 general-prefix midd-pre 2001:1890:139D::/64
-interface fastethernet0/1
-ipv6 address midd-pre ::1/64
-no shutdown
-exit
-ipv6 unicast-routing
+Middlebury College Router
 ```
 
 ```
-enable
-conf t
-ipv6 unicast-routing
 
-```
