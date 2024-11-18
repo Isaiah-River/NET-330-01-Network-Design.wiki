@@ -51,6 +51,8 @@
     * [Week 8:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-8)
         * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-7)
             * [Lab 08B ‐ OSPF PT Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#lab-08b--ospf-pt-activity)
+    * [Week 9:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-9)
+        * [Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-8)
 # Course Overview
 ### Course Description
 
