@@ -84,10 +84,6 @@
 * [Lab 09‐2 Build‐a‐Network: Challenge 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%902-Build%E2%80%90a%E2%80%90Network:-Challenge-1)
 * [Lab 09‐3 ‐ Build a Network Challenge 2 ‐ BGP](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP)
 
-[Assignments:]()
-* [Assignment 00-0]()
-
-
 <!--
 ***
 
