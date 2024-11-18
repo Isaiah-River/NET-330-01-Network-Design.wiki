@@ -336,7 +336,7 @@ This course examines the basic principles and methodologies for designing local 
 
 ## Week 9
 ### Labs
-* #### Lab 09‐1 ‐ BGP Hardware Lab
+* #### [Lab 09‐1 ‐ BGP Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab)
 > **Overview:**
 > In this [lab](https://github.com/user-attachments/assets/fdb4b25e-08e4-40fa-a95f-60d27d8d255b), we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. I took on a small segment at the end of the Burlington network by myself.
 >
@@ -345,7 +345,7 @@ This course examines the basic principles and methodologies for designing local 
 > * Setting up multi-layer switches and routers
 > * Configuring OSPF to directly connected routers
 
-* #### Lab 09‐2 Build‐a‐Network: Challenge 1
+* #### [Lab 09‐2 Build‐a‐Network: Challenge 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%902-Build%E2%80%90a%E2%80%90Network:-Challenge-1)
 > **Overview:**
 > In this [lab](https://github.com/user-attachments/assets/43951ad9-ffae-42bb-ba7d-ba3455b590dd), we worked together as a class to build a more complicated network using hardware to familiarize ourselves with BGP. This first part involved setting up a simple network using OSPF between a Burlington network and a Montreal network. 
 >
@@ -353,7 +353,7 @@ This course examines the basic principles and methodologies for designing local 
 > * Configure Burlington and Montreal networks using an IP table
 > * Configure OSPF on the appropriate router/multi-layer switches
 
-* #### Lab 09‐3 ‐ Build a Network Challenge 2 ‐ BGP
+* #### [Lab 09‐3 ‐ Build a Network Challenge 2 ‐ BGP](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP)
 > **Overview:**
 > In this [lab](https://github.com/user-attachments/assets/ab7503cb-df2c-4ed7-9a3f-d20a9f0def0c), we worked on an extension from Challenge 1.  The goal was to use BGP to extend network connectivity to a Partner Network and a Customer Network.
 >
