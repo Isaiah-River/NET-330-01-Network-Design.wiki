@@ -70,13 +70,23 @@
 
 ***
 
-### [Week 8:]()
+### [Week 8:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-8)
 
-[Labs:]()
-* [Lab 00-0]()
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-7)
+* [Lab 08B ‐ OSPF PT Activity](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-08B-%E2%80%90-OSPF-PT-Activity)
+
+***
+
+### [Week 9:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#week-9)
+
+[Labs:](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki#labs-8)
+* [Lab 09‐1 ‐ BGP Hardware Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%901-%E2%80%90-BGP-Hardware-Lab)
+* [Lab 09‐2 Build‐a‐Network: Challenge 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%902-Build%E2%80%90a%E2%80%90Network:-Challenge-1)
+* [Lab 09‐3 ‐ Build a Network Challenge 2 ‐ BGP](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-09%E2%80%903-%E2%80%90-Build-a-Network-Challenge-2-%E2%80%90-BGP)
 
 [Assignments:]()
 * [Assignment 00-0]()
+
 
 <!--
 ***
