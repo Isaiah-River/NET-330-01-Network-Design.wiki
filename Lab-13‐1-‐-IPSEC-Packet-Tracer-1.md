@@ -81,15 +81,18 @@ conf t
 # Create an access-list to identify traffic that needs to be sent through the tunnel
 access-list 110 permit ip 172.16.84.0 0.0.0.255 192.168.25.0 0.0.0.255
 
-
+# Configure the ISAKMP policy for secure key exchange with a shared authentication key (NET330), AES 256-bit encryption, pre-shared authentication, and DH group 5
 crypto isakmp policy 10
 encryption aes 256
 authentication pre-share
 group 5
 exit
 crypto isakmp key NET330 address 140.230.18.2
+
+# Create the transform set to define the encryption and integrity algorithms
 crypto ipsec transform-set VPN-SET esp-aes esp-sha-hmac
 
+# Bind previous parameters using a crypto map
 crypto map VPN-MAP 10 ipsec-isakmp
 description VPN connection to Middlebury
 set peer 140.230.18.2
@@ -97,6 +100,7 @@ set transform-set VPN-SET
 match address 110
 exit
 
+# Apply the Crypto Map to the Outgoing Interface
 interface FastEthernet0/0
 crypto map VPN-MAP
 ```
@@ -110,11 +114,14 @@ conf t
 # Create an access-list to identify traffic that needs to be sent through the tunnel
 access-list 110 permit ip 192.168.25.0 0.0.0.255 172.16.84.0 0.0.0.255
 
+ 
 crypto isakmp policy 10
 encryption aes 256
 authentication pre-share
 group 5
 exit
+
+
 
 crypto isakmp key NET330 address 216.93.144.2
 crypto ipsec transform-set VPN-SET esp-aes esp-sha-hmac
