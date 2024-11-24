@@ -1,33 +1,50 @@
-Configuring interfaces
-Champlain Server IP address of 172.16.64.100 and a subnet of 255.255.255.0
+# Navigation
+## Overview
+## Objectives
+## Completing the lab
+### Hardware
+### Part 01 - Configuring interfaces
+To start the lab, I had to configure the interfaces. I started by configuring each of the end servers. I gave the Champlain Server an IP address of 172.16.64.100, a default gateway of 172.16.64.1, and a subnet of 255.255.255.0. I then gave the Middlebury Server an IP address of 192.168.25.50, a default gateway of 192.168.25.1, and a subnet of 255.255.255.0. With this done, I moved onto configuring the routers. To do this, I ran the following commands:
 
-Middlebury Server IP address of 192.168.25.50 and a subnet of 255.255.255.0
-
-Champlain Router
+Champlain Router:
 ```
+# Elevate and enter the configuration terminal
 enable 
 configure terminal
+
+# Set the address for the public connection to the VTEL network
 interface FastEthernet0/0
 ip address 216.93.144.2 255.255.255.0
 no shutdown
+
+# Set the address for the private connection to the client
 interface FastEthernet0/1
 ip address 172.16.84.1 255.255.255.0
 no shutdown
 exit 
+
+# Set the default route to the VTEL default gateway
 ip route 0.0.0.0 0.0.0.0 216.93.144.1
 ```
 
-Middlebury Router
+Middlebury Router:
 ```
+# Elevate and enter the configuration terminal
 enable 
 configure terminal
+
+# Set the address for the public connection to the VTEL network
 interface FastEthernet0/0
 ip address 140.230.18.2 255.255.255.0
 no shutdown
+
+# Set the address for the private connection to the client
 interface FastEthernet0/1
 ip address 192.168.25.1 255.255.255.0
 no shutdown
 exit
+
+# Set the default route to the VTEL default gateway
 ip route 0.0.0.0 0.0.0.0 140.230.18.1
 ```
 
