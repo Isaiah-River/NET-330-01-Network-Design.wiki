@@ -48,26 +48,28 @@ exit
 ip route 0.0.0.0 0.0.0.0 140.230.18.1
 ```
 
-VTEL ISP
+VTEL ISP:
 ```
+# Elevate and enter the configuration terminal
 enable 
 configure terminal
+
+# Set the connection to the Champlain network
 interface FastEthernet0/0
 ip address 216.93.144.1 255.255.255.0
 no shutdown
+
+# Set the connection to the Middlebury network
 interface FastEthernet0/1
 ip address 140.230.18.1 255.255.255.0
 no shutdown
-exit
 ```
 
-Test connectivity
+With my interfaces configured, I went on to testing connectivity. I did this by pinging the public and private addresses on the Middlebury network from the Champlain router. The public IPs were pingable, while the private were not:
 
 ![image](https://github.com/user-attachments/assets/84bb491c-a123-4189-94eb-47b3ffe5a510)
 
-
-
-Configuring Champlain Router
+# Part 02 Configuring IKE on the Champlain Router
 
 ```
 enable
@@ -91,7 +93,7 @@ interface FastEthernet0/0
 crypto map VPN-MAP
 ```
 
-Configure Middlebury Router
+Part 03 - Configuring IKE on the Middlebury Router
 ```
 enable
 conf t
