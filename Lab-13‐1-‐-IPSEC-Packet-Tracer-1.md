@@ -4,7 +4,7 @@
 ## Completing the lab
 ### Hardware
 ### Part 01 - Configuring interfaces
-To start the lab, I had to configure the interfaces. I started by configuring each of the end servers. I gave the Champlain Server an IP address of 172.16.64.100, a default gateway of 172.16.64.1, and a subnet of 255.255.255.0. I then gave the Middlebury Server an IP address of 192.168.25.50, a default gateway of 192.168.25.1, and a subnet of 255.255.255.0. With this done, I moved on to configuring the routers. To do this, I ran the following commands:
+To start the lab, I had to configure the interfaces. I started by configuring each of the end servers. I gave the Champlain Server an IP address of `172.16.64.100`, a default gateway of `172.16.64.1`, and a subnet of `255.255.255.0`. I then gave the Middlebury Server an IP address of `192.168.25.50`, a default gateway of `192.168.25.1`, and a subnet of `255.255.255.0`. With this done, I moved on to configuring the routers. To do this, I ran the following commands:
 
 Champlain Router:
 ```
