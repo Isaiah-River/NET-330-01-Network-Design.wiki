@@ -25,7 +25,7 @@ interface FastEthernet0/0
 ip address 140.230.18.2 255.255.255.0
 no shutdown
 interface FastEthernet0/1
-ip address 192.168.25.0 255.255.255.0
+ip address 192.168.25.1 255.255.255.0
 no shutdown
 exit
 ip route 0.0.0.0 0.0.0.0 140.230.18.1
@@ -76,6 +76,8 @@ crypto map VPN-MAP
 
 Configure Middlebury Router
 ```
+enable
+conf t
 access-list 110 permit ip 192.168.25.0 0.0.0.255 172.16.84.0 0.0.0.255
 crypto isakmp policy 10
 encryption aes 256
@@ -93,3 +95,16 @@ exit
 interface FastEthernet0/0
 crypto map VPN-MAP
 ```
+
+
+Ping Middlebury server from Champlain Server
+
+![image](https://github.com/user-attachments/assets/1ac5dc8f-4177-4d3a-abf8-0133a6a0ff1a)
+
+
+Submit a screenshot
+
+![image](https://github.com/user-attachments/assets/4d17f0da-267b-40b6-9db0-c95e1cf135e9)
+
+![image](https://github.com/user-attachments/assets/3c834fce-ba2d-4a84-b8be-cf4c9a0705f7)
+
