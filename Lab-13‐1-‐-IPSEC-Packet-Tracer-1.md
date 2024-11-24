@@ -46,7 +46,50 @@ exit
 
 Test connectivity
 
+![image](https://github.com/user-attachments/assets/84bb491c-a123-4189-94eb-47b3ffe5a510)
 
 
 
 Configuring Champlain Router
+
+```
+enable
+conf t
+access-list 110 permit ip 172.16.84.0 0.0.0.255 192.168.25.0 0.0.0.255
+crypto isakmp policy 10
+encryption aes 256
+authentication pre-share
+group 5
+exit
+crypto isakmp key NET330 address 140.230.18.2
+crypto ipsec transform-set VPN-SET esp-aes esp-sha-hmac
+
+crypto map VPN-MAP 10 ipsec-isakmp
+description VPN connection to Middlebury
+set peer 140.230.18.2
+set transform-set VPN-SET
+match address 110
+exit
+interface FastEthernet0/0
+crypto map VPN-MAP
+```
+
+Configure Middlebury Router
+```
+access-list 110 permit ip 192.168.25.0 0.0.0.255 172.16.84.0 0.0.0.255
+crypto isakmp policy 10
+encryption aes 256
+authentication pre-share
+group 5
+exit
+crypto isakmp key NET330 address 216.93.144.2
+crypto ipsec transform-set VPN-SET esp-aes esp-sha-hmac
+crypto map VPN-MAP 10 ipsec-isakmp
+description VPN connection to Champlain
+set peer 216.93.144.2
+set transform-set VPN-SET
+match address 110
+exit
+interface FastEthernet0/0
+crypto map VPN-MAP
+```
