@@ -98,4 +98,13 @@ I then ensured I could connect to that server on port 8008 directly:
 As well as connect to the front end:
 ![{25636D11-E40A-4C74-B03D-3F3A7DB403A3}](https://github.com/user-attachments/assets/2d9ea37b-3316-4bbf-adad-e993e75eaddc)
 
- 
+
+
+ on HA proxy:
+
+`vi /etc/haproxy/haproxy.cfg`
+
+![{7097FAF2-F1AE-43AA-A577-234B0705DF5E}](https://github.com/user-attachments/assets/b5192c28-2e60-41ea-a7fd-0eb33e181ad0)
+
+
+
