@@ -4,7 +4,7 @@ To start this lab, I downloaded two base VMs. I then copied the CentOS-apache-ba
 
 ![{8F84AC06-CA7B-4074-A6EB-4B6065E4207D}](https://github.com/user-attachments/assets/18215725-a6eb-4fbc-b2d9-0d95f223f5e7)
 
-Once confirming I could ping across these VMs I started each of their apache servers by running the `systemctl start httpd` command, and ensured that my workstation could navigate to these addresses:
+Once confirming I could ping across these VMs I created an index file with my name and server number within /var/www/html, and started each of their apache servers by running the `systemctl start httpd` command, and ensured that my workstation could navigate to these addresses:
 
 ![{F03AF278-54DB-4ABC-8ECB-93B2E3AAF344}](https://github.com/user-attachments/assets/facac354-f6d2-4172-b629-342f3801a5c2)
 
