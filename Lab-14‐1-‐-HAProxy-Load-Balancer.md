@@ -10,3 +10,28 @@ Once confirming I could ping across these VMs I created an index file with my na
 
 
 ![{3C9E845F-35FF-4469-806E-2E1F511F4205}](https://github.com/user-attachments/assets/6fcf8d51-91be-4cea-8f41-38f2f151e98a)
+
+
+I then booted up the HA Proxy VM and logged in, and ran the `dhclient` command to pull an IP address. I then pinged the web servers to ensure I was able to reach them.
+
+![{53FF7D33-8C1C-475C-8B4E-1AC55C5DD390}](https://github.com/user-attachments/assets/50b9e3ef-4468-4b53-b14b-97757bbe46b9)
+
+
+I then ran the following commands:
+`
+vi /etc/haproxy/haproxy.cfg
+`
+
+![{55D5071F-1753-4EF5-896A-3E93A4B626A3}](https://github.com/user-attachments/assets/ca83ed5d-ed6b-4b35-ace6-30d3d16f41d3)
+
+
+![{69D22BA1-2AAD-4F4C-B27C-1115CBC7B5AB}](https://github.com/user-attachments/assets/1f03cae8-f174-4ee1-9095-fc17649f2edf)
+
+I then navigated to the HA proxy address, where I was directed to a Server1, and refreshing brought me to Server2
+
+![{A25E5B1E-80DD-4432-BE09-7C0C389CC197}](https://github.com/user-attachments/assets/c1c8e4a1-af8a-4781-883f-0becedf362aa)
+
+
+```
+vi /etc/rsyslog.conf
+```
