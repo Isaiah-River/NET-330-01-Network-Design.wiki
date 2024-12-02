@@ -46,3 +46,28 @@ systemctl restart rsyslog
 I then ran the command `tail -f /var/log/haproxy.log` to pull the logs, which showed nothing, I then refreshed my connection to the front end a couple of times, and reran the command:
 
 ![{FB249D69-0DF0-4402-A5B3-51030C4C6337}](https://github.com/user-attachments/assets/e6af0b27-043d-44a0-813d-6ae686fa313d)
+
+
+```
+vi etc.haproxy/haproxy.cfg
+```
+
+Add check after servers:
+
+![{88FAB75A-A342-4D92-9273-7DADB3CA798C}](https://github.com/user-attachments/assets/42f65f8a-9995-4f1c-806d-ce76766e69ab)
+
+```
+systemctl restart haproxy
+tail -f /var/log/haproxy.log
+```
+
+I then shutdown server 2 and waited for the response
+
+![{316E746A-0D24-4C5F-ABC6-CDA68E0EAF14}](https://github.com/user-attachments/assets/f912f171-d596-4ff4-9946-48bd26aa03e4)
+
+
+I then booted it up and ran `dhclient` and `systemctl start httpd` again. This was logged with the server coming back up:
+
+![{85E4FE3B-3CE5-4492-8BA7-EB0117E74163}](https://github.com/user-attachments/assets/9c7e4b06-2977-407f-a4ed-62f282183da7)
+
+
