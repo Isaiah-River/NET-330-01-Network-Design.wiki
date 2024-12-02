@@ -70,4 +70,32 @@ I then booted it up and ran `dhclient` and `systemctl start httpd` again. This w
 
 ![{85E4FE3B-3CE5-4492-8BA7-EB0117E74163}](https://github.com/user-attachments/assets/9c7e4b06-2977-407f-a4ed-62f282183da7)
 
+On server 1 and server 2:
 
+sudo vi /etc/httpd/conf/httpd.conf
+
+![{03B69133-0B3A-46DA-9132-C2EFD34E265B}](https://github.com/user-attachments/assets/35fa2fd2-f263-4da8-9488-b93a3ea2b32f)
+
+
+on HA proxy:
+
+`vi /etc/haproxy/haproxy.cfg`
+
+![{52B3909B-EC9D-4E27-B5F8-94BB966B0533}](https://github.com/user-attachments/assets/8ef42f5c-c9bf-4aa5-8244-ce7e90481826)
+
+`systemctl restart haproxy`
+
+On web servers
+```
+sudo firewall-cmd --zone=public --add-port=8008/tcp --permanent
+sudo firewall-cmd --reload
+```
+
+I then ensured I could connect to that server on port 8008 directly:
+
+![{C4ED437D-9B43-48C8-9B20-9E7571672AAC}](https://github.com/user-attachments/assets/7c39553c-cad9-45a1-a840-797bb7dd8926)
+
+As well as connect to the front end:
+![{25636D11-E40A-4C74-B03D-3F3A7DB403A3}](https://github.com/user-attachments/assets/2d9ea37b-3316-4bbf-adad-e993e75eaddc)
+
+ 
