@@ -371,6 +371,29 @@ This course examines the basic principles and methodologies for designing local 
 #### [Lecture - Zoning and ACLs](https://github.com/user-attachments/files/17622890/NET-330-Week11-Zoning.and.ACLs2.pptx.pdf)
 
 ### Labs
+> * #### [Lab 11‐1 ‐ Cisco Access‐List Assignment ](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-11%E2%80%901-%E2%80%90-Cisco-Access%E2%80%90List-Assignment)
+> **Overview:**
+>
+> **Objectives:**
+
+## Week 12
+#### [Lecture - IPv6 Notes](https://github.com/user-attachments/files/17982141/IPv6-Presentation-AGJRv3.pptx.pdf)
+### Labs
+> * [#### Lab 12‐1 - IPv6 PT Lab](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-12%E2%80%901-%E2%80%90-IPv6-PT-Lab)
+> **Overview:**
+>
+> **Objectives:**
+
+## Week 13
+#### [Lecture - IPSEC and VPN](https://github.com/user-attachments/files/17982164/NET.330._IPSEC.and.VPN.pdf)
+### Labs
+> * [Lab 13‐1 ‐ IPSEC Packet Tracer 1](https://github.com/Isaiah-River/NET-330-01-Network-Design/wiki/Lab-13%E2%80%901-%E2%80%90-IPSEC-Packet-Tracer-1)
+> **Overview:**
+>
+> **Objectives:**
+
+## Week 14
+
 <!--Back to Top button-->
 <p align="center";>
 <a href="#"><img alt="Static Badge" src="https://img.shields.io/badge/Back%20to%20Top%20-%20Back%20to%20Top?style=flat&color=%23555"></a>
