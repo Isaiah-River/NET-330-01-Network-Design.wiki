@@ -104,7 +104,16 @@ As well as connect to the front end:
 
 `vi /etc/haproxy/haproxy.cfg`
 
-![{7097FAF2-F1AE-43AA-A577-234B0705DF5E}](https://github.com/user-attachments/assets/b5192c28-2e60-41ea-a7fd-0eb33e181ad0)
+![{0684B2DC-4299-4EAC-B5C4-79B1E9123741}](https://github.com/user-attachments/assets/094b6cc4-18fb-47ba-8d3f-8e95ab0e9a42)
+
+tail -f /var/log/haproxy.log
+
+On web serv2 
+mv /var/www/html/index.html mv /var/www/html/index2.html 
+mv /var/www/html/index2.html /var/www/html/index.html 
+
+![{821F2CAB-705C-487C-B4EF-94EE06D5DE84}](https://github.com/user-attachments/assets/e1498d72-fe5b-4d94-8cf4-109eba2d5190)
+
 
 
 
