@@ -35,3 +35,14 @@ I then navigated to the HA proxy address, where I was directed to a Server1, and
 ```
 vi /etc/rsyslog.conf
 ```
+
+![{FB8F7757-D486-4D27-80CB-9BA873FBD856}](https://github.com/user-attachments/assets/5792102e-5554-43a0-83a3-7c6160df726f)
+![{B57DF0E7-7371-4E4F-B36C-E44AD14CBB5A}](https://github.com/user-attachments/assets/8570f850-684d-47c2-b23b-05025148af9a)
+
+```
+systemctl restart rsyslog
+```
+
+I then ran the command `tail -f /var/log/haproxy.log` to pull the logs, which showed nothing, I then refreshed my connection to the front end a couple of times, and reran the command:
+
+![{FB249D69-0DF0-4402-A5B3-51030C4C6337}](https://github.com/user-attachments/assets/e6af0b27-043d-44a0-813d-6ae686fa313d)
