@@ -367,7 +367,7 @@ This course examines the basic principles and methodologies for designing local 
 > * Configure OSPF on the Foster 202 Co
 > * Configure BGP routing for ISPs, Partner, Customer, and external Foster 202
 
-## Week 10
+## Week 11
 #### [Lecture - Zoning and ACLs](https://github.com/user-attachments/files/17622890/NET-330-Week11-Zoning.and.ACLs2.pptx.pdf)
 
 ### Labs
