@@ -148,13 +148,21 @@ network 10.200.24.0 mask 255.255.255.0
 
 ## Deliverables
 #### Deliverable 01 - Screenshot of "sh ip route" on Pacific ISP
+> This screenshot shows me running the "sh ip route" on the Pacific ISP router after configuring each of my networks.
+>
 > ![image](https://github.com/user-attachments/assets/58425437-ddf2-46dc-8e50-afd9c829af15)
 
 #### Deliverable 02 - Screenshot of "sh ip route" on Vermont ISP
+> This screenshot shows me running the "sh ip route" on the Vermont ISP router after configuring each of my networks.
+>
 > ![image](https://github.com/user-attachments/assets/e94314b4-4d1e-4d7c-b96a-713ec6e51ad4)
 
 #### Deliverable 03 - Screenshot of "sh ip route" on BTV-Router
-> 
+> This screenshot shows me running the "sh ip route" on the BTV router after configuring each of my networks.
+>
+> ![image](https://github.com/user-attachments/assets/bf1f40c0-f5e6-4378-b023-c107dd73a3d7)
 
 #### Deliverable 04 - Screenshot of Customer PC pinging Data-Center Station
+> This screenshot shows a successful ping from the Customer PC to the Data-Center Station.
 >
+> ![image](https://github.com/user-attachments/assets/f9c17fda-c169-4127-9411-405aaafc4c19)
