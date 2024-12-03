@@ -76,7 +76,9 @@ network 10.10.52.0 mask 255.255.255.0
 ```
 
 ### Part 03 - Configuring Pacific ISP router
-Pacific ISP
+
+I then moved on to configuring the Pacific ISP router, I did this by running the following commands:
+
 ```
 enable
 conf t
