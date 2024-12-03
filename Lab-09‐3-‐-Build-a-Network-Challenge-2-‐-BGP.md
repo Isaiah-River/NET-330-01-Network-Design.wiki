@@ -147,3 +147,14 @@ network 10.200.24.0 mask 255.255.255.0
 ```
 
 ## Deliverables
+#### Deliverable 01 - Screenshot of "sh ip route" on Pacific ISP
+> ![image](https://github.com/user-attachments/assets/58425437-ddf2-46dc-8e50-afd9c829af15)
+
+#### Deliverable 02 - Screenshot of "sh ip route" on Vermont ISP
+> ![image](https://github.com/user-attachments/assets/e94314b4-4d1e-4d7c-b96a-713ec6e51ad4)
+
+#### Deliverable 03 - Screenshot of "sh ip route" on BTV-Router
+> 
+
+#### Deliverable 04 - Screenshot of Customer PC pinging Data-Center Station
+>
