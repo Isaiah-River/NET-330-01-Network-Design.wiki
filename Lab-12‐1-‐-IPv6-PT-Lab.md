@@ -35,6 +35,7 @@ VTEL
 enable
 conf t
 ipv6 unicast-routing
+int FastEthernet 0/0
 ipv6 address 1800:2200:185::/64 eui-64
 no shutdown
 exit
@@ -51,4 +52,47 @@ ipv6 address autoconfig
 no shutdown
 exit
 do show ipv6 interface brief
+```
+![image](https://github.com/user-attachments/assets/94c10c55-c57d-4496-849c-56c80c8cd1a3)
+
+Middlebury Router
+```
+enable
+conf t
+interface fastEthernet 0/0
+ipv6 address autoconfig
+no shutdown
+exit
+do show ipv6 interface brief
+```
+![image](https://github.com/user-attachments/assets/5780e628-fcf3-4d5a-bcb8-0b5ec509c08b)
+
+
+Enable rip on the routers interfaces
+Champlain College router
+```
+enable
+conf t
+interface FastEthernet 0/0
+ipv6 rip process1 enable
+interface FastEthernet 0/1
+ipv6 rip process1 enable
+```
+
+Middlebury router
+```
+enable
+conf t
+interface FastEthernet 0/0
+ipv6 rip process1 enable
+interface FastEthernet 0/1
+ipv6 rip process1 enable
+```
+
+VTEL router
+```
+enable
+conf t
+interface FastEthernet 0/0
+ipv6 rip process1 enable
 ```
