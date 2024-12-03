@@ -96,3 +96,9 @@ conf t
 interface FastEthernet 0/0
 ipv6 rip process1 enable
 ```
+
+I then pinged successfully pinged the Middlebury host from the Champlain host
+![image](https://github.com/user-attachments/assets/d64c98f8-0640-46ba-b33b-8a1d5056cb1a)
+
+
+
